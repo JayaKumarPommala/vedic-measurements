@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vedic Measurements · From a hair tip to the shadow at Ujjain</title>
+<meta name="description" content="Explore the Jīva, paramāṇu, solar time and the length of a yojana through 66 Sanskrit readings and a year of shadow calculations at Ujjain.">
+<link rel="icon" href="sun.svg"><link rel="preload" href="fonts/display.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className='js';try{document.documentElement.dataset.theme=localStorage.getItem('theme')||'day';document.documentElement.dataset.size=localStorage.getItem('size')||'normal'}catch{}</script>
+<script defer src="reader.js"></script></head>
+<body>
+<svg style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.4"/><path d="m16 16 5 5"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M3 16v5h18v-5"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+<symbol id="i-sum" viewBox="0 0 24 24"><path d="M5 4h14v16H5zM9 9h6M9 13h6M9 17h3"/></symbol>
+</defs></svg>
+<header><div class="wrap top">
+<a href="#home" class="brand"><img width="42" height="42" src="sun.svg" alt="">Vedic Measurements</a>
+<nav id="nav" aria-label="Primary"><a href="#home">Overview</a><a href="#contents">Chapters</a><a href="#sanskrit">Sanskrit texts</a><a href="#calendar">Calendar</a><a href="#methods">Methods</a></nav>
+<div class="tools">
+<button aria-label="Search the study" data-search="all" title="Search (/)"><svg class="icon"><use href="#i-search"/></svg></button>
+<button id="type" aria-label="Reading settings" aria-expanded="false" aria-controls="settings">Aa</button>
+<button id="menu" aria-label="Navigation" aria-expanded="false" aria-controls="nav"><svg class="icon"><use href="#i-menu"/></svg></button>
+<div id="settings" hidden>
+<label>Text size</label><div><button data-size="small">Small</button><button data-size="normal">Default</button><button data-size="large">Large</button></div>
+<label>Page theme</label><div><button data-theme="day">Day</button><button data-theme="night">Night</button></div>
+</div></div></div><div id="progress"></div></header>
+<main>
+<div id="home">
+<section class="wrap hero">
+<div class="intro">
+<div class="cap eyebrow">A Sanskrit sourcebook</div>
+<h1>From a hair tip to the<br>shadow at <em>Ujjain</em></h1>
+<p>How small is an atom? How long is a moment? Follow Sanskrit measures of size, time and distance from the Jīva to the Sun’s moving shadow.</p>
+<div class="actions"><a class="primary" href="#first" id="start"><svg class="icon"><use href="#i-book"/></svg><span>Start reading</span></a><a href="#overview" class="outline">Main findings</a></div>
+</div>
+<img class="dial" src="dial.svg" alt="Illustration of an engraved brass sundial in front of the temples and river at Ujjain" width="760" height="540" fetchpriority="high">
+</section>
+<section class="wrap index" id="contents">
+<div class="rule"><i></i></div>
+<div class="heading"><h2>Table of contents</h2><button id="expand">Expand all <span>+</span></button></div>
+<!--CHAPTERS-->
+<section class="part"><div><span class="cap">Appendices</span><h3>Texts, data and sources</h3></div>
+<div class="rows refs">
+<a href="#sanskrit"><span class="num">A</span><strong>Sanskrit texts and commentaries</strong><small>66 readings</small></a>
+<a href="#calendar"><span class="num">B</span><strong>Ujjain solar-noon record</strong><small>365 days</small></a>
+<a href="#methods"><span class="num">C</span><strong>Reproduction and sources</strong><small>Code &amp; references</small></a>
+</div></section>
+</section>
+</div>
+<div class="wrap reader">
+<aside><div class="cap">Reading guide</div><!--SIDEBAR--></aside>
+<div class="pages"><!--READER--></div>
+</div>
+</main>
+<footer><div class="wrap"><a href="#home" class="brand"><img width="32" height="32" src="sun.svg" alt="">Vedic Measurements</a><a href="study.md" download><svg class="icon"><use href="#i-down"/></svg>Download Markdown</a><a href="https://github.com/JayaKumarPommala/vedic-measurements">GitHub</a></div></footer>
+<dialog aria-label="Search"><div class="query"><svg class="icon"><use href="#i-search"/></svg><input id="query" type="search" autocomplete="off" aria-label="Search terms"><button id="close" aria-label="Close search"><svg class="icon"><use href="#i-x"/></svg></button></div><div id="count" aria-live="polite"></div><div id="results"></div></dialog>
+</body></html>

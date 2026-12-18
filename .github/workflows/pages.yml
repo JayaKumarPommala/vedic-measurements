@@ -14,18 +14,49 @@ concurrency:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+      pages: read
+    outputs:
+      publish: ${{ steps.host.outputs.publish }}
     steps:
       - uses: actions/checkout@v4
       - name: Install the static renderer
         run: sudo apt-get update && sudo apt-get install -y pandoc python3-lxml
       - name: Render and validate all study sections
         run: /usr/bin/python3 build.py
+      - name: Save the verified static files on gh-pages
+        run: |
+          git fetch origin gh-pages
+          git worktree add --detach ../published FETCH_HEAD
+          rsync -a --delete --exclude=.git dist/ ../published/
+          cd ../published
+          git add -A
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Render ${GITHUB_SHA}"
+            git push origin HEAD:gh-pages
+          fi
+      - name: Check Pages configuration
+        id: host
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if mode=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type); then
+            echo "publish=true" >> "$GITHUB_OUTPUT"
+            echo "Pages configuration is $mode" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "publish=false" >> "$GITHUB_OUTPUT"
+            echo "::warning::Static edition built. Select GitHub Actions in Settings > Pages and rerun this workflow to activate the GitHub Pages URL."
+          fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
   publish:
     needs: build
+    if: needs.build.outputs.publish == 'true'
     runs-on: ubuntu-latest
     permissions:
       pages: write
@@ -37,3 +68,4 @@ jobs:
       - name: Publish to GitHub Pages
         id: site
         uses: actions/deploy-pages@v4
+
