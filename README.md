@@ -2,7 +2,7 @@
 
 **From a hair tip to the shadow at Ujjain** is a Sanskrit sourcebook and numerical study of the Jīva, paramāṇu, time, distance and the yojana.
 
-[Read the study on GitHub](study.md) · [Annual chart](Ujjain_Shadow.png) · [Calculation script](Ujjain_Shadow.py) · [Site builds](https://github.com/JayaKumarPommala/vedic-measurements/actions/workflows/pages.yml)
+[**Visit the website**](https://jayakumarpommala.github.io/vedic-measurements/) · [Read the study on GitHub](study.md) · [Annual chart](Ujjain_Shadow.png) · [Calculation script](Ujjain_Shadow.py) · [Site builds](https://github.com/JayaKumarPommala/vedic-measurements/actions/workflows/pages.yml)
 
 | Part | Reading guide |
 | --- | --- |
@@ -20,7 +20,7 @@ Edit [study.md](study.md) on `main`. Keep the explicit section IDs so existing l
 
 [GitHub Actions](.github/workflows/pages.yml) builds and checks the edition on pushes to `main` other than README-only edits. The workflow also supports manual runs. It keeps the static output on [gh-pages](https://github.com/JayaKumarPommala/vedic-measurements/tree/gh-pages). Make changes on `main` because the next build replaces generated files.
 
-For GitHub Pages, choose **GitHub Actions** under [Settings → Pages](https://github.com/JayaKumarPommala/vedic-measurements/settings/pages) and run **Publish reading edition** once after initial setup. Future site changes deploy on push.
+GitHub Pages serves the root of `gh-pages`. After updating that branch, the workflow requests a Pages build and checks that the public HTML identifies the exact source commit. Manually run **Publish reading edition** on `main` to repeat the build.
 
 ## Build locally
 

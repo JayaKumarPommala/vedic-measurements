@@ -17,11 +17,10 @@ jobs:
     runs-on: ubuntu-24.04
     permissions:
       contents: write
-      pages: read
-    outputs:
-      publish: ${{ steps.host.outputs.publish }}
+      pages: write
+    if: github.ref == 'refs/heads/main'
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - name: Install the static renderer
         run: sudo apt-get update && sudo apt-get install -y pandoc python3-lxml
       - name: Render and validate all study sections
@@ -39,33 +38,21 @@ jobs:
             git commit -m "Render ${GITHUB_SHA}"
             git push origin HEAD:gh-pages
           fi
-      - name: Check Pages configuration
-        id: host
+      - name: Publish through the configured GitHub Pages branch
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if mode=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type); then
-            echo "publish=true" >> "$GITHUB_OUTPUT"
-            echo "Pages configuration is $mode" >> "$GITHUB_STEP_SUMMARY"
-          else
-            echo "publish=false" >> "$GITHUB_OUTPUT"
-            echo "::warning::Static edition built. Select GitHub Actions in Settings > Pages and rerun this workflow to activate the GitHub Pages URL."
-          fi
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: dist
-  publish:
-    needs: build
-    if: needs.build.outputs.publish == 'true'
-    runs-on: ubuntu-latest
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.site.outputs.page_url }}
-    steps:
-      - name: Publish to GitHub Pages
-        id: site
-        uses: actions/deploy-pages@v4
-
+          test "$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .source.branch)" = "gh-pages"
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
+      - name: Verify the public edition
+        run: |
+          url="https://jayakumarpommala.github.io/vedic-measurements/"
+          for attempt in {1..30}; do
+            if curl -fsSL --max-time 12 "${url}?revision=${GITHUB_SHA}&try=$attempt" -o "$RUNNER_TEMP/page.html" && grep -Fq "content=\"$GITHUB_SHA\"" "$RUNNER_TEMP/page.html"; then
+              echo "Published [$GITHUB_SHA]($url)" >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "::error::GitHub Pages has not returned this revision."
+          exit 1

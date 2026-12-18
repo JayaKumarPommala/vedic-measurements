@@ -1,5 +1,5 @@
 """Build a fully static, searchable edition. Run with Python 3, lxml and Pandoc."""
-import re, shutil, subprocess, runpy
+import os, re, shutil, subprocess, runpy
 from pathlib import Path
 from html import escape
 from lxml import html,etree
@@ -94,6 +94,9 @@ for i,(k,(heading,els)) in enumerate(pages.items()):
         return f'<a href="#{dest}"><small>{sign}</small>{escape(name)}</a>'
     articles.append('<div class="steps">'+step(i-1,'Previous')+step(i+1,'Next')+'</div></article>')
 tpl=Path('template.html').read_text()
+sha=os.environ.get('GITHUB_SHA','')
+if re.fullmatch('[0-9a-f]{40}',sha):
+    tpl=tpl.replace('</title>',f'</title>\n<meta name="revision" content="{sha}">')
 for token,value in [('CHAPTERS',home),('SIDEBAR',side),('READER',articles)]:
     tpl=tpl.replace('<!--'+token+'-->','\n'.join(value))
 (out/'index.html').write_text(tpl)

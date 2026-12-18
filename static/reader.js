@@ -53,7 +53,17 @@ window.addEventListener('hashchange',route);
 window.addEventListener('scroll',scrollState,{passive:true});
 window.addEventListener('resize',scrollState);
 route();
-document.fonts.ready.then(route);
+function alignAnchor() {
+  const hash=location.hash;
+  const pos=scrollY;
+  document.fonts.ready.then(()=>{
+    // Re-align deep links after web fonts finish loading, unless the reader moved.
+    const target=byId(hash.slice(1));
+    if(hash===location.hash && target && active && active!==target && Math.abs(scrollY-pos)<12) target.scrollIntoView();
+  });
+}
+alignAnchor();
+window.addEventListener('hashchange',alignAnchor);
 
 const toggles = all('.expand');
 function expand(button,on) {
@@ -85,9 +95,8 @@ function refreshSettings() {
     b.setAttribute('aria-pressed',String(root.dataset[key]===b.dataset[key]));
     b.onclick=()=>{
       // Hold the first visible paragraph or calendar row in place during reflow.
-      const edge=one('header').getBoundingClientRect().bottom+25;
-      const point=active && document.elementFromPoint(active.getBoundingClientRect().left+24,edge);
-      const line=point?.closest('tr,p,h1,h3,h4,blockquote,li,pre');
+      const edge=one('header').getBoundingClientRect().bottom+26;
+      const line=active && [...active.querySelectorAll('tr,h1,h3,h4,p,li,pre,figure')].find(el=>el.getBoundingClientRect().bottom>edge);
       const top=line?.getBoundingClientRect().top;
       root.dataset[key]=b.dataset[key];
       if(line && active.contains(line)) scrollBy(0,line.getBoundingClientRect().top-top);
