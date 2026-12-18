@@ -1,0 +1,39 @@
+name: Publish reading edition
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['README.md']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install the static renderer
+        run: sudo apt-get update && sudo apt-get install -y pandoc python3-lxml
+      - name: Render and validate all study sections
+        run: /usr/bin/python3 build.py
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.site.outputs.page_url }}
+    steps:
+      - name: Publish to GitHub Pages
+        id: site
+        uses: actions/deploy-pages@v4
