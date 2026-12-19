@@ -146,6 +146,7 @@ function buildIndex(){
         rec={id:node.id||page.id,title:node.textContent.trim(),body:'',reading:page.id==='sanskrit' && node.tagName==='H4'};
         records.push(rec);
       } else if(rec && !node.matches('.back,.steps,.months,button,.passage')) {
+        if (node.dataset.citation) rec.body+=' '+node.dataset.citation;
         rec.body+=' '+node.textContent.replace(/\s+/g,' ').trim();
       }
     }

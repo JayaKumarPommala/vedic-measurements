@@ -1,6 +1,7 @@
 """Build a fully static, searchable edition. Run with Python 3, lxml and Pandoc."""
 import hashlib, os, re, shutil, subprocess, runpy
 from pathlib import Path
+from manuscript import prepare_leaves
 from html import escape
 from lxml import html,etree
 out=Path('dist')
@@ -16,7 +17,9 @@ doc=html.fromstring(subprocess.run(['pandoc','-f','gfm+tex_math_dollars','--math
 assert source.count('$$')%2==0
 assert len(doc.xpath('//math'))==source.count('$$')//2
 def txt(el):return el.text_content().strip()
-def raw(el):return html.tostring(el,encoding='unicode',with_tail=False)
+def raw(el):
+    content=html.tostring(el,encoding='unicode',with_tail=False)
+    return leaves[el]+content+'</figure>' if el in leaves else content
 def label(el):return re.sub(r'^(?:Appendix [A-C]|\d+(?:\.\d+)?)\.? ','',txt(el))
 def icon(k):return '<svg class="icon" aria-hidden="true"><use href="#i-'+k+'"/></svg>'
 def a(url,name):return f'<a href="#{url}">{escape(name)}</a>'
@@ -36,6 +39,7 @@ for b in doc.xpath('.//blockquote'):
         if after is not None and after.tag=='p' and after.find('em') is not None:after.set('class','iast')
 for e in doc.xpath('.//a[starts-with(@href,"https://")]'):
     e.set('rel','noopener noreferrer');e.set('target','_blank')
+leaves=prepare_leaves(doc)
 toc=doc.xpath('./h2[@id="contents"]')[0]
 groups=[]
 for t in toc.itersiblings():
@@ -181,7 +185,14 @@ assert len(tree.xpath('//article[@id="calendar"]//tbody/tr'))==365
 assert len(tree.xpath('//article[@id="calendar"]//a[@href="#m12"]'))==1
 assert len(tree.xpath('//article[@id="sanskrit"]/h4'))==len(readings)
 assert len(tree.xpath('//blockquote[not(ancestor::details)]'))==len(doc.xpath('//blockquote'))
+# The caption is outside the quotation so it cannot change the source text.
+assert len(tree.xpath('//figure[@class="leaf"]/figcaption[strong and span]'))==len(tree.xpath('//blockquote[@lang]'))
+assert not tree.xpath('//blockquote[@lang and not(parent::figure[@class="leaf"])]')
 for key,targets in locations.items():
+    appendix=[txt(html.fromstring(leaves[node]+'</figure>')) for node in readings[key][1] if node in leaves]
+    assert appendix,key
+    for target in targets:
+        assert appendix==[txt(c) for c in tree.get_element_by_id(target).xpath('.//figcaption')],target
     assert targets, f'No chapter reference to {key}'
     passages=[txt(node) for node in readings[key][1] if node.tag=='blockquote']
     assert passages,key
