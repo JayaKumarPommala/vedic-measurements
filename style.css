@@ -127,7 +127,7 @@ dialog::backdrop{background:#18120c60}
 .intro h1{font-size:5.8vw}.intro p{font-size:1.08rem}.hero{min-height:438px}
 .reader{grid-template-columns:202px minmax(0,1fr);gap:38px}.row strong,.refs strong{font-size:1.18rem}
 }
-@media(max-width:930px){
+@media(max-width:1000px){
 :root{--top:68px}.tools{border:0;padding:0;gap:3px}#menu{display:block}
 nav{display:none}nav.open{display:block;position:absolute;top:100%;left:0;width:100%;height:auto;background:var(--paper);box-shadow:0 14px 18px #0001;padding:12px 5% 22px}
 nav a{height:46px;font-size:1rem}nav a.selected:after{display:none}
@@ -154,3 +154,13 @@ article a,article p,article h1,article h3,article h4{overflow-wrap:anywhere}
 @media print{header,footer,aside,dialog,.back,.steps,.actions,#expand,.expand,.dial{display:none!important}.wrap{width:100%}.reader{display:block;padding:0}article{font-size:12pt}.scroll{overflow:visible}table{font-size:9pt}tr,blockquote{break-inside:avoid}}
 main [tabindex="-1"]:focus{outline:none}#results a{overflow-wrap:anywhere}.js #home .sub:empty:after{content:"Read the full chapter"}
 article h4[id]{scroll-margin-top:40px}.steps a{overflow-wrap:anywhere}figure img{aspect-ratio:auto 1782/841;width:100%;height:auto}
+@media(max-width:730px){
+  article table.comparison{display:block;width:100%}
+  .comparison thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+  .comparison tbody,.comparison tr{display:block}
+  .comparison tr+tr{border-top:1px solid var(--line)}
+  .comparison td{max-width:none;border:0;padding:7px 13px;overflow-wrap:anywhere}
+  .comparison td:first-child{display:block;background:var(--soft);font-weight:700;padding-block:12px}
+  .comparison td:not(:first-child){display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .comparison td:not(:first-child):before{content:attr(data-label);color:var(--muted);text-align:left}
+}

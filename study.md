@@ -1,11 +1,11 @@
-# From a hair tip to the shadow at Ujjain
+# From the Jīva to the Cosmos
 
-**Jīva, paramāṇu, solar time and the length of a yojana**  
+**Jīva, paramāṇu, solar time, π and the length of a yojana**  
 A Sanskrit sourcebook and numerical reconstruction • 18 December 2026
 
 The Śvetāśvatara Upaniṣad divides a hair tip twice by a hundred. What length does that suggest, and how does it compare with the distance a shadow travels during one *paramāṇu* of time?
 
-[Main findings](#overview) · [Conclusions](#conclusions) · [Sanskrit index](#sanskrit) · [2026 calendar](#calendar) · [Methods](#methods)
+[Main findings](#overview) · [History of π](#pi) · [Conclusions](#conclusions) · [Sanskrit index](#sanskrit) · [2026 calendar](#calendar) · [Methods](#methods)
 
 <a id="contents"></a>
 
@@ -33,7 +33,7 @@ The Śvetāśvatara Upaniṣad divides a hair tip twice by a hundred. What lengt
 |:--|:--|
 | [7. From a material count to a duration](#time) | [Solar crossing](#solar-crossing) · [Time units](#time-units) · [Day length](#day-choice) · [Water clock](#water-clock) |
 | [8. From elapsed time to angular motion](#angle) | [One turn](#turn) · [Daily and annual motion](#civil) |
-| [9. How long is one yojana?](#length) | [Unit chains](#yojana-ratios) · [Earth calibration](#earth-radius) |
+| [9. How long is one yojana?](#length) | [Unit chains](#yojana-ratios) · [Earth calibration](#earth-radius) · [History of π](#pi) · [Sine radius](#pi-radius) · [Kerala series](#pi-kerala) · [Yojana comparison](#pi-yojana) |
 | [10. Solar paths and orbital distances](#paths) | [Bhāgavata circuit](#manasottara) · [Sūrya Siddhānta orbits](#orbital) |
 
 **IV. Testing the shadow at Ujjain**
@@ -63,6 +63,8 @@ The Śvetāśvatara Upaniṣad divides a hair tip twice by a hundred. What lengt
 **The thread.** [The comparison with a thread in every atom](#thread) appears in a modern commentary on Gītā 7.7. [Atharvaveda 10.8.37–38](#thread-test) repeats the relationship of support. A stanza quoted by Madhva explains why the support itself can have a thread. [Yoga Vāsiṣṭha 3.10.32–33](#a56) explicitly names the *paramāṇu* and describes a reality beyond spatial limits. [The independent size test](#thread-width) shows why neither atomic length in this study bounds the thread’s width.
 
 **The dyad.** [The dyad investigation](#dyad) identifies the productive conjunction of two suitable atoms as the immediate cause of the composite. The [mixed pair and separation tests](#dyad-tests) distinguish this contact from inherence, the unseen cause of initial motion and the divine thread.
+
+**The circle.** [The history of π](#pi) shows why one text can use different levels of precision. At a fixed equatorial circumference and a diameter of 1,600 yojanas, using √10 instead of π [shortens the inferred yojana by about 52.15 metres](#pi-yojana).
 
 **The shadow.** The Bhāgavata also uses *paramāṇu* for a time interval. At equinoctial noon in Ujjain, accounting for the projection of a twelve-division rod’s shadow changes the calculated displacement from **5.8585% below J** to **2.4021% above J**. The [full-year test](#test) finds repeated crossings of J at other times.
 
@@ -803,6 +805,119 @@ Use the NASA Earth Fact Sheet's 6,371.000 km volumetric mean radius and 6,378.13
 Choosing an equatorial radius increases the radius calibration by 0.11202%. The difference from using √10 is larger and has a different cause. If both diameter and circumference use modern π on the same sphere, both calibrations agree exactly.
 
 **Decision rule.** For a spherical Earth reconstruction use 7.96375 km per astronomical Y and retain the 800 Y radius as the native value. Keep the Dvārakā values with the fort and the Brahmāṇḍa values with their own chain. For Bhāgavata chapter 5, report yojanas first. The sources examined do not uniquely establish a kilometre conversion for that circuit. An Earth calibration made from the known Earth radius cannot then independently confirm the radius.
+
+<a id="pi"></a>
+
+### 9.3 How π evolved across the Siddhāntas
+
+[Sine radius](#pi-radius) · [Kerala series](#pi-kerala) · [Compare yojana lengths](#pi-yojana)
+
+Imagine a wheel seven units across. With the rule **22/7**, a craftsperson would allow 22 units for the rim. Bhāskara II’s finer rule gives **21.9912** units. The difference is less than a hundredth of a unit. Scale the same two rules up to a diameter of 1,600 yojanas and the gap grows to **2.0114 yojanas**. Which rule to use depends on the size of the circle and the accuracy the task requires.
+
+For a diameter *D* and circumference *C*, write *p* for the chosen multiplier in *C = pD*. The geometric ratio is π. A text can specify *p* in words, give two numbers whose ratio we can take, or prescribe a procedure that produces successively better estimates.
+
+**Āryabhaṭa · 499 CE.** The [Āryabhaṭīya, Gaṇitapāda 10](https://sa.wikisource.org/wiki/आर्यभटीयम्/पादः_२) gives a diameter and a near circumference. The key word is *āsanna*, “close.”
+
+> चतुरधिकं शतमष्टगुणं द्वाषष्टिस्तथा सहस्राणाम् ।  
+> अयुतद्वयविष्कम्भस्य आसन्नो वृत्तपरिणाहः ॥
+
+*caturadhikaṃ śatam aṣṭaguṇaṃ dvāṣaṣṭis tathā sahasrāṇām | ayutadvayaviṣkambhasya āsanno vṛttapariṇāhaḥ ||*
+
+The verse gives the arithmetic in order. Add four to a hundred, multiply by eight, then add sixty-two thousand. Divide by twice ten thousand. The Sanskrit here uses normalized word division and sandhi.
+
+$$
+p=\frac{8(100+4)+62\,000}{20\,000}
+=\frac{62\,832}{20\,000}=\frac{3\,927}{1\,250}=3.1416.
+$$
+
+**Brahmagupta · 628 CE.** [Brāhmasphuṭasiddhānta 12.40](https://vishvasa.github.io/jyotiSham/observation/history/hindu/prakIrNam/brahmasphuTasiddhAntaH/) distinguishes *vyāvahārika*, suitable for practical use, from *sūkṣma*, finer. The practical circumference is three diameters. For the finer result he squares the diameter, multiplies by ten and takes a square root. For positive *D*, this gives *C = √(10D²) = D√10*. The same two multipliers apply to the square of the radius for area. Here “finer” compares the two rules in this verse. Āryabhaṭa’s earlier 3.1416 already lies closer to π.
+
+**The transmitted Sūrya Siddhānta.** [Verse 1.59](#a27) applies that square-root construction to Earth. The [Sanskrit commentary](https://www.csu-lucknow.edu.in/e-books/suryasiddhant/p40.html) explains the choice of ten. The work has a complex transmission history, so this comparison leaves its position relative to Āryabhaṭa open. [Its sine table](#pi-radius) poses a different question.
+
+**Śrīpati · eleventh century.** The *Siddhāntaśekhara*, *Vyaktagaṇitādhyāya* 35, again prescribes √10. The instruction *viṣkambhavarge daśabhir vinighne padīkṛte* starts with the squared diameter, multiplies by ten and extracts the root. [J. Dhammaloka’s edition and translation, §2.3.3.9, pp. 90–91](https://www.academia.edu/76774122/%C5%9Ar%C4%ABpatis_arithmetic_in_the_Siddh%C4%81nta%C5%9Bekhara_and_Ga%E1%B9%87itatilakac_edition_translation_and_mathematical_and_historical_analysis) gives the verse and its companion area rule.
+
+**Bhāskara II · twelfth century.** The [Līlāvatī, circumference rule and commentary](https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html) pairs 22/7 for ordinary work with 3,927/1,250 for finer work. Divide both numbers in Āryabhaṭa’s fraction by 16 and the second ratio follows exactly. That proves numerical equivalence. The arithmetic alone cannot identify how the fraction reached each author.
+
+**Other witnesses.** The Jaina [Tiloyapaṇṇattī IV.50–57](https://jainqq.org/explore/022405/99) records a large circumference in successively smaller units. For a diameter of 100,000, √10 predicts 316,227.766… units, consistent with [R. C. Gupta’s reconstruction](https://indianshm.org/images/indianshm/contents/article/CircumferenceJambudvipaInJainaCosmography1975d.pdf#page=6). Inferring a multiplier from a count carries less evidence than an explicit instruction. Gupta’s [survey of π in India](https://vibha.bvmap.org/Content/StudyMaterials/English/Encyclopedia%20of%20Classical%20Indian%20Sciences%20-%20Selin_Narasimha%20%282007%29.pdf#page=339) also associates 3,927/1,250 with Lalla and Bhaṭṭotpala. Their exact passages remain unconfirmed here.
+
+<a id="pi-radius"></a>
+
+### 9.4 What the sine radius of 3,438 can tell us
+
+The [Sūrya Siddhānta sine table](#a28) ends at a quarter turn. At that angle the half-chord, or *jyā*, equals the radius. The last entry is **3,438**. To compare the table with the circumference rules, take one arcminute of arc length on the reference circle as the unit. A full turn then measures 360 × 60 = 21,600 units.
+
+$$
+R=\frac{21\,600}{2p}=\frac{10\,800}{p}.
+$$
+
+| Multiplier used in the forward calculation | Radius | Nearest integer |
+|:--|--:|--:|
+| √10 | 3,415.259873 | 3,415 |
+| 22/7 | 3,436.363636 | 3,436 |
+| 3.1416 | 3,437.738732 | 3,438 |
+| Modern π for comparison | 3,437.746771 | 3,438 |
+
+**Can we recover the original multiplier?** Treating the integer as exact gives 10,800/3,438 = 600/191 ≈ **3.141361256545**. Its absolute error is about 89.4 times smaller than that of √10. If the original radius was rounded, treating it as exact loses information.
+
+Under ordinary nearest-integer rounding, every radius from 3,437.5 up to, but excluding, 3,438.5 yields the same entry. Inverting those limits gives the complete interval of compatible multipliers.
+
+$$
+\frac{10\,800}{3\,438.5}<p\leq\frac{10\,800}{3\,437.5}.
+$$
+
+This interval runs from about **3.14090446 to 3.14181818**. It includes both 3.1416 and π. It excludes √10. The table therefore distinguishes between some candidate ratios, while leaving the exact construction unresolved. Calling 600/191 a second textual value of π would give the rounded entry more precision than it preserves.
+
+<a id="pi-kerala"></a>
+
+### 9.5 Mādhava and the move from a fraction to a series
+
+The Kerala tradition changed what a reader could do with a rule. A fixed fraction always gives the same approximation. With a series, the reader can take more terms and assess how much the omitted terms might change the answer.
+
+**Two different records survive.** Nīlakaṇṭha and Śaṅkara Vāriyar transmit a circumference attributed to Mādhava of Saṅgamagrāma, who worked around 1400. Śaṅkara Vāriyar also records a rule that alternately subtracts and adds multiples of the diameter divided by successive odd integers. [K. Ramasubramanian and M. D. Srinivas, §13, equation 111 and §13.1](https://iks.iitgn.ac.in/wp-content/uploads/2016/02/Development-of-Calculus-in-India-K-Ramasubramanian-MD-Srinivas-2010.pdf#page=56) distinguish the two records.
+
+| Transmitted quantity | Value |
+|:--|--:|
+| Diameter | 900,000,000,000 |
+| Circumference | 2,827,433,388,233 |
+| Their quotient | 3.141592653592222… |
+| Modern π | 3.141592653589793… |
+
+Round both values to eleven decimal places and they agree at **3.14159265359**. They diverge at twelve. The quotient is a finite rational number. The following series instead describes a limit.
+
+$$
+\frac{\pi}{4}=1-\frac13+\frac15-\frac17+\frac19-\cdots
+$$
+
+Four terms give 304/105 ≈ 2.895238 for π. Five give 1,052/315 ≈ 3.339683. These bracket π, but convergence is slow. After *N* terms the next omitted term bounds the error in π by 4/(2N + 1). The existence of the recorded fraction alone cannot tell us which summation procedure produced it.
+
+**What later commentators explained.** In his [commentary on Āryabhaṭa’s rule](https://iks.iitgn.ac.in/wp-content/uploads/2016/02/Development-of-Calculus-in-India-K-Ramasubramanian-MD-Srinivas-2010.pdf#page=40), Nīlakaṇṭha discusses why a unit that measures the diameter exactly leaves a fractional remainder around the circumference. That is an argument about incommensurability. This passage alone supplies no full proof of irrationality. Jyeṣṭhadeva’s [Malayalam Yuktibhāṣā, chapter 6](https://ganita.souravkulkarni.com/yuktibhasha/content/chapter_06.html) develops the geometry and reasoning behind the circle methods.
+
+<a id="pi-yojana"></a>
+
+### 9.6 How the choice of π changes a yojana by 52 metres
+
+Hold two inputs fixed. Take the **1,600-yojana diameter** from [§9.2](#earth-radius) and a modern equatorial circumference of **40,075.016686 km**, calculated from a 6,378.137 km radius. Change only the multiplier *p*. The same modern circumference is divided among more or fewer yojanas. The table reports the percentage error in the multiplier, positive when it exceeds π.
+
+$$
+Y(p)=\frac{2\pi\times6\,378.137}{1\,600p}\ \mathrm{km}.
+$$
+
+The signed percentage error is 100 × (p/π − 1).
+
+| Rule | Multiplier | Error in multiplier | km per yojana |
+|:--|--:|--:|--:|
+| Brahmagupta, practical | 3 | −4.507034% | 8.348962 |
+| Sūrya Siddhānta 1.59, Brahmagupta’s finer rule and Śrīpati | √10 | +0.658424% | 7.920521 |
+| Bhāskara II, practical | 22/7 | +0.040250% | 7.969464 |
+| Āryabhaṭa and Bhāskara II, finer ratio | 3.1416 | +0.000234% | 7.972653 |
+| Mādhava’s transmitted fraction | 3.141592653592… | +7.73 × 10⁻¹¹% | 7.972671 |
+| Modern reference | π | 0% | 7.972671 |
+
+The √10 rule gives a larger circumference in yojanas and therefore a shorter yojana. Using the unrounded values, **7.972671250 − 7.920520625 = 0.052150625 km**, or about **52.15 metres per yojana**. By contrast, 3.1416 falls short of the reference length by about **1.86 centimetres** per yojana.
+
+Rounding the equatorial circumference to 40,075 km first changes the 3.1416 row to 7.972649 km. This explains why a four-decimal table can show either 7.9726 or 7.9727 for the same ratio. Report the assumed circumference alongside the unit to make the rounding reproducible.
+
+**What the experiment establishes.** Only the √10 row uses the stated Earth diameter and circumference rule together as given in Sūrya Siddhānta 1.59. The other rows substitute alternative multipliers to isolate one effect. They do not assign an Earth diameter of 1,600 yojanas to every author. The [mean-radius result of 7.963750 km](#earth-radius) answers a separate calibration question. The next chapter asks how far these Earth-based choices can legitimately be carried into accounts of solar motion.
 
 ← [8. Angular motion](#angle)  ·  [Contents](#contents)  ·  [10. Solar paths](#paths) →
 
