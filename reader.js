@@ -146,6 +146,11 @@ function buildIndex(){
         rec={id:node.id||page.id,title:node.textContent.trim(),body:'',reading:page.id==='sanskrit' && node.tagName==='H4'};
         records.push(rec);
       } else if(rec && !node.matches('.back,.steps,.months,button,.passage')) {
+        // Ignore hidden TeX annotations and visual line breaks when searching.
+        if (node.matches('.formula')) {
+          rec.body+=' '+node.querySelector('math semantics').firstElementChild.textContent;
+          continue;
+        }
         if (node.dataset.citation) rec.body+=' '+node.dataset.citation;
         rec.body+=' '+node.textContent.replace(/\s+/g,' ').trim();
       }
@@ -204,3 +209,57 @@ document.addEventListener('keydown',e=>{
     openSearch('all');
   }
 });
+
+// Keep the complete MathML in the accessibility tree. When space runs out,
+// wrap a visual copy only at top-level operators, outside fractions and roots.
+function layoutEquation(box, width) {
+  if (!width) return;
+  const source=box.firstElementChild;
+  const math=source.querySelector('math');
+  const size=getComputedStyle(box).getPropertyValue('--math-size');
+  const key=width+' '+size+' '+getComputedStyle(box).fontSize;
+  if (box.dataset.layout===key) return;
+  box.dataset.layout=key;
+  box.querySelector('.math-wrap')?.remove();
+  source.classList.remove('math-source');
+  source.style.removeProperty('font-size');
+  const natural=math.getBoundingClientRect().width;
+  if (natural<=width) return;
+  const font=parseFloat(getComputedStyle(source).fontSize);
+  if (natural<=width*1.12) {
+    source.style.fontSize=(font*(width-2)/natural)+'px';
+    return;
+  }
+  const tokens=[...math.querySelector('semantics > mrow').children];
+  const wrap=document.createElement('p');
+  wrap.setAttribute('aria-hidden','true');
+  wrap.className='math-wrap';
+  let group=[];
+  function emitTerm(){
+    const part=math.cloneNode(false);
+    for (const token of group) part.append(token.cloneNode(true));
+    wrap.append(part);
+    group=[];
+  }
+  let relations=0;
+  for (const token of tokens) {
+    const op=token.localName==='mo' ? token.textContent : '';
+    const relation=['=','≈','≃','⟺','≤'].includes(op);
+    if (relation) relations++;
+    if (group.length && ((relation && relations>1) ||
+        (['+','−','×','⟺'].includes(op) && group.length>=4))) emitTerm();
+    group.push(token);
+  }
+  emitTerm();
+  box.append(wrap);
+  source.classList.add('math-source');
+  const widest=Math.max(...[...wrap.children].map(m=>m.getBoundingClientRect().width));
+  if (widest>width) wrap.style.fontSize=Math.max(17,font*(width-3)/widest)+'px';
+}
+if ('ResizeObserver' in window) {
+  const equationObserver=new ResizeObserver(entries=>{
+    for (const entry of entries) layoutEquation(entry.target,entry.contentRect.width);
+  });
+  for (const node of all('.formula')) equationObserver.observe(node);
+}
+

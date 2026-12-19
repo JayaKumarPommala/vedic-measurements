@@ -254,7 +254,13 @@ Conversions used throughout are 1 km = 10³ m, 1 mm = 10⁻³ m, 1 μm = 10⁻�
 
 Of the three images in Chapter 1, only the hair tip comes with a numerical rule. Its two divisions fix a fraction, while the choice of hair measure determines the length.
 
-The exact arithmetic is **J = B / (100 × 100) = B / 10,000**. It determines a ratio. To calculate a length, we must decide which linear measure B denotes. Dividing a cross-sectional area into 10,000 similar parts would divide the corresponding diameter by 100. The rest of this study consistently uses linear division.
+Take a hundredth of the chosen hair-tip width B, then divide that part by a hundred again.
+
+$$
+J=\frac{B}{100\times100}=\frac{B}{10\,000}
+$$
+
+This determines a ratio. To calculate a length, we must decide which linear measure B denotes. Dividing a cross-sectional area into 10,000 similar parts would divide the corresponding diameter by 100. The rest of this study consistently uses linear division.
 
 <a id="shaft"></a>
 
@@ -355,8 +361,13 @@ The succeeding eightfold steps lead to nit, louse, barley and digit. The compoun
 
 </details>
 
-**B = A / 8⁴ = A / 4,096**  
-**J = A / 40,960,000**
+$$
+B=\frac{A}{8^4}=\frac{A}{4\,096}
+$$
+
+$$
+J=\frac{B}{10\,000}=\frac{A}{40\,960\,000}
+$$
 
 The two example digits used below are 17.63 mm, a proposed architectural standard studied by R. Balasubramaniam, and 19.05 mm, the three-quarter-inch convention in the cited English Mānasāra rendering. These are two scenarios. They do not define a statistical confidence interval for ancient Indian fingers.
 
@@ -425,7 +436,17 @@ Read the seven members in succession, each eightfold. Six steps separate the fir
 | 5 | Yava | 32,768 | 2.203750 mm | 2.381250 mm |
 | 6 | Aṅgula | 262,144 | 17.630000 mm | 19.050000 mm |
 
-**Pᵥ = A / 8⁶ = A / 262,144.** Since B = 64 Pᵥ, J = 0.0064 Pᵥ. A Varāhamihira paramāṇu is **156.25 J** on the shared scale.
+$$
+P_{\mathrm{v}}=\frac{A}{8^6}=\frac{A}{262\,144}
+$$
+
+Since B contains 64 of these units, the comparison value is
+
+$$
+J=\frac{64}{10\,000}\,P_{\mathrm{v}}=0.0064\,P_{\mathrm{v}}
+$$
+
+A Varāhamihira paramāṇu is **156.25 J** on the shared scale.
 
 <a id="brahmanda"></a>
 
@@ -498,7 +519,17 @@ The succeeding eightfold steps lead to nit, louse, barley and digit. The compoun
 | 6 | Yava | 262,144 | 2.203750 mm | 2.381250 mm |
 | 7 | Aṅgula | 2,097,152 | 17.630000 mm | 19.050000 mm |
 
-**Pᵦ = A / 8⁷ = A / 2,097,152.** Here B = 512 Pᵦ and J = 0.0512 Pᵦ. One Pᵦ equals **19.53125 J**. For a common A, Pᵥ = 8 Pᵦ. Calling both units *paramāṇu* obscures this exact difference.
+$$
+P_{\beta}=\frac{A}{8^7}=\frac{A}{2\,097\,152}
+$$
+
+Here B contains 512 of the smaller units.
+
+$$
+J=\frac{512}{10\,000}\,P_{\beta}=0.0512\,P_{\beta}
+$$
+
+One Pᵦ equals **19.53125 J**. For a common A, Pᵥ = 8 Pᵦ. Calling both units *paramāṇu* obscures this exact difference.
 
 <a id="kanada"></a>
 
@@ -1317,7 +1348,23 @@ Grant three premises temporarily, each stronger than the wording requires.
 2. The minute thing in AVŚ 10.8.25 is that thread.
 3. The hair in Griffith’s interpretation of 10.8.25 can be replaced by the specific hair-tip unit B.
 
-Even with all three concessions, the strongest conclusion from the comparison is **0 < T/B < 1**. From the independently counted octaves in the two length tables, a thread thinner than Varāhamihira's atom requires **T/B < 1/64**. The Brahmāṇḍa scale requires **T/B < 1/512**. Knowing only that T/B is below 1 cannot establish either stricter bound.
+Even with all three concessions, the comparison gives only
+
+$$
+0<\frac{T}{B}<1
+$$
+
+The eightfold steps in the length tables give two stricter tests. The first uses Varāhamihira’s atom and the second uses the Brahmāṇḍa atom.
+
+$$
+T<P_{\mathrm{v}}\quad\Longleftrightarrow\quad\frac{T}{B}<\frac{1}{64}
+$$
+
+$$
+T<P_{\beta}\quad\Longleftrightarrow\quad\frac{T}{B}<\frac{1}{512}
+$$
+
+Knowing only that T/B is below 1 cannot establish either stricter bound.
 
 | Trial width, for logic only | T / Pᵥ | T / Pᵦ | Relative to the two standards |
 |:--|--:|--:|:--|
@@ -2016,19 +2063,37 @@ Fifteen laghus make the nāḍikā, two nāḍikās a muhūrta. The watch is des
 | Muhūrta | 2 | 109,350,000 | 2,880.00 s |
 | Full model day | 30 | 3,280,500,000 | 86,400.00 s |
 
-The complete multiplier is
+**Count the intervals in one day.** Multiply the successive counts through one nāḍikā, grouping the repeated factors of three and fifteen.
 
-**N = 2 × 3 × 3 × 100 × 3 × 3 × 3 × 5 × 15 × 15 × 60 = 3,280,500,000.**
+$$
+N_1=2\times 3^2\times100\times3^3\times5\times15^2=54\,675\,000
+$$
 
-This gives one nāḍikā = 54,675,000 Pₜ and one muhūrta = 109,350,000 Pₜ. The last row of the table uses 30 muhūrtas. The equivalent final factor above uses 60 nāḍikās.
+One muhūrta spans two nāḍikās, or 109,350,000 intervals. The last row uses 30 muhūrtas, equivalent to 60 nāḍikās.
 
-**Pₜ = 86,400 / N s = 26.3374485597 μs.** The exact values are 1.28 seconds per kṣaṇa and 67,500 kṣaṇas per model day.
+$$
+N=60N_1=3\,280\,500\,000
+$$
+
+**Convert one interval to seconds.** A civil day contains 86,400 seconds.
+
+$$
+P_{\mathrm{t}}=\frac{86\,400}{N}\,\mathrm{s}\approx26.3374485597\,\mathrm{μs}
+$$
+
+The exact values are 1.28 seconds per kṣaṇa and 67,500 kṣaṇas per model day.
 
 <a id="day-choice"></a>
 
 ### 7.3 Why the 60-nāḍikā choice matters
 
-To hold the length of the day fixed while changing its partition is a separate experiment. Let n be the number of nāḍikās in a day. Then N(n) = 54,675,000 n. Both the duration and the mean-turn angle scale as 60/n relative to the baseline.
+To hold the length of the day fixed while changing its partition is a separate experiment. Let n be the number of nāḍikās in a day. The count for that partition is
+
+$$
+N(n)=54\,675\,000\,n
+$$
+
+Both the duration and the mean-turn angle scale as 60/n relative to the baseline.
 
 | Assumption for one nāḍikā | Count per 24 h | Pₜ in μs | Mean rotation in μas per Pₜ |
 |:--|--:|--:|--:|
@@ -2329,15 +2394,30 @@ Civil days number 1,577,917,828. The second half gives 1,603,000,080 lunar days.
 
 </details>
 
-| Quantity | Value |
+A full turn contains 360 degrees, 21,600 arcminutes or 1,296,000 arcseconds. One interval covers exactly one part in 3,280,500,000 of that turn.
+
+$$
+\theta=\frac{360^\circ}{N}\approx0.000000109739369^\circ
+$$
+
+**In arcminutes and arcseconds**
+
+$$
+\theta=\frac{21\,600}{N}\,\mathrm{arcmin}\approx0.00000658436214\,\mathrm{arcmin}
+$$
+
+$$
+\theta=\frac{1\,296\,000}{N}\,\mathrm{arcsec}=\frac{4}{10\,125}\,\mathrm{arcsec}
+$$
+
+That is approximately 0.000395061728 arcseconds, or **395.061728395 μas**. The shadow calculation uses radians.
+
+$$
+\theta=\frac{2\pi}{N}\approx1.91531330809\times10^{-9}\,\mathrm{rad}
+$$
+
+| Angular step | Intervals |
 |:--|--:|
-| Full circle | 360° = 21,600′ = 1,296,000″ |
-| One Pₜ as a fraction of a model turn | 1 / 3,280,500,000 |
-| Degrees per interval | 0.000000109739369° |
-| Arcminutes per interval | 0.00000658436214′ |
-| Arcseconds per interval | 4/10,125″ = 0.000395061728″ |
-| Microarcseconds per interval | **395.061728395 μas** |
-| Radians per interval | **1.91531330809 × 10⁻⁹** |
 | Pₜ per arcsecond | 2,531.25 |
 | Pₜ per arcminute | 151,875 |
 | Pₜ per degree | 9,112,500 |
@@ -2351,15 +2431,39 @@ The Sūrya Siddhānta's 6 prāṇas per vināḍī, 60 vināḍīs per nāḍī 
 
 In the Sūrya Siddhānta mean-motion system, 1,582,237,828 stellar rotations minus 4,320,000 solar revolutions gives 1,577,917,828 civil days per mahāyuga. [A26](#a26)
 
-**Mean solar year = 1,577,917,828 / 4,320,000 = 365.2587564815 civil days.**  
-Mean annual advance = 0.9856026546° per civil day.
+**Mean solar year.** Divide civil days by solar revolutions. In this section T denotes the number of civil days in this year.
 
-| Frame | Operation on θ = 395.061728395 μas | Result over a civil interval |
-|:--|:--|--:|
-| Mean stellar wheel, west | θ × (1 + 1/year) | 396.143323 μas |
-| Sun's mean eastward longitude | θ / year | 1.081594 μas |
-| Net mean solar rotation, west | Difference in mean turn counts | 395.061728 μas |
-| Schematic annual motion | θ / 360 | 1.097394 μas |
+$$
+T=\frac{1\,577\,917\,828}{4\,320\,000}\approx365.2587564815
+$$
+
+The mean eastward advance in one civil day is
+
+$$
+\frac{360^\circ}{T}\approx0.9856026546^\circ
+$$
+
+**Separate the two motions.** Over one Pₜ, the stellar wheel moves west and the Sun advances east relative to it. Using θ from §8.1 gives
+
+$$
+\theta_{\mathrm{west}}=\theta\left(1+\frac{1}{T}\right)\approx396.143323\,\mathrm{μas}
+$$
+
+$$
+\theta_{\mathrm{east}}=\frac{\theta}{T}\approx1.081594\,\mathrm{μas}
+$$
+
+Subtracting the eastward advance recovers the mean solar rotation.
+
+$$
+\theta_{\mathrm{west}}-\theta_{\mathrm{east}}=\theta\approx395.061728\,\mathrm{μas}
+$$
+
+A schematic year of 360 days gives a slightly different eastward advance.
+
+$$
+\frac{\theta}{360}\approx1.097394\,\mathrm{μas}
+$$
 
 These are mean revolution counts. True ecliptic longitude and local hour angle are different coordinates. Subtracting instantaneous ecliptic longitude from sidereal angle would miss the conversion to right ascension. The daily simulation below uses right ascension. The original 1.097394 μas annual value belongs to a different calculation from the daily wheel. The ideal 395.061728 μas can denote either one stellar-turn subdivision over a stellar interval or one mean solar-turn subdivision over a civil interval. The two intervals have different durations. If one applies *only* the stellar rotation over a **civil** interval, the equinox ratio in §12.1 rises from +2.4021% to +2.6824%. This distinction cannot close the discrepancy.
 
@@ -2484,9 +2588,25 @@ Two kiṣkus make the bow, 1,000 bows the krośa, two krośas the gavyūti and t
 
 The Dvārakā Sanskrit reads *sahasrakam*, one thousand dhanus per krośa. The Brahmāṇḍa rule gives the dhanus directly. Importing “two kiṣkus” from the other system would incorrectly produce 84 in place of 96. A gavyūti is half a yojana in the first chain and a quarter in the second. Reusing the same word conceals a factor of two.
 
-**Yᴅ = 12 × 3 × 2 × 2 × 1,000 × 2 × 2 A = 576,000 A.**  
-**Yʙ = 96 × 8,000 A = 768,000 A.**  
-**Yʙ / Yᴅ = 4/3 if the digits are equal.** If they differ, multiply 4/3 by the ratio of the two physical digits.
+**Dvārakā.** Multiply 12 × 3 × 2 × 2 to obtain 144 digits per bow. The remaining factors, 1,000 × 2 × 2, give 4,000 bows per yojana.
+
+$$
+Y_{\mathrm{D}}=144\times4\,000A=576\,000A
+$$
+
+**Brahmāṇḍa.** The second chain gives 96 digits per bow and 8,000 bows per yojana.
+
+$$
+Y_{\mathrm{B}}=96\times8\,000A=768\,000A
+$$
+
+When both systems use the same digit, it cancels.
+
+$$
+\frac{Y_{\mathrm{B}}}{Y_{\mathrm{D}}}=\frac{768\,000}{576\,000}=\frac{4}{3}
+$$
+
+If the digits differ, multiply 4/3 by the ratio of the two physical digits.
 
 | Unit in metres | Dvārakā at 17.63 mm | Dvārakā at 19.05 mm | Brahmāṇḍa at 17.63 mm | Brahmāṇḍa at 19.05 mm |
 |:--|--:|--:|--:|--:|
@@ -2504,24 +2624,56 @@ The two assumed digit lengths differ by 8.05445%. That change is separate from t
 
 The internal result of 1.59 is a diameter of 1,600 Y and a circumference of √(10 × 1,600²) Y. Verse 1.60 scales a terrestrial parallel by the cosine of latitude. The Lucknow Sanskrit commentary explicitly discusses the divergence from Purāṇic values and the approximation implicit in taking ten. [A27](#a27)
 
-| Quantity | Rule | Result |
-|:--|:--|--:|
-| Earth radius | 1,600 / 2 | 800 Y |
-| Textual circumference | 1,600√10 | 5,059.644256 Y |
-| Geometric circumference using π | 1,600π | 5,026.548246 Y |
-| Difference at fixed Y | 100(√10/π − 1) | +0.65842% |
-| Inverse change in Y at fixed circumference | 100(π/√10 − 1) | −0.65412% |
+**Radius and circumference.** A diameter of 1,600 yojanas gives a radius of 800. Applying the two circle rules to the same diameter gives
+
+$$
+C_{\mathrm{text}}=1\,600\sqrt{10}\,Y\approx5\,059.644256\,Y
+$$
+
+$$
+C_{\pi}=1\,600\pi\,Y\approx5\,026.548246\,Y
+$$
+
+**Why the sign changes.** Keep the unit fixed and the textual circumference increases. Keep the physical circumference fixed and the inferred unit shrinks. The two relative changes, expressed as percentages, are
+
+$$
+\left(\frac{\sqrt{10}}{\pi}-1\right)\times100\%\approx+0.65842\%
+$$
+
+$$
+\left(\frac{\pi}{\sqrt{10}}-1\right)\times100\%\approx-0.65412\%
+$$
 
 Use the NASA Earth Fact Sheet's 6,371.000 km volumetric mean radius and 6,378.137 km equatorial radius only after obtaining the internal ratios. [References](#references)
 
-| Method | Arithmetic | km per Y |
-|:--|:--|--:|
-| Mean-radius calibration | 6,371 / 800 | **7.963750** |
-| Equatorial-radius calibration | 6,378.137 / 800 | 7.972671 |
-| Mean spherical circumference with text's √10 | 2π × 6,371 / (1,600√10) | 7.911658 |
-| Equatorial circumference with text's √10 | 2π × 6,378.137 / (1,600√10) | 7.920521 |
-| Dvārakā architectural chain | 576,000 × 17.63 or 19.05 mm | 10.154880 or 10.972800 |
-| Brahmāṇḍa chain | 768,000 × 17.63 or 19.05 mm | 13.539840 or 14.630400 |
+**Calibrate by radius.** Divide a modern radius r in kilometres by the 800 yojanas in the textual radius.
+
+$$
+Y_{\mathrm{radius}}=\frac{r}{800}
+$$
+
+**Calibrate by circumference.** Use the same radius to form a circumference in kilometres. Divide that length by the textual circumference in yojanas.
+
+$$
+Y_{\mathrm{circ}}=\frac{2\pi r}{1\,600\sqrt{10}}
+$$
+
+For example, at the equator the two methods give
+
+$$
+\frac{6\,378.137}{800}\approx7.972671\,\mathrm{km}
+$$
+
+$$
+\frac{2\pi\times6\,378.137}{1\,600\sqrt{10}}\approx7.920521\,\mathrm{km}
+$$
+
+| Earth calibration | Mean radius | Equatorial radius |
+|:--|--:|--:|
+| Kilometres per Y from radius | **7.963750** | 7.972671 |
+| Kilometres per Y from circumference | 7.911658 | 7.920521 |
+
+The architectural chains use the digit A from §9.1. Applying 17.63 mm and 19.05 mm in that order gives **10.154880 or 10.972800 km** for Dvārakā and **13.539840 or 14.630400 km** for the Brahmāṇḍa chain.
 
 Choosing an equatorial radius increases the radius calibration by 0.11202%. The difference from using √10 is larger and has a different cause. If both diameter and circumference use modern π on the same sphere, both calibrations agree exactly.
 
@@ -2562,7 +2714,13 @@ p=\frac{8(100+4)+62\,000}{20\,000}
 =\frac{62\,832}{20\,000}=\frac{3\,927}{1\,250}=3.1416.
 $$
 
-**Brahmagupta · 628 CE.** [Brāhmasphuṭasiddhānta 12.40](https://vishvasa.github.io/jyotiSham/observation/history/hindu/prakIrNam/brahmasphuTasiddhAntaH/) distinguishes *vyāvahārika*, suitable for practical use, from *sūkṣma*, finer. The practical circumference is three diameters. For the finer result he squares the diameter, multiplies by ten and takes a square root. For positive *D*, this gives *C = √(10D²) = D√10*. The same two multipliers apply to the square of the radius for area. Here “finer” compares the two rules in this verse. Āryabhaṭa’s earlier 3.1416 already lies closer to π.
+**Brahmagupta · 628 CE.** [Brāhmasphuṭasiddhānta 12.40](https://vishvasa.github.io/jyotiSham/observation/history/hindu/prakIrNam/brahmasphuTasiddhAntaH/) distinguishes *vyāvahārika*, suitable for practical use, from *sūkṣma*, finer. The practical circumference is three diameters. For the finer result he squares the diameter, multiplies by ten and takes a square root. For positive *D*, this gives
+
+$$
+C=\sqrt{10D^2}=D\sqrt{10}
+$$
+
+The same two multipliers apply to the square of the radius for area. Here “finer” compares the two rules in this verse. Āryabhaṭa’s earlier 3.1416 already lies closer to π.
 
 <details>
 <summary>A68 · Brahmagupta, Brāhmasphuṭasiddhānta 12.40 · Two levels of precision</summary>
@@ -2736,7 +2894,13 @@ $$
 | 3.1416 | 3,437.738732 | 3,438 |
 | Modern π for comparison | 3,437.746771 | 3,438 |
 
-**Can we recover the original multiplier?** Treating the integer as exact gives 10,800/3,438 = 600/191 ≈ **3.141361256545**. Its absolute error is about 89.4 times smaller than that of √10. If the original radius was rounded, treating it as exact loses information.
+**Can we recover the original multiplier?** Treating the integer as exact gives
+
+$$
+p=\frac{10\,800}{3\,438}=\frac{600}{191}\approx3.141361256545
+$$
+
+Its absolute error is about 89.4 times smaller than that of √10. If the original radius was rounded, treating it as exact loses information.
 
 Under ordinary nearest-integer rounding, every radius from 3,437.5 up to, but excluding, 3,438.5 yields the same entry. Inverting those limits gives the complete interval of compatible multipliers.
 
@@ -2770,12 +2934,15 @@ The number words record a pair of lengths. The diameter is 900,000,000,000 and t
 
 </details>
 
-| Transmitted quantity | Value |
-|:--|--:|
-| Diameter | 900,000,000,000 |
-| Circumference | 2,827,433,388,233 |
-| Their quotient | 3.141592653592222… |
-| Modern π | 3.141592653589793… |
+The transmitted diameter is 900,000,000,000 and the circumference is 2,827,433,388,233. Their ratio can be compared directly with modern π.
+
+$$
+\frac{C}{D}=\frac{2\,827\,433\,388\,233}{900\,000\,000\,000}\approx3.141592653592222
+$$
+
+$$
+\pi\approx3.141592653589793
+$$
 
 Round both values to eleven decimal places and they agree at **3.14159265359**. They diverge at twelve. The quotient is a finite rational number. The following series instead describes a limit.
 
@@ -3087,13 +3254,21 @@ The closing expression supplies 4,331,500 Y for the solar circle.
 
 </details>
 
-| Independent route | Calculation | Result |
-|:--|:--|--:|
-| Textual solar orbit | 12.86 | 4,331,500 Y |
-| Moon-to-Sun revolution ratio | 324,000 × 57,753,336 / 4,320,000 | 4,331,500.2 Y |
-| Difference | Derived minus listed | 0.2 Y, about 0.0462 ppm |
-| Mean annual solar arc per Pₜ | 4,331,500 / (365.2587564815 × N) | 0.00000361491126 Y |
-| Same arc with spherical calibration | Above × 7,963,750 mm | **28.788250 mm** |
+**Check the solar orbit.** Sūrya Siddhānta 12.86 lists a circumference of 4,331,500 Y. Scale the lunar orbit by the Moon-to-Sun revolution ratio.
+
+$$
+C_{\mathrm{Sun}}=324\,000\,Y\times\frac{57\,753\,336}{4\,320\,000}=4\,331\,500.2\,Y
+$$
+
+The calculated value exceeds the listed orbit by **0.2 Y**, about 0.0462 parts per million.
+
+**Find the arc traversed in one Pₜ.** Use the listed circumference and the number of intervals in the mean year from §8.2.
+
+$$
+\Delta s=\frac{4\,331\,500\,Y}{365.2587564815\times N}\approx0.00000361491126\,Y
+$$
+
+With the spherical calibration of 7,963,750 mm per Y, this gives **28.788250 mm**.
 
 The tiny 0.2 Y residual is consistent with a rounded tabulated integer. This is a strong internal check on the siddhāntic arithmetic. It measures agreement within the classical model and supplies no independent modern Sun–Earth distance.
 
@@ -3206,17 +3381,31 @@ A gnomon quantity is multiplied by the equinoctial shadow and divided by twelve.
 
 </details>
 
-| Quantity | Formula | Ujjain value |
-|:--|:--|--:|
-| Latitude φ | 23°10′17″ N | 23.171388889° |
-| Longitude east | 75°45′59″ E | 75.766388889° |
-| Indian standard meridian minus site longitude | 82.5° − longitude | 6.733611111° |
-| Mean noon offset after 12:00 IST | 4 minutes per degree | 26 min 56.07 s |
-| Rod H when G = A | 12 A | 211.56 or 228.60 mm |
-| Signed noon shadow, positive north | 12 tan(φ − δ) | Measured in G |
-| Equinoctial noon shadow, palabhā | 12 tan φ | 5.136115014 G |
-| Northern limit, conventional +24° | 12 tan(φ − 24°) | −0.173556 G |
-| Southern limit, conventional −24° | 12 tan(φ + 24°) | +12.945848 G |
+**Local mean noon.** The latitude φ is 23°10′17″ N (23.171388889°). The longitude is 75°45′59″ E (75.766388889°). Subtract it from the Indian standard meridian.
+
+$$
+\Delta\lambda=82.5^\circ-75.766388889^\circ=6.733611111^\circ
+$$
+
+At four minutes per degree, local mean noon falls **26 min 56.07 s after 12:00 IST**.
+
+**Signed shadow at noon.** A rod of height H = 12 G measures 211.56 or 228.60 mm when G = A. Let y be the northward position of the shadow tip. A negative value places it south of the rod.
+
+$$
+\frac{y}{G}=12\tan(\phi-\delta)
+$$
+
+At the equinox, δ vanishes. This gives the *palabhā*.
+
+$$
+\frac{y}{G}=12\tan\phi\approx5.136115014
+$$
+
+| Sun’s position | Declination | Signed noon shadow |
+|:--|--:|--:|
+| Northern limit | +24° | −0.173556 G |
+| Equinox | 0° | +5.136115014 G |
+| Southern limit | −24° | +12.945848 G |
 
 The selected site is the Vedhaśālā in Ujjain. It is a reproducible modern location, without any assumption that an ancient author stood on precisely that spot. An older survey gives 23°10′18″ N. The numerical run uses the coordinate pair above throughout. Solar noon varies with the equation of time.
 
@@ -3325,7 +3514,9 @@ At noon the meridional component is the noon shadow.
 
 Let θ = 2π/N radians and set G = A initially. Dividing the simplified displacement Hθ by J gives
 
-**K = 12 × 40,960,000 × 2π / 3,280,500,000 = 0.941414797191.**
+$$
+K=\frac{H\theta}{J}=\frac{12\times40\,960\,000\times2\pi}{3\,280\,500\,000}\approx0.941414797191
+$$
 
 This is **−5.858520281%** relative to J. It assumes the entire rotation projects straight onto a plane with scale H. It omits the declination circle and the orientation of the receiving surface.
 
@@ -3333,18 +3524,33 @@ This is **−5.858520281%** relative to J. It assumes the entire rotation projec
 
 ### 11.3 Reconstructing the shadow from a direction
 
-Set x positive east, y positive north and hour angle h positive west. Use radians in the trigonometric functions. For a vertical rod on a level plane the solar vertical component and the shadow projections are
+Set x positive east, y positive north and hour angle h positive west. Use radians in the trigonometric functions. Use c = cos φ and s = sin φ for the two latitude factors. The symbol Δs below denotes distance travelled by the tip.
+
+**Vertical component of the Sun’s direction**
 
 $$
-u=\sin\phi\sin\delta+\cos\phi\cos\delta\cos h
+u=s\sin\delta+c\cos\delta\cos h
+$$
+
+**East and north coordinates of the shadow tip.** For a vertical rod of height H on level ground, the two projections are
+
+$$
+x=H\frac{\cos\delta\sin h}{u}
 $$
 
 $$
-x=H\frac{\cos\delta\sin h}{u},\qquad
-y=H\frac{\sin\phi\cos\delta\cos h-\cos\phi\sin\delta}{u}.
+y=H\frac{s\cos\delta\cos h-c\sin\delta}{u}
 $$
 
-Only u > 0 gives a direct solar shadow. At h = 0 the tip lies on the meridian, x = 0 and y = H tan(φ − δ). Its distance from the foot obeys L = √(x² + y²) = H tan z. At fixed declination the noon length is stationary away from the zenith, yet the tip moves sideways. The change in L alone loses that motion.
+Only u > 0 gives a direct solar shadow. At h = 0 the tip lies on the meridian. Its east coordinate vanishes and its north coordinate is the signed shadow from §11.1.
+
+**Distance from the foot of the rod**
+
+$$
+L=\sqrt{x^2+y^2}=H\tan z
+$$
+
+At fixed declination the noon length is stationary away from the zenith, yet the tip moves sideways. The change in L alone loses that motion.
 
 <details>
 <summary>A33 · Other times of day and inverse construction</summary>
@@ -3409,19 +3615,32 @@ A given shadow and hypotenuse permit the inverse operation.
 
 </details>
 
-For fixed δ and an hour-angle change θ, put c = cos φ and s = sin φ. Differentiating gives
+**Distance travelled by the tip.** Hold δ fixed while the hour angle changes by a small angle θ. Differentiating the two coordinates gives two factors, a and b, for the east and north components of motion.
 
 $$
-\Delta s\simeq H\theta\frac{\cos\delta}{u^2}
-\sqrt{(c\cos\delta+s\sin\delta\cos h)^2+(\sin\delta\sin h)^2}.
+a=c\cos\delta+s\sin\delta\cos h
 $$
 
-At noon the expression reduces to a particularly useful check.
+$$
+b=-\sin\delta\sin h
+$$
+
+Combine the components to obtain the displacement to first order in θ.
 
 $$
-R_{\rm noon}=\frac{\Delta s}{J}
-= K\frac{G}{A}\frac{\cos\delta}{\cos(\phi-\delta)}
-=\frac{K(G/A)}{\cos\phi+\sin\phi\tan\delta}.
+\Delta s\simeq H\theta\,\frac{\cos\delta}{u^2}\sqrt{a^2+b^2}
+$$
+
+**At noon**, h vanishes, b is zero and both a and u reduce to cos(φ − δ). Divide the displacement by J and use K from §11.2.
+
+$$
+R_{\mathrm{noon}}=\frac{\Delta s}{J}=K\,\frac{G}{A}\,\frac{\cos\delta}{\cos(\phi-\delta)}
+$$
+
+Expanding the cosine of the difference and dividing through by cos δ gives the form used to solve for declination.
+
+$$
+R_{\mathrm{noon}}=\frac{K\,G}{A(\cos\phi+\sin\phi\tan\delta)}
 $$
 
 The derivative is a modern reconstruction using the named geometry. Neither the derivative nor the Jīva ratio appears as a formula in the Sanskrit verses. The full simulation also lets δ and the rate of h change during the day.
@@ -3440,7 +3659,17 @@ The simplified estimate and the full projection use the same interval and rod. E
 
 ### 12.1 The corrected equinox projection
 
-At equinox and meridian transit, δ = h = 0. If G = A, the correct factor is K / cos φ. Independently, the equinoctial shadow triangle gives the same factor as K × √[1 + (5.136115014/12)²].
+At equinox and meridian transit, δ = h = 0. For G = A, the noon ratio reduces to
+
+$$
+R_{\mathrm{eq}}=\frac{K}{\cos\phi}\approx1.024020545
+$$
+
+The equinoctial shadow triangle gives the same result directly from the *palabhā* measured in rod divisions.
+
+$$
+R_{\mathrm{eq}}=K\sqrt{1+\left(\frac{5.136115014}{12}\right)^2}
+$$
 
 | Case | R | Difference from J | Travel with 17.63 mm digit | Travel with 19.05 mm digit |
 |:--|--:|--:|--:|--:|
@@ -3522,19 +3751,32 @@ Alternatively scale by lunar to solar circumference, then divide by fifteen for 
 On the common-digit hypothesis, solving R = 1 at noon gives
 
 $$
-\delta_* = \arctan\left(\frac{K-\cos\phi}{\sin\phi}\right)
-=+3.212156263^\circ\approx+3^\circ12′43.76″.
+\delta_*=\arctan\left(\frac{K-\cos\phi}{\sin\phi}\right)
+$$
+
+$$
+\delta_*\approx+3.212156263^\circ\approx+3^\circ\,12'\,43.76''
 $$
 
 This is a **derived crossing condition**. The comparison value entered the equation used to find the angle. It cannot serve as independent evidence for the hypothesis. The calculation below keeps every date instead of picking the date with the smallest error.
 
-| Diagnostic question | Mathematical answer | Why it is useful |
-|:--|--:|:--|
-| Which latitude would give equality at equinox? | arccos K = 19.709473° | Ujjain is not singled out |
-| Which rod would erase the shortcut residual? | 12/K = 12.746772 A | This would fit the height |
-| Which rod would erase the Ujjain equinox residual? | 12 cos φ/K = 11.718515 A | A different correction would be required |
-| What if G is 1% larger than A? | R is 1% larger at all times | Shared scale is substantive |
-| What if both digit lengths change identically? | R is unchanged | No kilometre adjustment can recover equality |
+**Which latitude gives equality at the equinox?** Setting the equinoctial ratio to one selects a different latitude from Ujjain.
+
+$$
+\phi_*=\arccos K\approx19.709473^\circ
+$$
+
+**How tall would a fitted rod be?** The shortcut and the Ujjain equinox projection require different heights.
+
+$$
+H_{\mathrm{shortcut}}=\frac{12A}{K}\approx12.746772\,A
+$$
+
+$$
+H_{\mathrm{equinox}}=\frac{12A\cos\phi}{K}\approx11.718515\,A
+$$
+
+If G alone increases by 1%, R rises by 1% at all times. If both digits change by the same factor, G/A and R stay fixed. Changing the kilometre calibration cannot recover equality.
 
 The two fitted heights are diagnostic calculations only. All primary results retain H = 12 A. The model uses no fitted latitude, obliquity, year length, digit or declination.
 
@@ -3763,17 +4005,34 @@ This calendrical rule encodes successive equinoxes in fortnight and tithi counts
 
 </details>
 
+The mean daily change q in daylight, in minutes per day, is
+
 $$
-q=\frac{6\times48}{183}=\frac{96}{61}\ \text{minutes of daylight per day}.
+q=\frac{6\times48}{183}=\frac{96}{61}
 $$
 
 This is also 4/61 of a 24-minute nāḍikā. The ancient water measure *prastha* occurs in the verse. The ensuing conversion to a declination is our geometrical experiment. The Vedāṅga Jyotiṣa is a calendrical Vedāṅga, distinct from the Vedic Saṃhitās.
 
-**Next project the time onto Ujjain.** Choose the previously fixed φ = 23°10′17″ north. For the geometric centre of the Sun on a level horizon, set the vertical component u in §11.3 to zero. If h₀ is the positive sunset hour angle, cos h₀ = −tan φ tan δ. An hour angle of one degree takes four mean minutes. The total daylight excess over twelve hours includes morning and evening, so it is m = 8(h₀ − 90°) minutes when h₀ is in degrees. On the northern side of either equinox we obtain
+**Next project the time onto Ujjain.** Choose the previously fixed φ = 23°10′17″ north. For the geometric centre of the Sun on a level horizon, set the vertical component u in §11.3 to zero. For the positive sunset hour angle h₀ this gives
 
 $$
-m_n=\frac{96n}{61},\qquad
-\delta_n=\arctan\!\left[\frac{\sin((12n/61)^\circ)}{\tan\phi}\right].
+\cos h_0=-\tan\phi\tan\delta
+$$
+
+An hour angle of one degree takes four mean minutes. The total daylight excess over twelve hours includes morning and evening, so with h₀ in degrees the excess m in minutes is
+
+$$
+m=8(h_0-90^\circ)
+$$
+
+On the northern side of either equinox we obtain
+
+$$
+m_n=\frac{96n}{61}
+$$
+
+$$
+\delta_n=\arctan\left[\frac{\sin\left(\frac{12n}{61}^\circ\right)}{\tan\phi}\right]
 $$
 
 Here n is elapsed model days from equinoctial equality towards the northern solstice. The same magnitudes occur going backwards from the autumnal equinox in the symmetric model. The equation uses a geometric horizon, whereas published sunrise times commonly include refraction and the Sun's limb. [USNO definitions](https://aa.usno.navy.mil/faq/RST_defs)
@@ -7075,19 +7334,73 @@ The file used to generate Appendix B was checked against the saved program. This
 
 Use D in days from 2000-01-01 12:00 UT, equivalent to 17:30 IST. Use degrees in the following solar series, converting angles for software that expects radians. The numbered constants are from the US Naval Observatory's published approximation. No input was determined by minimizing the Jīva residual.
 
-| Step | Calculation |
-|:--|:--|
-| Mean anomaly | g = 357.529 + 0.98560028 D |
-| Mean longitude | q = 280.459 + 0.98564736 D |
-| Apparent ecliptic longitude | λ = q + 1.915 sin g + 0.020 sin(2g) |
-| Obliquity | e = 23.439 − 0.00000036 D |
-| Right ascension | α = atan2(cos e sin λ, cos λ) |
-| Declination | δ = asin(sin e sin λ) |
-| Equation of time, degrees | E = q − α, wrapped to [−180°, 180°) |
-| Hour angle | h = seconds from 12:00 IST / 240 + 75.766388889° − 82.5° + E |
-| Transit iteration | Start at 12:00 IST, subtract 240 h seconds five times, with h in degrees |
+**1. Mean anomaly and mean longitude.** Reduce both angles to the interval from 0° up to 360°.
 
-For each t, calculate X = x/H and Yₙ = y/H using §11.3. With b = 2 seconds, evaluate the differences X(t+b) − X(t−b) and Yₙ(t+b) − Yₙ(t−b). Their Euclidean length, divided by 2b, is the speed in rod heights per second. Multiply by (86,400/N) × 12 × 40,960,000 to get R when G = A. This avoids subtracting rounded Julian dates only microseconds apart.
+$$
+g=357.529+0.98560028\,D
+$$
+
+$$
+q=280.459+0.98564736\,D
+$$
+
+**2. Apparent ecliptic longitude and obliquity.** Apply the two periodic corrections to q and the small secular change to e.
+
+$$
+\lambda=q+1.915\sin g+0.020\sin(2g)
+$$
+
+$$
+e=23.439-0.00000036\,D
+$$
+
+**3. Right ascension and declination.** The two-argument arctangent takes the vertical component first and preserves the quadrant.
+
+$$
+\alpha=\operatorname{atan2}(\cos e\sin\lambda,\cos\lambda)
+$$
+
+$$
+\delta=\arcsin(\sin e\sin\lambda)
+$$
+
+**4. Equation of time and local hour angle.** Wrap the difference E into the interval [−180°, 180°). Let τ be seconds from 12:00 IST, negative before noon. Divide by 240 to convert seconds into degrees.
+
+$$
+E=q-\alpha
+$$
+
+$$
+h=\frac{\tau}{240}+75.766388889^\circ-82.5^\circ+E
+$$
+
+**5. Find transit.** Start at 12:00 IST. Recompute the hour angle in degrees at each estimate and subtract 240 seconds per degree. Repeat five times.
+
+$$
+\tau_{i+1}=\tau_i-240\,h(\tau_i)
+$$
+
+**6. Measure the motion.** Use §11.3 to divide the coordinates by the rod height. Write X = x/H and Yₙ = y/H. With b = 2 seconds, take differences on both sides of time t.
+
+$$
+\Delta X=X(t+b)-X(t-b)
+$$
+
+$$
+\Delta Y_n=Y_n(t+b)-Y_n(t-b)
+$$
+
+The speed v in rod heights per second and the ratio R for G = A then follow.
+
+$$
+v=\frac{\sqrt{(\Delta X)^2+(\Delta Y_n)^2}}{2b}
+$$
+
+$$
+R=v\,\frac{86\,400}{N}\times12\times40\,960\,000
+$$
+
+This avoids subtracting rounded Julian dates only microseconds apart.
 
 <a id="checks"></a>
 
