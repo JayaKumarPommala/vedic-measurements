@@ -160,15 +160,35 @@ for i,(k,(heading,els)) in enumerate(pages.items()):
             continue
         s=raw(e)
         if e.tag=='table':
-            if k=='length' and e.xpath('preceding-sibling::h3[1][starts-with(@id, "pi-")]'):
-                e.set('class','comparison')
-                headers=[txt(c) for c in e.xpath('./thead/tr/th')]
-                for row in e.xpath('./tbody/tr'):
-                    assert len(row)==len(headers)
-                    for cell,name in zip(row,headers):
-                        cell.set('data-label',name)
-                s=raw(e)
-            s='<div class="scroll" tabindex="0" role="region" aria-label="Scrollable table">'+s+'</div>'
+            # Keep native table relationships, including in the stacked view.
+            headers=e.xpath('./thead/tr/th')
+            rows=e.xpath('./tbody/tr')
+            assert headers and rows and all(len(row)==len(headers) for row in rows)
+            # Explicit roles preserve the table structure for readers whose
+            # accessibility tree follows the CSS display mode.
+            for tag,role in [('thead','rowgroup'),('tbody','rowgroup'),('tr','row'),
+                             ('th','columnheader'),('td','cell')]:
+                for node in e.iter(tag):
+                    node.set('role',role)
+            e.set('role','table')
+            for th in headers:
+                th.set('scope','col')
+            for row in rows:
+                for cell,th in zip(row,headers):
+                    cell.set('data-label',txt(th))
+                    if len(cell):
+                        # Keep rich text and links together as one flex item.
+                        value=html.Element('span')
+                        value.text,cell.text=cell.text,None
+                        value.extend(list(cell))
+                        cell.append(value)
+            if len(headers)==2 and max(len(txt(cell)) for row in rows for cell in row)<20:
+                e.set('class','compact')
+            elif k=='calendar':
+                e.set('class','daily')
+            elif max(len(txt(cell)) for row in rows for cell in row[1:])>36:
+                e.set('class','descriptive')
+            s='<div class="table-frame">'+raw(e)+'</div>'
         elif e.tag=='p' and e.find('math') is not None:s='<div class="formula">'+s+'</div>'
         if k=='calendar' and e.tag=='p' and e==els[0]:
             s+='<figure><a href="Ujjain_Shadow.png"><img loading="lazy" src="Ujjain_Shadow.png" alt="2026 modeled displacement of the Ujjain shadow at noon and crossings during daylight"></a></figure><div class="months">'+''.join(a(f'm{j+1:02}',n) for j,n in enumerate('Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split()))+'</div>'
@@ -224,6 +244,11 @@ assert anchors<=set(ids),anchors-set(ids)
 assert set(re.findall(r'<a id="([^"]+)"',source))<=set(ids)
 for x in tree.xpath('//a/@href|//img/@src|//script/@src|//link/@href'):
     if not x.startswith(('https:','http:','#')):assert (out/x.split('?',1)[0]).is_file(),x
+for table in tree.xpath('//article//table'):
+    labels=[txt(th) for th in table.xpath('./thead/tr/th[@scope="col"]')]
+    assert labels and all(labels)
+    for row in table.xpath('./tbody/tr'):
+        assert row.xpath('./td/@data-label')==labels
 assert len(tree.xpath('//article[@id="calendar"]//tbody/tr'))==365
 assert len(tree.xpath('//article[@id="calendar"]//a[@href="#m12"]'))==1
 assert len(tree.xpath('//article[@id="sanskrit"]/h4'))==len(readings)

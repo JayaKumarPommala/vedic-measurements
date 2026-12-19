@@ -210,51 +210,80 @@ document.addEventListener('keydown',e=>{
   }
 });
 
-// Keep the complete MathML in the accessibility tree. When space runs out,
-// wrap a visual copy only at top-level operators, outside fractions and roots.
+// Keep the full accessible MathML. For narrow columns, build a visual
+// continuation at relations, then at arithmetic operators if still needed.
 function layoutEquation(box, width) {
   if (!width) return;
   const source=box.firstElementChild;
   const math=source.querySelector('math');
-  const size=getComputedStyle(box).getPropertyValue('--math-size');
-  const key=width+' '+size+' '+getComputedStyle(box).fontSize;
+  const style=getComputedStyle(box);
+  const key=width+' '+style.getPropertyValue('--math-size')+' '+style.fontSize;
   if (box.dataset.layout===key) return;
   box.dataset.layout=key;
   box.querySelector('.math-wrap')?.remove();
   source.classList.remove('math-source');
   source.style.removeProperty('font-size');
-  const natural=math.getBoundingClientRect().width;
-  if (natural<=width) return;
+  const limit=width-3;
   const font=parseFloat(getComputedStyle(source).fontSize);
-  if (natural<=width*1.12) {
-    source.style.fontSize=(font*(width-2)/natural)+'px';
+  // Allow a small optical adjustment before introducing another line.
+  function fit(line, element) {
+    const natural=element.getBoundingClientRect().width;
+    if (natural<=limit) return;
+    line.style.fontSize=(font*limit/natural)+'px';
+    const actual=element.getBoundingClientRect().width;
+    if (actual>width) line.style.fontSize=(font*limit*limit/natural/actual)+'px';
+  }
+  if (math.getBoundingClientRect().width<=limit*1.07) {
+    fit(source,math);
     return;
   }
-  const tokens=[...math.querySelector('semantics > mrow').children];
+  const row=math.querySelector('semantics > mrow');
+  if (!row) {
+    fit(source,math);
+    return;
+  }
+  const tokens=[...row.children];
   const wrap=document.createElement('p');
   wrap.setAttribute('aria-hidden','true');
   wrap.className='math-wrap';
-  let group=[];
-  function emitTerm(){
-    const part=math.cloneNode(false);
-    for (const token of group) part.append(token.cloneNode(true));
-    wrap.append(part);
-    group=[];
-  }
-  let relations=0;
-  for (const token of tokens) {
-    const op=token.localName==='mo' ? token.textContent : '';
-    const relation=['=','≈','≃','⟺','≤'].includes(op);
-    if (relation) relations++;
-    if (group.length && ((relation && relations>1) ||
-        (['+','−','×','⟺'].includes(op) && group.length>=4))) emitTerm();
-    group.push(token);
-  }
-  emitTerm();
   box.append(wrap);
   source.classList.add('math-source');
-  const widest=Math.max(...[...wrap.children].map(m=>m.getBoundingClientRect().width));
-  if (widest>width) wrap.style.fontSize=Math.max(17,font*(width-3)/widest)+'px';
+  // Only consider top-level operators. Never divide a fraction, a root,
+  // a parenthesized expression, or a number with its unit.
+  const relations=new Set(['=','≈','≃','⇔','⟺','≤','≥','<','>']);
+  const arithmetic=new Set(['+','−','×']);
+  const op=i=>tokens[i]?.localName==='mo' ? tokens[i].textContent : '';
+  const breaks=[];
+  for (let i=1;i<tokens.length-1;i++) {
+    const relation=relations.has(op(i));
+    if (relation || (arithmetic.has(op(i)) && !relations.has(op(i-1)))) {
+      breaks.push({at:i,relation});
+    }
+  }
+  let start=0;
+  while (start<tokens.length) {
+    const line=math.cloneNode(false);
+    wrap.append(line);
+    function render(end) {
+      const parts=tokens.slice(start,end);
+      while (parts.at(-1)?.localName==='mspace') parts.pop();
+      line.replaceChildren(...parts.map(t=>t.cloneNode(true)));
+      return line.getBoundingClientRect().width;
+    }
+    let end=tokens.length;
+    if (render(end)>limit*1.07) {
+      const options=breaks.filter(b=>b.at>start);
+      // Prefer complete equalities. If the next relation is too far away,
+      // split the calculation into groups of factors or terms.
+      const fits=b=>render(b.at)<=limit*1.07;
+      const choices=options.slice().reverse();
+      const cut=choices.find(b=>b.relation && fits(b)) || choices.find(fits) || options[0];
+      if (cut) end=cut.at;
+      render(end);
+    }
+    fit(line,line);
+    start=end;
+  }
 }
 if ('ResizeObserver' in window) {
   const equationObserver=new ResizeObserver(entries=>{
@@ -262,4 +291,3 @@ if ('ResizeObserver' in window) {
   });
   for (const node of all('.formula')) equationObserver.observe(node);
 }
-
