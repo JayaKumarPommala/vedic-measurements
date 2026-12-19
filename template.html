@@ -5,10 +5,15 @@
 <meta name="description" content="Explore the Jīva, paramāṇu, the history of π, solar time and the length of a yojana through READING_COUNT source readings and a year of shadow calculations at Ujjain.">
 <link rel="icon" href="sun.svg"><link rel="preload" href="fonts/display.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="style.css">
+<style>:root{--leaf-edge:url(#leaf-edge)}</style>
 <script>document.documentElement.className='js';try{document.documentElement.dataset.theme=localStorage.getItem('theme')||'day';document.documentElement.dataset.size=localStorage.getItem('size')||'normal'}catch{}</script>
 <script defer src="reader.js"></script></head>
 <body>
 <svg style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<!-- Mask only the dark surround of the scanned leaf. -->
+<filter id="leaf-edge" color-interpolation-filters="sRGB">
+  <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  4 0 0 0 -0.72"/>
+</filter>
 <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.4"/><path d="m16 16 5 5"/></symbol>
 <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></symbol>
 <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>

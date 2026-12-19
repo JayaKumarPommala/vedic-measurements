@@ -31,6 +31,7 @@ for b in doc.xpath('.//blockquote'):
         b.set('lang','sa')
         if b.xpath('preceding-sibling::h4[1][@id="a71"]'):b.set('lang','pra')
         if re.search('[ഀ-ൿ]',txt(b)):b.set('lang','ml')
+        if b.find('.//br') is None and len(txt(b))>80:b.set('class','prose')
         after=b.getnext()
         if after is not None and after.tag=='p' and after.find('em') is not None:after.set('class','iast')
 for e in doc.xpath('.//a[starts-with(@href,"https://")]'):
@@ -157,6 +158,7 @@ assert download.count('<details>')==sum(map(len,locations.values()))
 
 tpl=Path('template.html').read_text().replace('READING_COUNT',str(len(readings)))
 # Refresh the stylesheet and reader script when their contents change.
+assert (out/'manuscript.webp').is_file()
 css_version=hashlib.sha256((out/'style.css').read_bytes()).hexdigest()[:12]
 tpl=tpl.replace('href="style.css"',f'href="style.css?v={css_version}"')
 sha=os.environ.get('GITHUB_SHA','')
