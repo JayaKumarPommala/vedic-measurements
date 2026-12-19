@@ -291,3 +291,37 @@ if ('ResizeObserver' in window) {
   });
   for (const node of all('.formula')) equationObserver.observe(node);
 }
+
+// Fit only quotations whose longest unbroken word exceeds the ruled area.
+// Read all widths together, and ignore height changes caused by the fit.
+const leafMetrics = new WeakMap();
+function fitLeaves(leaves) {
+  const quotes = [];
+  for (const leaf of leaves) {
+    const quote = leaf.querySelector('blockquote');
+    const width = quote.clientWidth;
+    if (!width) continue;
+    const key = width + ':' + getComputedStyle(quote).fontSize;
+    if (leafMetrics.get(leaf) === key) continue;
+    leafMetrics.set(leaf,key);
+    quotes.push(quote);
+  }
+  for (const quote of quotes) quote.style.removeProperty('--source-size');
+  const sizes = quotes.map(quote => {
+    const width = quote.clientWidth;
+    return quote.scrollWidth > width ? (width - 3) / quote.scrollWidth : 1;
+  });
+  quotes.forEach((quote,i) => {
+    // At extreme zoom keep a readable minimum and allow local scrolling.
+    if (sizes[i] < 1) quote.style.setProperty('--source-size','max(1rem,'+sizes[i]+'em)');
+  });
+}
+if ('ResizeObserver' in window) {
+  const leaves = all('.leaf');
+  const observer = new ResizeObserver(entries => fitLeaves(entries.map(entry => entry.target)));
+  for (const leaf of leaves) observer.observe(leaf);
+  document.fonts.addEventListener('loadingdone',() => {
+    for (const leaf of leaves) leafMetrics.delete(leaf);
+    fitLeaves(leaves);
+  });
+}
