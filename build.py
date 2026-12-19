@@ -174,6 +174,8 @@ for token,value in [('CHAPTERS',home),('SIDEBAR',side),('READER',articles)]:
     tpl=tpl.replace('<!--'+token+'-->','\n'.join(value))
 (out/'index.html').write_text(tpl)
 tree=html.fromstring(tpl)
+assert len(tree.xpath('//div[@class="formula"]/p/math/semantics/annotation'))==source.count('$$')//2
+assert not tree.xpath('//merror|//table//math')
 ids=tree.xpath('//@id')
 assert len(ids)==len(set(ids)),[i for i in ids if ids.count(i)>1]
 anchors={v[1:] for v in tree.xpath('//a[starts-with(@href,"#")]/@href')}
@@ -198,4 +200,4 @@ for key,targets in locations.items():
     assert passages,key
     for target in targets:
         assert passages==[txt(node) for node in tree.get_element_by_id(target).xpath('.//blockquote')],target
-print('Verified',len(anchors),'internal targets, 15 chapters,',len(readings),'readings, 365 days and all display equations.')
+print('Verified',len(anchors),'internal targets, 15 chapters,',len(readings),'readings, 365 days and',source.count('$$')//2,'equations.')
