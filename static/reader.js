@@ -36,7 +36,7 @@ function route() {
   for (const page of all('article')) page.classList.toggle('active',page===active);
   document.title = active ? active.querySelector('h1').textContent + ' · Vedic Measurements' : homeTitle;
   if (active) {
-    highlight(['sanskrit','calendar','methods'].includes(active.id) ? active.id : active.id==='overview' ? 'home' : 'contents');
+    highlight((target.id==='pi'||target.id.startsWith('pi-')) ? 'pi' : ['sanskrit','calendar','methods'].includes(active.id) ? active.id : active.id==='overview' ? 'home' : 'contents');
     for (const item of all('aside a')) item.classList.toggle('selected',item.hash==='#'+active.id);
     const link = one('aside .selected');
     if (link) one('aside').scrollTop = link.offsetTop - one('aside').clientHeight/2;

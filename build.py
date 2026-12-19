@@ -13,6 +13,7 @@ runpy.run_path('art.py')
 source=Path('study.md').read_text()
 assert 'chatgpt.com/library' not in source and 'sandbox:' not in source
 doc=html.fromstring(subprocess.run(['pandoc','-f','gfm+tex_math_dollars','--mathml','--wrap=none','--no-highlight','-t','html5'],input=source.replace(r'_{\rm noon}',r'_{\mathrm{noon}}'),text=True,check=True,capture_output=True).stdout)
+assert source.count('$$')%2==0
 assert len(doc.xpath('//math'))==source.count('$$')//2
 def txt(el):return el.text_content().strip()
 def raw(el):return html.tostring(el,encoding='unicode',with_tail=False)
@@ -79,6 +80,14 @@ for i,(k,(heading,els)) in enumerate(pages.items()):
     for e in els:
         s=raw(e)
         if e.tag=='table':
+            if k=='length' and e.xpath('preceding-sibling::h3[1][starts-with(@id, "pi-")]'):
+                e.set('class','comparison')
+                headers=[txt(c) for c in e.xpath('./thead/tr/th')]
+                for row in e.xpath('./tbody/tr'):
+                    assert len(row)==len(headers)
+                    for cell,name in zip(row,headers):
+                        cell.set('data-label',name)
+                s=raw(e)
             s='<div class="scroll" tabindex="0" role="region" aria-label="Scrollable table">'+s+'</div>'
         elif e.tag=='p' and e.find('math') is not None:s='<div class="formula">'+s+'</div>'
         if k=='calendar' and e.tag=='p' and e==els[0]:
@@ -94,12 +103,14 @@ for i,(k,(heading,els)) in enumerate(pages.items()):
         return f'<a href="#{dest}"><small>{sign}</small>{escape(name)}</a>'
     articles.append('<div class="steps">'+step(i-1,'Previous')+step(i+1,'Next')+'</div></article>')
 tpl=Path('template.html').read_text()
-# Refresh the stylesheet for returning readers whenever its contents change.
+# Refresh the stylesheet and reader script when their contents change.
 css_version=hashlib.sha256((out/'style.css').read_bytes()).hexdigest()[:12]
 tpl=tpl.replace('href="style.css"',f'href="style.css?v={css_version}"')
 sha=os.environ.get('GITHUB_SHA','')
 if re.fullmatch('[0-9a-f]{40}',sha):
     tpl=tpl.replace('</title>',f'</title>\n<meta name="revision" content="{sha}">')
+js_version=hashlib.sha256((out/'reader.js').read_bytes()).hexdigest()[:12]
+tpl=tpl.replace('src="reader.js"',f'src="reader.js?v={js_version}"')
 for token,value in [('CHAPTERS',home),('SIDEBAR',side),('READER',articles)]:
     tpl=tpl.replace('<!--'+token+'-->','\n'.join(value))
 (out/'index.html').write_text(tpl)

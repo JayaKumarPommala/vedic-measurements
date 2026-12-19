@@ -1,8 +1,8 @@
 # Vedic Measurements
 
-**From a hair tip to the shadow at Ujjain** is a Sanskrit sourcebook and numerical study of the Jīva, paramāṇu, time, distance and the yojana.
+**From the Jīva to the Cosmos** is a Sanskrit sourcebook and numerical study of the Jīva, paramāṇu, time, distance, π and the yojana.
 
-[**Visit the website**](https://jayakumarpommala.github.io/vedic-measurements/) · [Read the study on GitHub](study.md) · [Annual chart](Ujjain_Shadow.png) · [Calculation script](Ujjain_Shadow.py) · [Site builds](https://github.com/JayaKumarPommala/vedic-measurements/actions/workflows/pages.yml)
+[**Visit the website**](https://jayakumarpommala.github.io/vedic-measurements/) · [History of π](https://jayakumarpommala.github.io/vedic-measurements/#pi) · [Read the study on GitHub](study.md) · [Annual chart](Ujjain_Shadow.png) · [Calculation script](Ujjain_Shadow.py) · [Site builds](https://github.com/JayaKumarPommala/vedic-measurements/actions/workflows/pages.yml)
 
 | Part | Reading guide |
 | --- | --- |
