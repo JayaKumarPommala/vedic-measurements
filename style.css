@@ -189,11 +189,13 @@ blockquote[lang=pra],blockquote[lang=ml]{line-height:1.94}
 
 /* The photographed folio is a decorative layer. Its ruled margins stay
    narrow and its middle expands with the source text, including at zoom. */
-article blockquote[lang]{
+article .leaf{
   --margin-strip:clamp(2.1rem,10%,5.75rem);
+  font-size:1.12em;
+  margin:1.3em 0 .7em;
   position:relative;
   isolation:isolate;
-  padding:1.32em calc(var(--margin-strip) + .55em) 1.1em;
+  padding:1em calc(var(--margin-strip) + .55em) 1.1em;
   border:0;
   background:linear-gradient(#efd2a9,#efd2a9) center / 94% calc(100% - 32px) no-repeat;
   color:#321d10;
@@ -202,7 +204,7 @@ article blockquote[lang]{
   overflow-wrap:anywhere;
   line-height:1.82;
 }
-article blockquote[lang]::before{
+article .leaf::before{
   content:"";
   position:absolute;
   inset:-10px -.8%;
@@ -211,15 +213,47 @@ article blockquote[lang]::before{
   border-image:url("manuscript.webp") 12% 17% fill / 30px var(--margin-strip) stretch;
   filter:var(--leaf-edge) drop-shadow(0 2px 2px #58280821);
 }
-article blockquote[lang] p{max-width:none}
-article blockquote[lang].prose{text-align:start;text-wrap:pretty}
-article blockquote[lang] ::selection{color:#fff;background:#713012}
-[data-theme=night] article blockquote[lang]{background-image:linear-gradient(#493123,#493123);color:#ffebcb}
-[data-theme=night] article blockquote[lang]::before{filter:var(--leaf-edge) brightness(.33) saturate(1.5)}
+article .leaf blockquote[lang]{
+  font:inherit;
+  color:inherit;
+  border:0;
+  padding:0;
+  margin:0;
+  background:none;
+}
+article .leaf p{max-width:none}
+.passage-body>.leaf{margin:.58em 0}
+.leaf figcaption{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:baseline;
+  justify-content:space-between;
+  gap:.3em 1em;
+  font:calc(1.07 * var(--base))/1.44 Text,sans-serif;
+  color:#702c17;
+  padding-bottom:.74em;
+  margin-bottom:1.12em;
+  border-bottom:1px solid #9f532766;
+}
+.leaf figcaption strong{font-size:1.1em;text-align:start}
+.leaf figcaption span{margin-inline-start:auto;text-align:end}
+.leaf figcaption a{color:inherit;text-decoration-color:currentColor}
+.leaf figcaption a:hover{text-decoration-thickness:2px}
+.leaf figcaption a:focus-visible{outline-color:currentColor}
+[data-theme=night] .leaf figcaption{color:#ffdaa1;border-color:#e8bf7e66}
+article .leaf blockquote[lang].prose{text-align:start;text-wrap:pretty}
+article .leaf ::selection{color:#fff;background:#713012}
+[data-theme=night] article .leaf{background-image:linear-gradient(#493123,#493123);color:#ffebcb}
+[data-theme=night] article .leaf::before{filter:var(--leaf-edge) brightness(.33) saturate(1.5)}
 @media(max-width:600px){
-  article blockquote[lang]{--margin-strip:1.58rem;padding:1.04em calc(var(--margin-strip) + .24em) .9em}
+  .leaf figcaption{display:block;font-size:calc(1 * var(--base));padding-bottom:.62em;margin-bottom:.96em}
+  .leaf figcaption strong,.leaf figcaption span{display:block;text-align:center}
+  .leaf figcaption span{margin-top:.24em}
+  article .leaf{--margin-strip:1.58rem;padding:1.04em calc(var(--margin-strip) + .24em) .9em}
 }
 @media print,(forced-colors:active){
-  article blockquote[lang], [data-theme=night] article blockquote[lang]{background:none;color:CanvasText;padding:1em 0}
-  article blockquote[lang]::before{display:none}
+  article .leaf, [data-theme=night] article .leaf{background:none;color:CanvasText;padding:1em 0}
+  article .leaf::before{display:none}
+  article .leaf{break-inside:avoid}
+  .leaf figcaption,[data-theme=night] .leaf figcaption{color:CanvasText;border-color:CanvasText}
 }
