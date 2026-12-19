@@ -7,7 +7,7 @@ out=Path('dist')
 out.mkdir(exist_ok=True)
 (out/".nojekyll").touch()
 shutil.copytree('static',out,dirs_exist_ok=True)
-for f in ('study.md','Ujjain_Shadow.py','Ujjain_Shadow.png'):
+for f in ('Ujjain_Shadow.py','Ujjain_Shadow.png'):
     shutil.copy(f,out)
 runpy.run_path('art.py')
 source=Path('study.md').read_text()
@@ -27,8 +27,10 @@ for e in doc.xpath('./p[a[@id]]'):
     h.set('id',e[0].get('id'))
     doc.remove(e)
 for b in doc.xpath('.//blockquote'):
-    if re.search('[ऀ-ॿ]',txt(b)):
+    if re.search('[ऀ-ॿഀ-ൿ]',txt(b)):
         b.set('lang','sa')
+        if b.xpath('preceding-sibling::h4[1][@id="a71"]'):b.set('lang','pra')
+        if re.search('[ഀ-ൿ]',txt(b)):b.set('lang','ml')
         after=b.getnext()
         if after is not None and after.tag=='p' and after.find('em') is not None:after.set('class','iast')
 for e in doc.xpath('.//a[starts-with(@href,"https://")]'):
@@ -71,13 +73,45 @@ for part,g,keys in groups:
         side.append(a(k,str(n)+'. '+title(k)))
     home.append('</div></section>')
 side.append('<div class="sidegroup">Appendices</div>')
-extras={'sanskrit':'Sanskrit texts','calendar':'Ujjain calendar','methods':'Methods & sources'}
+extras={'sanskrit':'Source texts','calendar':'Ujjain calendar','methods':'Methods & sources'}
 for k,t in extras.items():side.append(a(k,t))
+# Every chapter refers to a single copy of the source reading in Appendix A.
+readings={}
+reading=None
+for el in pages['sanskrit'][1]:
+    if el.tag=='h3':reading=None
+    elif el.tag=='h4':
+        reading=el.get('id')
+        readings[reading]=(txt(el).split('. ',1)[1],[])
+    elif reading:readings[reading][1].append(el)
+assert list(readings)==[f'a{i:02}' for i in range(1,76)]
+locations={key:[] for key in readings}
+def references(el):
+    if el.tag!='p' or not txt(el).startswith('Read A'):return []
+    keys=[x[1:] for x in el.xpath('./a/@href')]
+    assert keys and all(x in readings for x in keys)
+    return keys
+def inline(key,chapter):
+    heading,body=readings[key]
+    target=f'{chapter}-{key}'
+    assert target not in locations[key],target
+    locations[key].append(target)
+    expanded=' open' if key in ('a01','a27','a42','a67','a68','a69','a70','a72','a73') else ''
+    return (f'<details class="passage" id="{target}" data-reading="{key}"{expanded}>'
+            f'<summary><span>{key.upper()}</span>{escape(heading)}</summary>'
+            +'<div class="passage-body">'+''.join(raw(node) for node in body)
+            +'<div class="passage-link">'+a(key,'View '+key.upper()+' in the appendix')+'</div></div></details>')
 articles=[]
 for i,(k,(heading,els)) in enumerate(pages.items()):
     cap='Chapter '+str(chapters.index(k)+1).zfill(2)+'  /  '+readtime(k)+' read' if k in chapters else 'Study overview' if k=='overview' else txt(heading).split('.')[0]
     articles.append(f'<article data-page="{k}" id="{k}" tabindex="-1"><div class="cap">{cap}</div><h1>{escape(title(k))}</h1>')
+    if any(references(e) for e in els):
+        articles.append('<button class="show-passages" type="button">Expand all passages in this chapter</button>')
     for e in els:
+        keys=references(e)
+        if keys:
+            articles.extend(inline(key,k) for key in keys)
+            continue
         s=raw(e)
         if e.tag=='table':
             if k=='length' and e.xpath('preceding-sibling::h3[1][starts-with(@id, "pi-")]'):
@@ -92,9 +126,11 @@ for i,(k,(heading,els)) in enumerate(pages.items()):
         elif e.tag=='p' and e.find('math') is not None:s='<div class="formula">'+s+'</div>'
         if k=='calendar' and e.tag=='p' and e==els[0]:
             s+='<figure><a href="Ujjain_Shadow.png"><img loading="lazy" src="Ujjain_Shadow.png" alt="2026 modeled displacement of the Ujjain shadow at noon and crossings during daylight"></a></figure><div class="months">'+''.join(a(f'm{j+1:02}',n) for j,n in enumerate('Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split()))+'</div>'
-        if k=='sanskrit' and e==els[0]:s+='<button class="primary" data-search="sanskrit">'+icon('search')+' Search 66 readings</button>'
+        if k=='sanskrit' and e==els[0]:s+='<button class="primary" data-search="sanskrit">'+icon('search')+f' Search {len(readings)} readings</button>'
         if k=='sanskrit' and e.tag=='h4':
-            s='<div class="back">'+a('source-index','Sanskrit index')+'</div>'+s
+            key=e.get('id')
+            context=[a(loc,'Chapter '+str(chapters.index(loc.rsplit('-',1)[0])+1)) for loc in locations[key]]
+            s='<div class="back">'+' · '.join([a('source-index','Source index')]+context)+'</div>'+s
         articles.append(s)
     nav=list(pages)
     def step(j,sign):
@@ -102,7 +138,24 @@ for i,(k,(heading,els)) in enumerate(pages.items()):
         name=title(dest) if dest!='contents' else 'Table of contents'
         return f'<a href="#{dest}"><small>{sign}</small>{escape(name)}</a>'
     articles.append('<div class="steps">'+step(i-1,'Previous')+step(i+1,'Next')+'</div></article>')
-tpl=Path('template.html').read_text()
+# Keep the public Markdown download readable offline, with the same placements.
+markdown_bodies=dict(re.findall(
+    r'^#### (A\d+)\. [^\n]+\n\n([\s\S]+?)(?=\n\n[^\n]*\[Contents\]\(#contents\))',
+    source,re.M))
+assert set(markdown_bodies)=={key.upper() for key in readings}
+def markdown_passages(match):
+    blocks=[]
+    for key in re.findall(r'\[Read (A\d+)\]',match.group()):
+        heading=escape(readings[key.lower()][0])
+        body=markdown_bodies[key]
+        assert '<a id=' not in body and '> ' in body,key
+        blocks.append(f'<details>\n<summary>{key} · {heading}</summary>\n\n{body}\n\n[View {key} in the appendix](#{key.lower()})\n\n</details>')
+    return '\n\n'.join(blocks)
+download=re.sub(r'^\[Read A\d+\].*$',markdown_passages,source,flags=re.M)
+assert download.count('<details>')==sum(map(len,locations.values()))
+(out/'study.md').write_text(download)
+
+tpl=Path('template.html').read_text().replace('READING_COUNT',str(len(readings)))
 # Refresh the stylesheet and reader script when their contents change.
 css_version=hashlib.sha256((out/'style.css').read_bytes()).hexdigest()[:12]
 tpl=tpl.replace('href="style.css"',f'href="style.css?v={css_version}"')
@@ -124,7 +177,12 @@ for x in tree.xpath('//a/@href|//img/@src|//script/@src|//link/@href'):
     if not x.startswith(('https:','http:','#')):assert (out/x.split('?',1)[0]).is_file(),x
 assert len(tree.xpath('//article[@id="calendar"]//tbody/tr'))==365
 assert len(tree.xpath('//article[@id="calendar"]//a[@href="#m12"]'))==1
-assert len(tree.xpath('//article[@id="sanskrit"]/h4'))==66
-assert len(tree.xpath('//blockquote'))==len(doc.xpath('//blockquote'))
-print('Verified',len(anchors),'internal targets, 15 chapters, 66 readings, 365 days and all display equations.')
-
+assert len(tree.xpath('//article[@id="sanskrit"]/h4'))==len(readings)
+assert len(tree.xpath('//blockquote[not(ancestor::details)]'))==len(doc.xpath('//blockquote'))
+for key,targets in locations.items():
+    assert targets, f'No chapter reference to {key}'
+    passages=[txt(node) for node in readings[key][1] if node.tag=='blockquote']
+    assert passages,key
+    for target in targets:
+        assert passages==[txt(node) for node in tree.get_element_by_id(target).xpath('.//blockquote')],target
+print('Verified',len(anchors),'internal targets, 15 chapters,',len(readings),'readings, 365 days and all display equations.')

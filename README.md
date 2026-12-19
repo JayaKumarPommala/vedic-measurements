@@ -10,7 +10,7 @@
 | II | [The thread, the atom and the composite](study.md#thread) · Chapters 4–6 |
 | III | [Time, angle and distance](study.md#time) · Chapters 7–10 |
 | IV | [Testing the shadow at Ujjain](study.md#gnomon) · Chapters 11–15 |
-| Appendices | [66 Sanskrit readings](study.md#sanskrit) · [365 days at Ujjain](study.md#calendar) · [Methods and references](study.md#methods) |
+| Appendices | [75 source readings](study.md#sanskrit) · [365 days at Ujjain](study.md#calendar) · [Methods and references](study.md#methods) |
 
 The website includes a collapsible contents page, links to individual verses and months, day and night themes, and adjustable type. Press `/` to search, with or without Latin diacritics, or type in Devanagari. Press Escape to close search. All search and display preferences stay in the browser.
 
@@ -44,3 +44,5 @@ python3 Ujjain_Shadow.py --plot
 Only chart generation requires Matplotlib. The computed shadow distances depend on the stated model and digit length. They do not establish a physical size for the Jīva.
 
 The local fonts include Cormorant Garamond, DM Sans and Noto. Their respective Open Font Licenses are included in [static/fonts](static/fonts).
+
+Each [Read A01](study.md#a01) style link in its own paragraph marks where the site displays the corresponding Appendix A text, transliteration and explanation. Multiple readings may share a line separated by a middle dot. The downloadable Markdown also includes the passages in expandable sections. The build checks that each reading appears in context and matches the appendix. The [circle readings](study.md#g67) include Sanskrit, Prakrit and Malayalam.

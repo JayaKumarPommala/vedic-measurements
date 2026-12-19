@@ -5,7 +5,7 @@ A Sanskrit sourcebook and numerical reconstruction • 18 December 2026
 
 The Śvetāśvatara Upaniṣad divides a hair tip twice by a hundred. What length does that suggest, and how does it compare with the distance a shadow travels during one *paramāṇu* of time?
 
-[Main findings](#overview) · [History of π](#pi) · [Conclusions](#conclusions) · [Sanskrit index](#sanskrit) · [2026 calendar](#calendar) · [Methods](#methods)
+[Main findings](#overview) · [History of π](#pi) · [Conclusions](#conclusions) · [Source index](#sanskrit) · [2026 calendar](#calendar) · [Methods](#methods)
 
 <a id="contents"></a>
 
@@ -50,7 +50,7 @@ The Śvetāśvatara Upaniṣad divides a hair tip twice by a hundred. What lengt
 
 | Appendix | Direct links |
 |:--|:--|
-| [A. Sanskrit texts and commentaries](#sanskrit) | [66 readings by subject](#source-index) · [Thread passages](#g42) · [Dyads and cohesion](#g57) |
+| [A. Source texts and commentaries](#sanskrit) | [75 readings by subject](#source-index) · [Thread passages](#g42) · [Dyads and cohesion](#g57) |
 | [B. Ujjain solar-noon record](#calendar) | [January–March](#m01) · [April–June](#m04) · [July–September](#m07) · [October–December](#m10) |
 | [C. Reproduction and sources](#methods) | [Run the checks](#c1) · [References](#references) · [Declination code](#c3) |
 
@@ -86,7 +86,21 @@ The Śvetāśvatara Upaniṣad divides a hair tip twice by a hundred. What lengt
 
 ### 1.1 Hair tip, thumb and indwelling self
 
-The Śvetāśvatara Upaniṣad 5.9 proposes two successive hundredfold divisions of a hair tip. Its second half also speaks of the Jīva’s capacity for infinity. The Kaṭha Upaniṣad 1.2.20 places the minute and the immense in the same description of the self. Other Kaṭha passages use a thumb-sized person in the heart. In the Sāvitrī episode, Yama draws a thumb-sized person from Satyavān’s body. These are distinct textual settings. [A01–A06](#a01)
+The Śvetāśvatara Upaniṣad 5.9 proposes two successive hundredfold divisions of a hair tip. Its second half also speaks of the Jīva’s capacity for infinity.
+
+[Read A01](#a01)
+
+The Kaṭha Upaniṣad 1.2.20 places the minute and the immense in the same description of the self.
+
+[Read A02](#a02)
+
+Other Kaṭha passages use a thumb-sized person in the heart.
+
+[Read A03](#a03) · [Read A04](#a04) · [Read A05](#a05)
+
+In the Sāvitrī episode, Yama draws a thumb-sized person from Satyavān’s body.
+
+[Read A06](#a06)
 
 <a id="terms"></a>
 
@@ -157,6 +171,8 @@ The US National Nanotechnology Coordination Office gives approximately 80,000–
 
 Both Varāhamihira and the Brahmāṇḍa Purāṇa place four eightfold transitions between the tip and a digit. This is the strongest shared numerical result in the study. The two lists can belong to a shared convention, so agreement by itself does not prove independent experimental measurements. [A07–A09](#a07)
 
+[Read A07](#a07) · [Read A08](#a08)
+
 **B = A / 8⁴ = A / 4,096**  
 **J = A / 40,960,000**
 
@@ -190,6 +206,8 @@ Both length tables below give the same hair-tip unit B. Counting the steps betwe
 
 The chapter on measuring images starts with dust seen in a beam of sunlight. Each following unit is eight times the preceding one. The chapter is numbered 57 in one Sanskrit edition and 58 in other editions. [A07](#a07)
 
+[Read A07](#a07)
+
 | Step from the smallest | Unit | Number of Pᵥ | Length at 17.63 mm per A | Length at 19.05 mm per A |
 |--:|:--|--:|--:|--:|
 | 0 | Paramāṇu | 1 | 67.253113 nm | 72.669983 nm |
@@ -207,6 +225,8 @@ The chapter on measuring images starts with dust seen in a beam of sunlight. Eac
 ### 3.2 Brahmāṇḍa Purāṇa
 
 The list in Uttarabhāga 2.117–126 introduces an additional stage below the hair tip. It also moves from the language of imperceptibility to an example involving visible dust. The linear reconstruction uses the sequence of factors, without treating a sunbeam as a calibrated microscope. [A08–A09](#a08)
+
+[Read A08](#a08)
 
 | Step from the smallest | Unit | Number of Pᵦ | Length at 17.63 mm per A | Length at 19.05 mm per A |
 |--:|:--|--:|--:|--:|
@@ -227,6 +247,8 @@ The list in Uttarabhāga 2.117–126 introduces an additional stage below the ha
 
 The Vaiśeṣika Sūtras distinguish magnitude, smallness and the size attributes of eternal substances. Śaṅkara Miśra's *Upaskāra* on 7.1.19–20 associates *parimaṇḍala* with the magnitude of the ultimate atom. The following discussion distinguishes the pervasive self and minute mind. [A10–A12](#a10)
 
+[Read A10](#a10) · [Read A11](#a11) · [Read A12](#a12)
+
 There is no aṅgula denominator in these sūtras. If a composite contains six constituents, its length depends on arrangement, gaps and what counts as extension. A line of six would span six diameters. Six equal volumes combined into a sphere would have a diameter multiplied by the cube root of six, about 1.817. These are modern illustrations of why a count alone leaves length undetermined. Neither geometry is assigned to Kaṇāda here.
 
 <a id="bhagavata-yoga"></a>
@@ -235,7 +257,11 @@ There is no aṅgula denominator in these sūtras. If a composite contains six c
 
 Bhāgavata 3.11.5 describes two paramāṇus in an aṇu and three aṇus in a trasareṇu visible in a ray. The count is six. Brahmāṇḍa 2.119 gives eight per trasareṇu. Varāhamihira uses the word paramāṇu itself for the finest visible dust in the opening analogy. A visible mote cannot safely be used to give all three systems the same absolute size. [A14–A15](#a14)
 
+[Read A14](#a14) · [Read A15](#a15)
+
 The Yogabhāṣya describes a moment through a moving atom leaving one place and reaching the next. This is a useful conceptual parallel. Its moving object is the atom, whereas Śrīdhara introduces the Sun. The passage supplies no conversion to the Bhāgavata kṣaṇa. [A13](#a13)
+
+[Read A13](#a13)
 
 | Tradition | Result derived internally | Missing for a universal scale |
 |:--|:--|:--|
@@ -277,6 +303,8 @@ This is a close match to the recollection. It cannot establish which source the 
 
 [Readings A42–A46](#a42) separate what belongs to the Sanskrit verses from the later English explanation. In the same discussion the word *sūtra* can mean a thread, an aphoristic rule, or a stretched construction line. The *sama-sūtratā* of [A23](#a23) concerns alignment. The gnomon cords of [A30](#a30) lay out directions. None of these passages gives an internal filament's length, tension, frequency or a method for measuring it. They therefore supply no new multiplier for §§2–3 or angular condition for §12. They do not establish a prediction of modern string theory.
 
+[Read A44](#a44) · [Read A45](#a45) · [Read A46](#a46)
+
 <a id="thread-test"></a>
 
 ### 4.2 The two threads in Atharvaveda 10.8.37–38
@@ -296,6 +324,8 @@ Three questions need separate answers.
 #### Reading the two mantras together
 
 [AVŚ 10.8.37–38 in full](#a42) · [Government of India Vedic Heritage Portal](https://vedicheritage.gov.in/hi/samhitas/atharvaveda-samhitas/shaunaka-samhita/kanda-10-sukta-008/) · [Word division, translations and notes](#a47)
+
+[Read A42](#a42)
 
 > **37** Whoever should know the outstretched thread on which these creatures are woven, whoever should know the thread of the thread, would know the great *brāhmaṇa*.
 >
@@ -320,6 +350,8 @@ The distinction is testable. Sanskrit can express “finer than” with an ablat
 
 The previous hymn already puts **support, indwelling and weaving** side by side. AVŚ 10.7.35 says Skambha upholds heaven and earth and enters the whole world. In 10.7.42 two figures weave. The next hymn returns to Skambha in 10.8.2. This is an internal Vedic reason to take the proposed connection seriously. It also shows why “enters” need not imply a small object fitting through an aperture. The thing entered in 10.7.35 is the entire world. [A47](#a47)
 
+[Read A47](#a47)
+
 Verse 20 attaches the same conclusion, *sa vidyād brāhmaṇaṃ mahat*, to knowing the two fire sticks. Verse 33 asks where utterances go. Verse 34 gives a second picture of dependence, with gods and humans resting like spokes in a hub. Verses 39–40 pose and answer a question about Mātariśvan. Verse 44 closes with the fearless knower of the ageless self. Read together, these are inquiries into what accounts for a manifest process or holds a plurality together. The hub illustrates why supporting something need not imply being thinner than it.
 
 The nearest apparent counterexample is **verse 25**, twelve verses before the first thread stanza. Its interpretation depends on both the reader and the recension.
@@ -333,6 +365,8 @@ The nearest apparent counterexample is **verse 25**, twelve verses before the fi
 
 In 10.8.25, *ekam* is neuter, “one thing.” The repeated *ekam* leaves room for uncertainty over the things compared. The feminine *pariṣvajīyasī* agrees with *devatā* and conveys a stronger embrace or grasp. Reading that second comparison as a second reduction in size loses the change in vocabulary. The stanza never calls its minute thing *sūtra*. Paippalāda 16.103.10 itself uses the image of a stretched *tantu* later in the same hymn, without identifying it with the point in 16.103.2. [A47–A48](#a47)
 
+[Read A48](#a48)
+
 **What a direct commentator adds.** Trivedī reads the first thread as a cause underlying visible effects and the next as the cause of that cause. His explanation of verse 25 also speaks of the subtlety of Paramātman. This supplies a possible common divine referent in his interpretation. It still gives no comparison of a thread's width with a *paramāṇu*. The usual commentary attributed to Sāyaṇa has a gap at Book 10. Trivedī's gloss must be credited to him. [Witness and attribution note](#a47)
 
 <a id="support"></a>
@@ -341,13 +375,23 @@ In 10.8.25, *ekam* is neuter, “one thing.” The repeated *ekam* leaves room f
 
 **Vedic weaving.** In Ṛgveda 1.164.5 the seers stretch out seven threads for weaving. The count belongs to the threads. Nothing says to divide each thread into seven. Paippalāda 16.103.10 likewise places a stretched thread in a setting of seven birds and a chant. These parallels establish a shared image. Neither supplies a rule of repeated subdivision. [A48–A49](#a48)
 
+[Read A49](#a49)
+
 **A thread and what governs it.** In the dialogue with Uddālaka, Bṛhadāraṇyaka 3.7.1 asks about both a binding thread and an inner controller. Yājñavalkya identifies the thread as *vāyu* in 3.7.2. In 3.7.7 he describes the one who stands within Vāyu, whom Vāyu does not know, and who governs Vāyu from within. This is the closest Upaniṣadic model for the two levels. The Upaniṣad gives them distinct names. Calling the controller “the thread of the thread” is a comparison with the Atharvaveda. [A43](#a43) · [A50](#a50)
+
+[Read A43](#a43)
 
 **A second dialogue checks the meaning of “within.”** Gārgī asks what the world is woven on and then what space itself is woven on. The answers in 3.8.7–11 move from *ākāśa* to the imperishable *akṣara*. In between, 3.8.8 explicitly denies four predicates of size, gross, minute, short and long. Śaṅkara calls these four denials of magnitude. A limit of zero thickness would still assign a magnitude and goes beyond this interpretation. [A50](#a50)
 
+[Read A50](#a50)
+
 **The closest Upaniṣadic case for subtlety.** Muṇḍaka 2.2.2 calls imperishable Brahman minute even among minute things. In 2.2.5 heaven, earth, the intermediate region, mind and breaths are woven on the one self. Here both ideas occur within four mantras. Śaṅkara illustrates the small things with *śyāmāka*, a small grain, and supplies the opposite comparison with the earth. His gloss on Kaṭha 1.2.20 uses the same two examples. This supports reading subtlety and comprehensiveness together. It leaves the choice of a particular atom standard unjustified. [A51](#a51)
 
+[Read A51](#a51)
+
 **A passage that brings both images especially close.** In the Mahābhārata, Bhīṣma praises the same divine addressee through beads on a string, a garland on an enduring thread, and the four extremes of fineness, vastness, weight and excellence. The argument for a common referent is strong here. The shift from fineness to weight and excellence shows why selecting only the first epithet as a diameter needs additional evidence. [A52](#a52)
+
+[Read A52](#a52)
 
 <a id="thread-glosses"></a>
 
@@ -365,9 +409,13 @@ In 10.8.25, *ekam* is neuter, “one thing.” The repeated *ekam* leaves room f
 
 [Purāṇic readings A53–A54](#a53) · [Commentaries and quotation A55](#a55)
 
+[Read A53](#a53) · [Read A54](#a54) · [Read A55](#a55)
+
 **How close is Madhva's evidence?** The expression *tasyāpi sūtram* means “the thread even of him.” The preceding line names Vāyu, and the following words identify Viṣṇu. This is more specific than the Atharvavedic wording. The commentary includes it in a quoted block labelled *iti prāmāṇye*. It is independent evidence for a traditional interpretation of a double support. The stanza belongs to the commentary’s quotation block. The block gives no explicit reference to AVŚ 10.8.37. Its separate transmission has not been established here.
 
 **The strongest positive evidence for the word “finer.”** A related philosophical text, Yoga Vāsiṣṭha 3.10.32, goes as far as *paramāṇor api paraṃ tad aṇīyo hy aṇīyasaḥ*. A close rendering is “That is beyond even the ultimate atom, finer indeed than the fine.” The first clause uses *param*, “beyond.” The second supplies the comparative. Verse 33 immediately calls the same reality immensely extended because direction, time and the like do not delimit it. Both halves of the argument matter. [A56](#a56)
+
+[Read A56](#a56)
 
 A reader who takes the innermost support to be Brahman can therefore describe it as **subtler than the atom** on the strength of an explicit Sanskrit parallel. This synthesis requires identifying the ultimate realities described across texts. Yoga Vāsiṣṭha does not call its subject *sūtra* in these lines, and the Vedic stanzas do not call their thread a *paramāṇu*. The distinction is decisive for physical measurement.
 
@@ -439,6 +487,8 @@ The two uses of *saṃyoga* in the first two rows have different participants an
 
 “Then, when a pair of ultimate atoms comes into conjunction, a dyad arises.” This is Annambhaṭṭa’s *Dīpikā* in the discussion of air and the production of composite substances. It is a later explicit formulation. The earlier sūtras give the principles from which to reconstruct it. [A57–A58](#a57) · [A62](#a62)
 
+[Read A62](#a62)
+
 “Dyad” is the useful translation. “Molecule” can suggest a broad analogy with a composite of atoms, but the text gives no chemical species, valence, electron distribution or binding energy. Its *paramāṇus* belong to an account of earth, water, fire and air. In particular, “water atom” here means a basic constituent **of the water kind** in that theory. Substituting a hydrogen atom or an H₂O molecule would change the model.
 
 <a id="dyad-sutras"></a>
@@ -446,6 +496,8 @@ The two uses of *saṃyoga* in the first two rows have different participants an
 ### 5.2 Reconstructing the cause from the sūtras
 
 Start with the Vaiśeṣika Sūtra and temporarily set aside the creation narrative, the Vedic thread and the later textbook definition. The numbers below follow the *Upaskāra* sequence. [A57](#a57) records a numbering difference.
+
+[Read A57](#a57)
 
 | Step | Passage | Inference and its limit |
 |--:|:--|:--|
@@ -463,6 +515,8 @@ Start with the Vaiśeṣika Sūtra and temporarily set aside the creation narrat
 #### Why the name *asamavāyi-kāraṇa* matters
 
 The prefix *a-* can be misleading. The conjunction really does inhere in the atoms. The dyad does **not** inhere in the conjunction. It inheres in those same atoms. This is why the conjunction counts as a non-inherent cause **of the dyad**. The classification depends on which effect one has chosen to explain. [A58](#a58) · [A61–A62](#a61)
+
+[Read A58](#a58)
 
 | Causal role for the new whole | Cloth example | Dyad example |
 |:--|:--|:--|
@@ -482,6 +536,8 @@ The word *samavāya* names a **relation**. The phrase *samavāyi-kāraṇa* name
 
 In his chapter on conjunction Praśastapāda starts with an earth atom E₁ already touching a water atom W₁. A second earth atom E₂ meets E₁ and a second water atom W₂ meets W₁. Two dyads arise. Śaṅkara Miśra explicitly calls the earlier earth–water contact non-productive of such a substance. [A60](#a60)
 
+[Read A60](#a60)
+
 | Pair | Contact present? | Product in this example |
 |:--|:--:|:--|
 | E₁ and W₁ | Yes | No earth–water dyad |
@@ -498,6 +554,8 @@ This counterexample defeats the rule “contact by itself always makes a whole.�
 
 Praśastapāda’s section on disjunction traces overlapping events. Following just the events relevant to the first dyad gives this sequence. [A61](#a61)
 
+[Read A61](#a61)
+
 1. Motion in a constituent produces disjunction (*vibhāga*) from the other constituent.
 2. Disjunction destroys the conjunction responsible for producing the substance.
 3. Loss of that conjunction destroys the dyad. Its two ultimate constituents persist.
@@ -512,6 +570,8 @@ The test distinguishes **the loss of contact** from **the loss of a constituent*
 
 Nyāya Sūtra 2.1.35 appeals to holding and pulling. Grasp one part of a pot and the whole can move. In the debate preserved by Vātsyāyana, an objector proposes *saṅgraha*, cohesion accompanying conjunction. A loose dust heap behaves differently from objects held together by lac. The contrast challenges an inference from moving together to being one new whole. The ensuing discussion asks what accounts for judging a thing to be one. [A63](#a63)
 
+[Read A63](#a63)
+
 This distinction matters when “binding” means adhesion. Praśastapāda treats *sneha* as a distinctive quality of water that contributes to cohesion. Annambhaṭṭa uses the clumping of powder as the example. Bhāgavata 3.26.43 also lists *piṇḍana*, formation into a mass, among the functions of water. These examples explain why particles can clump. A water-specific quality does not supply a general cause for the first **air** dyad, and the objection about cohesion cannot simply be assigned to every Nyāya author as a settled doctrine.
 
 <a id="first-motion"></a>
@@ -519,6 +579,8 @@ This distinction matters when “binding” means adhesion. Praśastapāda treat
 ### 5.4 What initiates motion? Could it be Sūtrātman?
 
 **The root statement.** Vaiśeṣika Sūtra 5.2.13 attributes the initial action of atoms and mind to *adṛṣṭa*, literally the unseen. The noun being explained is *karma*, action or motion. The verse gives no magnitude or direction of an attractive interaction between atoms. In the *Upaskāra*, the adjective “initial” points to the beginning of creation, when ordinary impulse and impact are unavailable. Śaṅkara Miśra distinguishes later cases where a known cause suffices. [A59](#a59)
+
+[Read A59](#a59)
 
 **The developed creation account.** In Praśastapāda’s account, when Maheśvara wills creation, the accumulated unseen dispositions of selves become operative. Conjunctions conditioned by these dispositions give rise to motion in air atoms. Mutual conjunctions of the atoms then produce air through a series beginning with dyads. During cosmic dissolution the dispositions cease operating, motions separate constituents and their conjunctions lapse. The earlier sūtra names *adṛṣṭa*. The later account adds the Lord, selves and a cosmic sequence. It would be misleading to assign every detail of that sequence to Kaṇāda’s one sentence.
 
@@ -532,6 +594,8 @@ This ordering also tests the proposal that **Vāyu itself binds the first atoms*
 | Viṣṇu Purāṇa 1.2.52–54 and Bhāgavata 3.26.50 | Dissimilar cosmic principles require association and an ordering presence for creation. | The product and the materials differ from those of the Vaiśeṣika dyad. [A64](#a64) |
 | Bhāgavata 11.24.6 with Śrīdhara, Jīva Gosvāmin and the stanza quoted by Madhva | Activity, cognition, the thread-self and its own sustainer | The passage on support names Vāyu and Viṣṇu. None of the cited glosses says that *Sūtrātman* is the conjunction of two atoms. [A55](#a55) |
 
+[Read A64](#a64)
+
 There is a genuine common question here. What makes a plurality act as a connected whole? A theological account might supply an ultimate source of order for the entire process. The technical claim that *Sūtrātman* is identical with *adṛṣṭa*, *saṃyoga* or *samavāya* would require a further statement equating these terms. I found no such statement in the passages examined.
 
 <a id="dyad-comparison"></a>
@@ -542,9 +606,13 @@ There is a genuine common question here. What makes a plurality act as a connect
 
 **Check what each author means by a whole.** In Bhāgavata 3.11.1, Śrīdhara Svāmin explains the atom apart from the aggregate. He glosses the appearance of unity as the cognition of a whole and explicitly refers to the rejection of such a whole in Canto 5. His quoted phrase leads to **5.12.9**, which questions the mental construction of atoms themselves. On the same verse Madhva quotes an objection to Kaṇāda’s view that an atom has no parts. The quotation allows indefinitely many parts below the limit of discrimination. This opens a question of divisibility without identifying any part as a thread. These are substantive differences from the Vaiśeṣika account of a real new substance composed of enduring partless atoms. [A65](#a65)
 
+[Read A65](#a65)
+
 **Check the term *samavāya* in a measurement list.** Vāyu Purāṇa, Uttarārdha 39.119 and the parallel Brahmāṇḍa passage count **eight** ultimate units in the grouping called a *trasareṇu*. The grammatical construction speaks of the aggregation of eight. It does not specify the relation of one effect to its constitutive causes in the technical sense of 7.2.26. Treating the two near-identical lists as separate independent discoveries would also overstate the evidence. [A08](#a08) · [A64](#a64)
 
 **A critic tests the causal story.** Śaṅkara on Brahma Sūtra 2.2.12 first reconstructs the atomic account using threads and cloth, motion, contact and dyads. He then asks how an unconscious *adṛṣṭa* can initiate motion at the right moment. On 2.2.13 he questions whether positing inherence to connect a distinct dyad to its parts generates a regress. Praśastapāda treats inherence as a basic relation. The dispute is whether that explanatory stopping point is justified. Śaṅkara’s account of the position he attacks is evidence for its structure, and his objections establish that it was contested. [A66](#a66)
+
+[Read A66](#a66)
 
 **Independent verdict.** Production, the mixed-contact example and destruction select the same relationship in the Vaiśeṣika sources. The pair’s **productive conjunction** explains which two atoms make the dyad. **Inherence** explains how the resulting whole belongs to them. **Adṛṣṭa** helps explain the initial motion in the creation account. **Sūtrātman** supplies a parallel account of sustaining the world. The evidence does not select a microscopic thread, a numerical force or a modern chemical bond.
 
@@ -607,6 +675,8 @@ So far we have compared lengths and counted constituents. In Bhāgavata 3.11 the
 
 The root verse at Bhāgavata 3.11.4 has *paramāṇutām*, the state of minuteness. The more specific *paramāṇu-deśam* occurs in Śrīdhara's explanation. The phrase is the object of *atikrāmati*, “traverses”. The construction *yāvatā … tāvān kālaḥ* identifies the time taken. [A14–A18](#a14)
 
+[Read A14](#a14) · [Read A17](#a17)
+
 | Source | What it adds | Limit |
 |:--|:--|:--|
 | Bhāgavata 3.11.3–4 | Infers fine and gross intervals by what time encompasses | No angle or radius |
@@ -623,6 +693,8 @@ A spatial comparison motivates a time interval. An angle can then be derived fro
 ### 7.2 The sequence of time units
 
 The model applies the 2 × 3 material grouping proportionally to the first temporal units. Jīva's comment on 3.11.5 supports shared names for material and temporal levels. The conversion still involves an interpretive step. The first explicit time bridge is three trasareṇus at the truṭi. Śrīdhara reads the vedha as one hundred truṭis. [A15–A17](#a15)
+
+[Read A15](#a15)
 
 | Unit | Count of preceding unit | Pₜ per unit | Duration at a civil day of 86,400 s |
 |:--|--:|--:|--:|
@@ -661,6 +733,8 @@ To hold the length of the day fixed while changing its partition is a separate e
 
 The second row illustrates the effect of a different partition. It is excluded from the annual run. The fifteen-ghaṭikā quarter of a full circuit in §10.1 independently supports the sixty-part convention for that circuit.
 
+[Read A25](#a25)
+
 <a id="water-clock"></a>
 
 ### 7.4 Water clock, watches and calendars
@@ -668,6 +742,8 @@ The second row illustrates the effect of a different partition. It is excluded f
 Bhāgavata 3.11.9 gives a physical water-clock prescription using six palas, a four-aṅgula length, four gold māṣas and a prastha of water. It does not directly state the modern mass, aperture diameter, vessel geometry or discharge coefficient. A four-aṅgula length in this construction cannot be substituted for a four-aṅgula hole diameter.
 
 Verses 8–10 speak of six or seven nāḍikās in a watch and four watches each for day and night. Śrīdhara discusses twilight and variation. Multiplying a single watch count by eight does not by itself give sixty. The model adopts a conventional sixty-nāḍikā day, independently attested for a **sidereal** day at Sūrya Siddhānta 1.12. Assigning exactly 86,400 s is a separate **mean solar** normalization.
+
+[Read A16](#a16)
 
 | Longer unit | Rule in Bhāgavata 3.11.10–14 | Caution |
 |:--|:--|:--|
@@ -692,11 +768,15 @@ Chapter 7 gives a duration. The angle swept out during that duration depends on 
 
 A rider on a potter's wheel can travel with it while walking relative to it. In the Bhāgavata analogy the ant's own motion is detected through changes of position on the wheel. The analogous solar coordinate is progress against stars and zodiacal signs. The wheel supplies a different motion. [A18–A20](#a18)
 
+[Read A20](#a20) · [Read A19](#a19) · [Read A18](#a18)
+
 <a id="turn"></a>
 
 ### 8.1 Angle per equal subdivision of one turn
 
 Sūrya Siddhānta 1.28 gives 60 vikalās per kalā, 60 kalās per degree, 30 degrees per sign, and 12 signs per turn. [A26](#a26)
+
+[Read A26](#a26)
 
 | Quantity | Value |
 |:--|--:|
@@ -747,6 +827,8 @@ To turn the angular displacement into an arc length, we need the size of the cir
 ### 9.1 Ratios within each measurement system
 
 The Dvārakā commentaries quote a chain of units in an architectural context. The Brahmāṇḍa Purāṇa gives another in a cosmographic discussion. [A09](#a09) and [A24](#a24)
+
+[Read A09](#a09) · [Read A24](#a24)
 
 | Step | Dvārakā commentaries | Brahmāṇḍa Purāṇa |
 |:--|:--|:--|
@@ -818,12 +900,9 @@ For a diameter *D* and circumference *C*, write *p* for the chosen multiplier in
 
 **Āryabhaṭa · 499 CE.** The [Āryabhaṭīya, Gaṇitapāda 10](https://sa.wikisource.org/wiki/आर्यभटीयम्/पादः_२) gives a diameter and a near circumference. The key word is *āsanna*, “close.”
 
-> चतुरधिकं शतमष्टगुणं द्वाषष्टिस्तथा सहस्राणाम् ।  
-> अयुतद्वयविष्कम्भस्य आसन्नो वृत्तपरिणाहः ॥
+[Read A67](#a67)
 
-*caturadhikaṃ śatam aṣṭaguṇaṃ dvāṣaṣṭis tathā sahasrāṇām | ayutadvayaviṣkambhasya āsanno vṛttapariṇāhaḥ ||*
-
-The verse gives the arithmetic in order. Add four to a hundred, multiply by eight, then add sixty-two thousand. Divide by twice ten thousand. The Sanskrit here uses normalized word division and sandhi.
+The verse gives the arithmetic in order. Add four to a hundred, multiply by eight, then add sixty-two thousand. Divide by twice ten thousand.
 
 $$
 p=\frac{8(100+4)+62\,000}{20\,000}
@@ -832,19 +911,33 @@ $$
 
 **Brahmagupta · 628 CE.** [Brāhmasphuṭasiddhānta 12.40](https://vishvasa.github.io/jyotiSham/observation/history/hindu/prakIrNam/brahmasphuTasiddhAntaH/) distinguishes *vyāvahārika*, suitable for practical use, from *sūkṣma*, finer. The practical circumference is three diameters. For the finer result he squares the diameter, multiplies by ten and takes a square root. For positive *D*, this gives *C = √(10D²) = D√10*. The same two multipliers apply to the square of the radius for area. Here “finer” compares the two rules in this verse. Āryabhaṭa’s earlier 3.1416 already lies closer to π.
 
+[Read A68](#a68)
+
 **The transmitted Sūrya Siddhānta.** [Verse 1.59](#a27) applies that square-root construction to Earth. The [Sanskrit commentary](https://www.csu-lucknow.edu.in/e-books/suryasiddhant/p40.html) explains the choice of ten. The work has a complex transmission history, so this comparison leaves its position relative to Āryabhaṭa open. [Its sine table](#pi-radius) poses a different question.
+
+[Read A27](#a27)
 
 **Śrīpati · eleventh century.** The *Siddhāntaśekhara*, *Vyaktagaṇitādhyāya* 35, again prescribes √10. The instruction *viṣkambhavarge daśabhir vinighne padīkṛte* starts with the squared diameter, multiplies by ten and extracts the root. [J. Dhammaloka’s edition and translation, §2.3.3.9, pp. 90–91](https://www.academia.edu/76774122/%C5%9Ar%C4%ABpatis_arithmetic_in_the_Siddh%C4%81nta%C5%9Bekhara_and_Ga%E1%B9%87itatilakac_edition_translation_and_mathematical_and_historical_analysis) gives the verse and its companion area rule.
 
+[Read A69](#a69)
+
 **Bhāskara II · twelfth century.** The [Līlāvatī, circumference rule and commentary](https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html) pairs 22/7 for ordinary work with 3,927/1,250 for finer work. Divide both numbers in Āryabhaṭa’s fraction by 16 and the second ratio follows exactly. That proves numerical equivalence. The arithmetic alone cannot identify how the fraction reached each author.
 
-**Other witnesses.** The Jaina [Tiloyapaṇṇattī IV.50–57](https://jainqq.org/explore/022405/99) records a large circumference in successively smaller units. For a diameter of 100,000, √10 predicts 316,227.766… units, consistent with [R. C. Gupta’s reconstruction](https://indianshm.org/images/indianshm/contents/article/CircumferenceJambudvipaInJainaCosmography1975d.pdf#page=6). Inferring a multiplier from a count carries less evidence than an explicit instruction. Gupta’s [survey of π in India](https://vibha.bvmap.org/Content/StudyMaterials/English/Encyclopedia%20of%20Classical%20Indian%20Sciences%20-%20Selin_Narasimha%20%282007%29.pdf#page=339) also associates 3,927/1,250 with Lalla and Bhaṭṭotpala. Their exact passages remain unconfirmed here.
+[Read A70](#a70)
+
+**Other witnesses.** The Jaina [Tiloyapaṇṇattī IV.50–57](https://jainqq.org/explore/022405/99) records a large circumference in successively smaller units. For a diameter of 100,000, √10 predicts 316,227.766… units, consistent with [R. C. Gupta’s reconstruction](https://indianshm.org/images/indianshm/contents/article/CircumferenceJambudvipaInJainaCosmography1975d.pdf#page=6). Inferring a multiplier from a count carries less evidence than an explicit instruction.
+
+[Read A71](#a71)
+
+Gupta’s [survey of π in India](https://vibha.bvmap.org/Content/StudyMaterials/English/Encyclopedia%20of%20Classical%20Indian%20Sciences%20-%20Selin_Narasimha%20%282007%29.pdf#page=339) also associates 3,927/1,250 with Lalla and Bhaṭṭotpala. Their exact passages remain unconfirmed here.
 
 <a id="pi-radius"></a>
 
 ### 9.4 What the sine radius of 3,438 can tell us
 
 The [Sūrya Siddhānta sine table](#a28) ends at a quarter turn. At that angle the half-chord, or *jyā*, equals the radius. The last entry is **3,438**. To compare the table with the circumference rules, take one arcminute of arc length on the reference circle as the unit. A full turn then measures 360 × 60 = 21,600 units.
+
+[Read A28](#a28)
 
 $$
 R=\frac{21\,600}{2p}=\frac{10\,800}{p}.
@@ -875,6 +968,8 @@ The Kerala tradition changed what a reader could do with a rule. A fixed fractio
 
 **Two different records survive.** Nīlakaṇṭha and Śaṅkara Vāriyar transmit a circumference attributed to Mādhava of Saṅgamagrāma, who worked around 1400. Śaṅkara Vāriyar also records a rule that alternately subtracts and adds multiples of the diameter divided by successive odd integers. [K. Ramasubramanian and M. D. Srinivas, §13, equation 111 and §13.1](https://iks.iitgn.ac.in/wp-content/uploads/2016/02/Development-of-Calculus-in-India-K-Ramasubramanian-MD-Srinivas-2010.pdf#page=56) distinguish the two records.
 
+[Read A72](#a72)
+
 | Transmitted quantity | Value |
 |:--|--:|
 | Diameter | 900,000,000,000 |
@@ -884,13 +979,21 @@ The Kerala tradition changed what a reader could do with a rule. A fixed fractio
 
 Round both values to eleven decimal places and they agree at **3.14159265359**. They diverge at twelve. The quotient is a finite rational number. The following series instead describes a limit.
 
+[Read A73](#a73)
+
 $$
 \frac{\pi}{4}=1-\frac13+\frac15-\frac17+\frac19-\cdots
 $$
 
 Four terms give 304/105 ≈ 2.895238 for π. Five give 1,052/315 ≈ 3.339683. These bracket π, but convergence is slow. After *N* terms the next omitted term bounds the error in π by 4/(2N + 1). The existence of the recorded fraction alone cannot tell us which summation procedure produced it.
 
-**What later commentators explained.** In his [commentary on Āryabhaṭa’s rule](https://iks.iitgn.ac.in/wp-content/uploads/2016/02/Development-of-Calculus-in-India-K-Ramasubramanian-MD-Srinivas-2010.pdf#page=40), Nīlakaṇṭha discusses why a unit that measures the diameter exactly leaves a fractional remainder around the circumference. That is an argument about incommensurability. This passage alone supplies no full proof of irrationality. Jyeṣṭhadeva’s [Malayalam Yuktibhāṣā, chapter 6](https://ganita.souravkulkarni.com/yuktibhasha/content/chapter_06.html) develops the geometry and reasoning behind the circle methods.
+**What later commentators explained.** In his [commentary on Āryabhaṭa’s rule](https://iks.iitgn.ac.in/wp-content/uploads/2016/02/Development-of-Calculus-in-India-K-Ramasubramanian-MD-Srinivas-2010.pdf#page=40), Nīlakaṇṭha discusses why a unit that measures the diameter exactly leaves a fractional remainder around the circumference. That is an argument about incommensurability. This passage alone supplies no full proof of irrationality.
+
+[Read A74](#a74)
+
+Jyeṣṭhadeva’s [Malayalam Yuktibhāṣā, chapter 6](https://ganita.souravkulkarni.com/yuktibhasha/content/chapter_06.html) develops the geometry and reasoning behind the circle methods.
+
+[Read A75](#a75)
 
 <a id="pi-yojana"></a>
 
@@ -935,6 +1038,8 @@ The unit systems can now be tested on their own terms. We first compare fraction
 
 The full Mānasottara circuit is 9 crore + 51 lakh = 95,100,000 Y. Śrīdhara's gloss on “with an excess” supplies 25,000 Y for the quarter, yielding 22,500,000 + 1,250,000 + 25,000 = 23,775,000 Y. Four quarters reproduce the complete circuit. These are linked checks of the same account. [A21–A23](#a21)
 
+[Read A21](#a21) · [Read A22](#a22) · [Read A23](#a23)
+
 | Input | Pₜ in interval | Y per Pₜ | Implied Y per day | Difference from circuit |
 |:--|--:|--:|--:|--:|
 | Full circuit, 95,100,000 Y | 3,280,500,000 | 0.02898948331 | 95,100,000 | +0.0000% |
@@ -962,6 +1067,8 @@ Even under the Dvārakā hypothesis the mean path is about 16,698 aṅgulas per 
 ### 10.2 The orbital cross-check in Sūrya Siddhānta 12
 
 The text relates angle and length on different circles. A terrestrial meridian arc for declination δ in degrees has length Cₑδ/360. An orbital arc s on a circle C has angular extent **21,600 s/C arcminutes**. The lunar reference circumference of 324,000 Y gives 15 Y per arcminute. The same angle on the solar circle spans approximately 200.53241 Y per arcminute. [A28–A29](#a28)
+
+[Read A29](#a29)
 
 | Independent route | Calculation | Result |
 |:--|:--|--:|
@@ -993,7 +1100,11 @@ An orbital arc follows a circle in the astronomical model. A shadow tip moves ac
 
 Sūrya Siddhānta 3.1–5 describes a level surface, a circle and a central rod. Mark where the shadow tip enters and leaves the circle. The two points support the construction of the east–west and north–south axes. The commentary discusses the small correction when declination changes between observations. [A30–A34](#a30)
 
+[Read A30](#a30)
+
 The phrase *kalpanād dvādaśāṅgulam* and its gloss describe twelve equal marks. Burgess explains the scale convention in the notes to 3.1–5. The choice of an actual twelve-finger rod is legitimate, but an instrument divided into twelve equal parts does not by itself fix the height in millimetres. That is why G and A were defined separately.
+
+[Read A34](#a34)
 
 | Quantity | Formula | Ujjain value |
 |:--|:--|--:|
@@ -1008,6 +1119,8 @@ The phrase *kalpanād dvādaśāṅgulam* and its gloss describe twelve equal ma
 | Southern limit, conventional −24° | 12 tan(φ + 24°) | +12.945848 G |
 
 The selected site is the Vedhaśālā in Ujjain. It is a reproducible modern location, without any assumption that an ancient author stood on precisely that spot. An older survey gives 23°10′18″ N. The numerical run uses the coordinate pair above throughout. Solar noon varies with the equation of time.
+
+[Read A31](#a31) · [Read A32](#a32)
 
 <a id="shortcut"></a>
 
@@ -1035,6 +1148,8 @@ y=H\frac{\sin\phi\cos\delta\cos h-\cos\phi\sin\delta}{u}.
 $$
 
 Only u > 0 gives a direct solar shadow. At h = 0 the tip lies on the meridian, x = 0 and y = H tan(φ − δ). Its distance from the foot obeys L = √(x² + y²) = H tan z. At fixed declination the noon length is stationary away from the zenith, yet the tip moves sideways. The change in L alone loses that motion.
+
+[Read A33](#a33)
 
 For fixed δ and an hour-angle change θ, put c = cos φ and s = sin φ. Differentiating gives
 
@@ -1087,6 +1202,8 @@ At equinox and meridian transit, δ = h = 0. If G = A, the correct factor is K /
 ### 12.2 Classical sine-table check
 
 Sūrya Siddhānta 2.22 and 2.28 give the sine radius 3,438 and maximum declination sine 1,397. Converting the latter by a modern inverse sine yields **23.9751819°**, close to the conventional 24°. Retaining the direct ratio 1,397/3,438 gives northern and southern noon ratios of 0.860276 and 1.264754. The rounded 24° cases are 0.860115 and 1.265101. Neither choice changes the equinox. [A28](#a28)
+
+[Read A28](#a28)
 
 <a id="equality"></a>
 
@@ -1154,11 +1271,15 @@ For the following tests I generated the candidate angles from the dates, unit st
 
 See [A35–A41](#a35) for the Sanskrit and commentarial readings and [the numerical example in Burgess](https://classicalastrologer.com/wp-content/uploads/2018/04/surya_siddhanta_english.pdf). The scope is the named passages and their accessible editions. A negative finding here does not settle every Vedic recension or Sanskrit manuscript.
 
+[Read A35](#a35) · [Read A36](#a36) · [Read A38](#a38) · [Read A39](#a39)
+
 <a id="lagadha"></a>
 
 ### 13.2 A close result from the Vedāṅga Jyotiṣa
 
 **First derive the entire sequence.** The five-year scheme contains 1,830 civil days, giving 366 days in a model year and 183 per ayana. The change in daylight over the ayana is six muhūrtas. In a 30-muhūrta, 1,440-minute normalization that is 288 minutes. The mean change per day is therefore
+
+[Read A37](#a37)
 
 $$
 q=\frac{6\times48}{183}=\frac{96}{61}\ \text{minutes of daylight per day}.
@@ -1208,6 +1329,8 @@ The fact that the formula contains no Jīva value makes it a useful comparison. 
 
 Let λ be the Sun's longitude measured from the moving vernal equinox for this comparison. Sūrya Siddhānta 2.28 gives the sine rule
 
+[Read A40](#a40)
+
 $$
 \delta(\lambda)=\arcsin\left(\frac{1397}{3438}\sin\lambda\right).
 $$
@@ -1235,6 +1358,8 @@ A whole ghaṭikā of excess daylight, if converted literally at Ujjain, gives +
 #### Reverse calculation, kept separate from the search
 
 Once the target is supplied, its sine in the siddhāntic radius is **192.64258**. The annual longitude solutions are about **7.926192°** and **172.073808°**. They are about **8.041976 mean days** after the spring equinox or before the autumn equinox respectively. If the obliquity is rounded to 24°, the first longitude becomes 7.918431°. At an illustrative 23.436° it becomes 8.099049°. These are translations of a supplied angle, not independent predictions.
+
+[Read A41](#a41)
 
 The same inverse operation on the linear Vedāṅga daylight model yields 6.996740 days. Setting the input to this number would force equality and erase the test. The distinct values, 6.996740 and 8.041976, come from different laws of seasonal motion.
 
@@ -1365,21 +1490,21 @@ The results fall into three categories. The texts supply ratios and analogies, a
 
 The most informative further evidence would be a Sanskrit passage that links the *same* hair-tip standard, a specified gnomon and the time interval to a stated observing situation. Such evidence would select a prediction before searching the calendar. A second type of evidence would be an independently dated physical measuring rod or baseline tied to the named yojana in the relevant source. Either would constrain a choice that arithmetic alone leaves free.
 
-← [14. The full-year test](#test)  ·  [Contents](#contents)  ·  [Appendix A. Sanskrit texts](#sanskrit) →
+← [14. The full-year test](#test)  ·  [Contents](#contents)  ·  [Appendix A. Source texts](#sanskrit) →
 
 ---
 
 <a id="sanskrit"></a>
 
-## Appendix A. Sanskrit texts and commentaries
+## Appendix A. Source texts and commentaries
 
-This appendix gathers the verses used for the calculations and the opening comparisons. The Sanskrit is presented as a normalized reading in Devanāgarī and IAST. Sandhi, compound spacing, punctuation, avagrahas and numbering have been regularized. The brief English explanations are original summaries keyed to each passage. Prose, sūtras and commentary extracts are identified separately. Numbering varies between editions. The links identify reading witnesses, not a claim of manuscript collation.
+This appendix gathers the verses used for the calculations and the opening comparisons. The Sanskrit is presented as a normalized reading in Devanāgarī and IAST. Sandhi, compound spacing, punctuation, avagrahas and numbering have been regularized. The brief English explanations are original summaries keyed to each passage. Prose, sūtras and commentary extracts are identified separately. Numbering varies between editions. The links identify reading witnesses, not a claim of manuscript collation. A71 is in Prakrit and A75 in Malayalam. In the online chapters, open any passage to see the text, transliteration, English explanation and source together.
 
 [Contents](#contents) · [Calendar →](#calendar)
 
 <a id="source-index"></a>
 
-### Sanskrit index
+### Source index
 
 | Readings | Subject | Chapters |
 |:--|:--|:--|
@@ -1394,6 +1519,7 @@ This appendix gathers the verses used for the calculations and the opening compa
 | A42–A46 | [Threads, pervasion and astronomical cords](#g42) | [4](#thread) |
 | A47–A56 | [The supporting thread and the limit of size](#g47) | [4](#thread) · [5](#dyad) |
 | A57–A66 | [Atomic combination, cohesion and competing views](#g57) | [5](#dyad) |
+| A67–A75 | [Circle rules and their interpretation](#g67) | [9.3](#pi) · [9.5](#pi-kerala) |
 
 <a id="g01"></a>
 
@@ -1421,7 +1547,7 @@ This appendix gathers the verses used for the calculations and the opening compa
 
 Take one part of a hundredth divided again a hundredfold. The verse speaks both of the Jīva's subtlety and its capacity for infinity. Some witnesses read वालाग्र.
 
-[A01–A06](#g01) · [Sanskrit index](#source-index) · [Contents](#contents) · [A02 →](#a02)
+[A01–A06](#g01) · [Source index](#source-index) · [Contents](#contents) · [A02 →](#a02)
 
 <a id="a02"></a>
 
@@ -1438,7 +1564,7 @@ Take one part of a hundredth divided again a hundredfold. The verse speaks both 
 
 Smaller than the small and greater than the great, the self is hidden within the creature. The paired comparatives resist reading this as a particle-size inequality.
 
-[A01–A06](#g01) · [Sanskrit index](#source-index) · [Contents](#contents) · [A03 →](#a03)
+[A01–A06](#g01) · [Source index](#source-index) · [Contents](#contents) · [A03 →](#a03)
 
 <a id="a03"></a>
 
@@ -1456,7 +1582,7 @@ Smaller than the small and greater than the great, the self is hidden within the
 
 The person of thumb measure abides within and is associated with sovereignty over past and future.
 
-[A01–A06](#g01) · [Sanskrit index](#source-index) · [Contents](#contents) · [A04 →](#a04)
+[A01–A06](#g01) · [Source index](#source-index) · [Contents](#contents) · [A04 →](#a04)
 
 <a id="a04"></a>
 
@@ -1474,7 +1600,7 @@ The person of thumb measure abides within and is associated with sovereignty ove
 
 The same person is likened to light without smoke and described as enduring today and tomorrow.
 
-[A01–A06](#g01) · [Sanskrit index](#source-index) · [Contents](#contents) · [A05 →](#a05)
+[A01–A06](#g01) · [Source index](#source-index) · [Contents](#contents) · [A05 →](#a05)
 
 <a id="a05"></a>
 
@@ -1492,7 +1618,7 @@ The same person is likened to light without smoke and described as enduring toda
 
 The person within the heart is to be discerned from the body as the inner stem is separated from muñja grass. The passage calls this self pure and immortal.
 
-[A01–A06](#g01) · [Sanskrit index](#source-index) · [Contents](#contents) · [A06 →](#a06)
+[A01–A06](#g01) · [Source index](#source-index) · [Contents](#contents) · [A06 →](#a06)
 
 <a id="a06"></a>
 
@@ -1509,7 +1635,7 @@ The person within the heart is to be discerned from the body as the inner stem i
 
 Yama draws a thumb-sized person, bound by the noose, from Satyavān. The narrative gives no digit conversion. Locate by its opening words in differently numbered editions.
 
-[Sanskrit index](#source-index) · [Chapter 1](#first) · [Chapter 2](#hair) · [Contents](#contents) · [Next group →](#g07)
+[Source index](#source-index) · [Chapter 1](#first) · [Chapter 2](#hair) · [Contents](#contents) · [Next group →](#g07)
 
 <a id="g07"></a>
 
@@ -1543,7 +1669,7 @@ The finest dust discerned when sunlight enters through a lattice is called the f
 
 Read the seven members in succession, each eightfold. Six steps separate the first and last and four separate the hair tip and the digit.
 
-[A07–A09](#g07) · [Sanskrit index](#source-index) · [Contents](#contents) · [A08 →](#a08)
+[A07–A09](#g07) · [Source index](#source-index) · [Contents](#contents) · [A08 →](#a08)
 
 <a id="a08"></a>
 
@@ -1596,7 +1722,7 @@ Eight trasareṇus make a rathareṇu. Eight of those give a hair tip.
 
 The succeeding eightfold steps lead to nit, louse, barley and digit. The compound boundaries and यवं have been normalized.
 
-[A07–A09](#g07) · [Sanskrit index](#source-index) · [Contents](#contents) · [A09 →](#a09)
+[A07–A09](#g07) · [Source index](#source-index) · [Contents](#contents) · [A09 →](#a09)
 
 <a id="a09"></a>
 
@@ -1649,7 +1775,7 @@ The verse gives related rod terms and a nalva of 300 dhanus. It is not necessary
 
 A gavyūti contains 2,000 bows and a yojana 8,000.
 
-[Sanskrit index](#source-index) · [Chapter 2](#hair) · [Chapter 3](#small) · [Chapter 9](#length) · [Contents](#contents) · [Next group →](#g10)
+[Source index](#source-index) · [Chapter 2](#hair) · [Chapter 3](#small) · [Chapter 9](#length) · [Contents](#contents) · [Next group →](#g10)
 
 <a id="g10"></a>
 
@@ -1682,7 +1808,7 @@ The subject is the apprehension or non-apprehension of small and large things.
 
 Multiplicity of causes enters the explanation of magnitude.
 
-[A10–A13](#g10) · [Sanskrit index](#source-index) · [Contents](#contents) · [A11 →](#a11)
+[A10–A13](#g10) · [Source index](#source-index) · [Contents](#contents) · [A11 →](#a11)
 
 <a id="a11"></a>
 
@@ -1714,7 +1840,7 @@ Magnitude in an eternal bearer is eternal.
 
 Śaṅkara Miśra identifies the technical measure of the ultimate atom. The designation gives no numeral.
 
-[A10–A13](#g10) · [Sanskrit index](#source-index) · [Contents](#contents) · [A12 →](#a12)
+[A10–A13](#g10) · [Source index](#source-index) · [Contents](#contents) · [A12 →](#a12)
 
 <a id="a12"></a>
 
@@ -1738,7 +1864,7 @@ The self is grouped with pervasive space in the discussion of greatness.
 
 Mind is described as minute in the absence of that pervasiveness. Equating this school's self with a material atom would reverse the distinction.
 
-[A10–A13](#g10) · [Sanskrit index](#source-index) · [Contents](#contents) · [A13 →](#a13)
+[A10–A13](#g10) · [Source index](#source-index) · [Contents](#contents) · [A13 →](#a13)
 
 <a id="a13"></a>
 
@@ -1762,7 +1888,7 @@ The sūtra concerns discriminative knowledge through concentration on the moment
 
 A moving atom leaving its previous place and reaching the next illustrates the moment.
 
-[Sanskrit index](#source-index) · [Chapter 3](#small) · [Chapter 5](#dyad) · [Contents](#contents) · [Next group →](#g14)
+[Source index](#source-index) · [Chapter 3](#small) · [Chapter 5](#dyad) · [Contents](#contents) · [Next group →](#g14)
 
 <a id="g14"></a>
 
@@ -1816,7 +1942,7 @@ Time is inferred at fine and gross scales by what it encompasses.
 
 The two limits of duration are named here. The Sun and deśa enter in commentary.
 
-[A14–A18](#g14) · [Sanskrit index](#source-index) · [Contents](#contents) · [A15 →](#a15)
+[A14–A18](#g14) · [Source index](#source-index) · [Contents](#contents) · [A15 →](#a15)
 
 <a id="a15"></a>
 
@@ -1860,7 +1986,7 @@ The multipliers from lava through laghu are 3, 3, 5 and 15.
 
 Fifteen laghus make the nāḍikā, two nāḍikās a muhūrta. The watch is described with a variable count.
 
-[A14–A18](#g14) · [Sanskrit index](#source-index) · [Contents](#contents) · [A16 →](#a16)
+[A14–A18](#g14) · [Source index](#source-index) · [Contents](#contents) · [A16 →](#a16)
 
 <a id="a16"></a>
 
@@ -1922,7 +2048,7 @@ The celestial wheel and the sequence from the atomic interval to the year appear
 
 Five names for years follow.
 
-[A14–A18](#g14) · [Sanskrit index](#source-index) · [Contents](#contents) · [A17 →](#a17)
+[A14–A18](#g14) · [Source index](#source-index) · [Contents](#contents) · [A17 →](#a17)
 
 <a id="a17"></a>
 
@@ -1970,7 +2096,7 @@ A vedha has a hundred parts in the form of truṭis.
 
 He excludes a twilight portion of two muhūrtas when explaining the watch count. The gloss also allows daily variation.
 
-[A14–A18](#g14) · [Sanskrit index](#source-index) · [Contents](#contents) · [A18 →](#a18)
+[A14–A18](#g14) · [Source index](#source-index) · [Contents](#contents) · [A18 →](#a18)
 
 <a id="a18"></a>
 
@@ -2010,7 +2136,7 @@ The alternative understands time as encompassing the finest condition. This pres
 
 Shared terminology connects matter and time by analogy. This is a short phrase from the gloss.
 
-[Sanskrit index](#source-index) · [Chapter 7](#time) · [Chapter 8](#angle) · [Contents](#contents) · [Next group →](#g19)
+[Source index](#source-index) · [Chapter 7](#time) · [Chapter 8](#angle) · [Contents](#contents) · [Next group →](#g19)
 
 <a id="g19"></a>
 
@@ -2038,7 +2164,7 @@ Shared terminology connects matter and time by analogy. This is a short phrase f
 
 The chapter treats the Sun's daily revolution with the wheel and its own motion through the signs.
 
-[A19–A24](#g19) · [Sanskrit index](#source-index) · [Contents](#contents) · [A20 →](#a20)
+[A19–A24](#g19) · [Source index](#source-index) · [Contents](#contents) · [A20 →](#a20)
 
 <a id="a20"></a>
 
@@ -2062,7 +2188,7 @@ The king asks how the two apparently opposed motions can coexist.
 
 Ants change their places on a turning wheel. The Sun and other luminaries change their positions against the signs and stars while being carried around.
 
-[A19–A24](#g19) · [Sanskrit index](#source-index) · [Contents](#contents) · [A21 →](#a21)
+[A19–A24](#g19) · [Source index](#source-index) · [Contents](#contents) · [A21 →](#a21)
 
 <a id="a21"></a>
 
@@ -2094,7 +2220,7 @@ Fifteen ghaṭikās for a quarter. The excess is read as 25,000 by the commentat
 
 The additional amount is twenty-five thousand yojanas.
 
-[A19–A24](#g19) · [Sanskrit index](#source-index) · [Contents](#contents) · [A22 →](#a22)
+[A19–A24](#g19) · [Source index](#source-index) · [Contents](#contents) · [A22 →](#a22)
 
 <a id="a22"></a>
 
@@ -2118,7 +2244,7 @@ The numerical expression is 34 lakh plus 800 per muhūrta.
 
 The circuit is 95,100,000 Y. The kṣaṇa figure is 2,000 Y plus a gavyūti. See the witness note in §10.1.
 
-[A19–A24](#g19) · [Sanskrit index](#source-index) · [Contents](#contents) · [A23 →](#a23)
+[A19–A24](#g19) · [Source index](#source-index) · [Contents](#contents) · [A23 →](#a23)
 
 <a id="a23"></a>
 
@@ -2150,7 +2276,7 @@ Alignment along a common line is the key term in the intervening explanation wit
 
 The shadow follows the apparent slowness of the movement. No particular gnomon height enters this remark.
 
-[A19–A24](#g19) · [Sanskrit index](#source-index) · [Contents](#contents) · [A24 →](#a24)
+[A19–A24](#g19) · [Source index](#source-index) · [Contents](#contents) · [A24 →](#a24)
 
 <a id="a24"></a>
 
@@ -2185,7 +2311,7 @@ Eight barley middles, twelve digits, three tālas, two hastas.
 
 Two kiṣkus make the bow, 1,000 bows the krośa, two krośas the gavyūti and two gavyūtis the yojana.
 
-[Sanskrit index](#source-index) · [Chapter 8](#angle) · [Chapter 9](#length) · [Chapter 10](#paths) · [Contents](#contents) · [Next group →](#g25)
+[Source index](#source-index) · [Chapter 8](#angle) · [Chapter 9](#length) · [Chapter 10](#paths) · [Contents](#contents) · [Next group →](#g25)
 
 <a id="g25"></a>
 
@@ -2239,7 +2365,7 @@ Sixty nāḍīs make the stellar day. The civil reckoning uses sunrises.
 
 Lunar and solar months are distinguished, then the twelve-month year.
 
-[A25–A29](#g25) · [Sanskrit index](#source-index) · [Contents](#contents) · [A26 →](#a26)
+[A25–A29](#g25) · [Source index](#source-index) · [Contents](#contents) · [A26 →](#a26)
 
 <a id="a26"></a>
 
@@ -2301,7 +2427,7 @@ The civil day runs from one sunrise to the next. सावनाहानि nor
 
 Civil days number 1,577,917,828. The second half gives 1,603,000,080 lunar days.
 
-[A25–A29](#g25) · [Sanskrit index](#source-index) · [Contents](#contents) · [A27 →](#a27)
+[A25–A29](#g25) · [Source index](#source-index) · [Contents](#contents) · [A27 →](#a27)
 
 <a id="a27"></a>
 
@@ -2327,7 +2453,7 @@ Double eight hundred for the diameter, then take the square root of ten times it
 
 The local parallel is obtained through the complementary latitude sine. The longitude correction continues into the next verse.
 
-[A25–A29](#g25) · [Sanskrit index](#source-index) · [Contents](#contents) · [A28 →](#a28)
+[A25–A29](#g25) · [Source index](#source-index) · [Contents](#contents) · [A28 →](#a28)
 
 <a id="a28"></a>
 
@@ -2380,7 +2506,7 @@ Apparent and mean rates enter the corrections. The solar scaling can use the rev
 
 Alternatively scale by lunar to solar circumference, then divide by fifteen for angular minutes.
 
-[A25–A29](#g25) · [Sanskrit index](#source-index) · [Contents](#contents) · [A29 →](#a29)
+[A25–A29](#g25) · [Source index](#source-index) · [Contents](#contents) · [A29 →](#a29)
 
 <a id="a29"></a>
 
@@ -2469,7 +2595,7 @@ The lunar circumference in the first half is 324,000 Y. The second half, concern
 
 The closing expression supplies 4,331,500 Y for the solar circle.
 
-[Sanskrit index](#source-index) · [Chapter 8](#angle) · [Chapter 9](#length) · [Chapter 10](#paths) · [Contents](#contents) · [Next group →](#g30)
+[Source index](#source-index) · [Chapter 8](#angle) · [Chapter 9](#length) · [Chapter 10](#paths) · [Contents](#contents) · [Next group →](#g30)
 
 <a id="g30"></a>
 
@@ -2532,7 +2658,7 @@ The other axis and intermediate directions follow from related constructions.
 
 Use the square and measured offsets to locate an intended shadow.
 
-[A30–A34](#g30) · [Sanskrit index](#source-index) · [Contents](#contents) · [A31 →](#a31)
+[A30–A34](#g30) · [Source index](#source-index) · [Contents](#contents) · [A31 →](#a31)
 
 <a id="a31"></a>
 
@@ -2567,7 +2693,7 @@ The sign rule for latitude is followed by the complementary-sine construction.
 
 The equinoctial shadow is twelve times the latitude sine divided by its complement's sine. The point where the next rule starts falls within this numbered verse.
 
-[A30–A34](#g30) · [Sanskrit index](#source-index) · [Contents](#contents) · [A32 →](#a32)
+[A30–A34](#g30) · [Source index](#source-index) · [Contents](#contents) · [A32 →](#a32)
 
 <a id="a32"></a>
 
@@ -2629,7 +2755,7 @@ The sign can reverse when the Sun moves north.
 
 At noon the meridional component is the noon shadow.
 
-[A30–A34](#g30) · [Sanskrit index](#source-index) · [Contents](#contents) · [A33 →](#a33)
+[A30–A34](#g30) · [Source index](#source-index) · [Contents](#contents) · [A33 →](#a33)
 
 <a id="a33"></a>
 
@@ -2691,7 +2817,7 @@ Form the complementary projection and recover the shadow and hypotenuse as befor
 
 A given shadow and hypotenuse permit the inverse operation.
 
-[A30–A34](#g30) · [Sanskrit index](#source-index) · [Contents](#contents) · [A34 →](#a34)
+[A30–A34](#g30) · [Source index](#source-index) · [Contents](#contents) · [A34 →](#a34)
 
 <a id="a34"></a>
 
@@ -2723,7 +2849,7 @@ The twelve-division rod is the vertical and the shadow the base.
 
 A gnomon quantity is multiplied by the equinoctial shadow and divided by twelve. This is a scaling rule, with no prescribed molecular length.
 
-[Sanskrit index](#source-index) · [Chapter 11](#gnomon) · [Chapter 12](#projection) · [Contents](#contents) · [Next group →](#g35)
+[Source index](#source-index) · [Chapter 11](#gnomon) · [Chapter 12](#projection) · [Contents](#contents) · [Next group →](#g35)
 
 <a id="g35"></a>
 
@@ -2752,7 +2878,7 @@ A gnomon quantity is multiplied by the equinoctial shadow and divided by twelve.
 
 The unaging wheel has twelve spokes and 720 offspring in pairs. Sāyaṇa explains the pair count as 360 days and as many nights. No declination in degrees is specified. Vedic pitch marks are omitted in this reading.
 
-[A35–A41](#g35) · [Sanskrit index](#source-index) · [Contents](#contents) · [A36 →](#a36)
+[A35–A41](#g35) · [Source index](#source-index) · [Contents](#contents) · [A36 →](#a36)
 
 <a id="a36"></a>
 
@@ -2784,7 +2910,7 @@ The central day is explicitly placed in the middle of the year-long observance.
 
 The seventeenfold chants occur three on either side. A central group of seven days does not prescribe seven elapsed days from its centre.
 
-[A35–A41](#g35) · [Sanskrit index](#source-index) · [Contents](#contents) · [A37 →](#a37)
+[A35–A41](#g35) · [Source index](#source-index) · [Contents](#contents) · [A37 →](#a37)
 
 <a id="a37"></a>
 
@@ -2810,7 +2936,7 @@ In the northern course daylight increases and night decreases. The trend reverse
 
 This calendrical rule encodes successive equinoxes in fortnight and tithi counts. The first occurs at six fortnights and three tithis in the five-year scheme. There is no seventh-day declination instruction here.
 
-[A35–A41](#g35) · [Sanskrit index](#source-index) · [Contents](#contents) · [A38 →](#a38)
+[A35–A41](#g35) · [Source index](#source-index) · [Contents](#contents) · [A38 →](#a38)
 
 <a id="a38"></a>
 
@@ -2873,7 +2999,7 @@ The complementary description puts the Sun in Viśākhā and the Moon at the hea
 
 The occasion is identified as sacred. A stellar placement in this sequence cannot be converted into a particular modern declination without added assumptions.
 
-[A35–A41](#g35) · [Sanskrit index](#source-index) · [Contents](#contents) · [A39 →](#a39)
+[A35–A41](#g35) · [Source index](#source-index) · [Contents](#contents) · [A39 →](#a39)
 
 <a id="a39"></a>
 
@@ -2906,7 +3032,7 @@ Strict equality is confined to the particular day and night in the relevant peri
 
 “One each” is a coarse description because the monthly gains and losses are unequal. This bears directly on attempts to extract exact arcseconds from it.
 
-[A35–A41](#g35) · [Sanskrit index](#source-index) · [Contents](#contents) · [A40 →](#a40)
+[A35–A41](#g35) · [Source index](#source-index) · [Contents](#contents) · [A40 →](#a40)
 
 <a id="a40"></a>
 
@@ -2931,7 +3057,7 @@ One eighth of a sign in arcminutes provides the start of the sine table. The arg
 
 The angle is measured between the equator and the Sun on the meridian used in the explanation.
 
-[A35–A41](#g35) · [Sanskrit index](#source-index) · [Contents](#contents) · [A41 →](#a41)
+[A35–A41](#g35) · [Source index](#source-index) · [Contents](#contents) · [A41 →](#a41)
 
 <a id="a41"></a>
 
@@ -2957,7 +3083,7 @@ Multiply the declination sine by the radius, divide by the maximum declination s
 
 The quadrant matters. A positive declination below the northern limit has two annual branches.
 
-[Sanskrit index](#source-index) · [Chapter 13](#independent) · [Contents](#contents) · [Next group →](#g42)
+[Source index](#source-index) · [Chapter 13](#independent) · [Contents](#contents) · [Next group →](#g42)
 
 <a id="g42"></a>
 
@@ -2993,7 +3119,7 @@ The condition for knowing moves from the extended thread on which beings are wov
 
 The reply claims knowledge of both. No atomic measure is attached to either expression.
 
-[A42–A46](#g42) · [Sanskrit index](#source-index) · [Contents](#contents) · [A43 →](#a43)
+[A42–A46](#g42) · [Source index](#source-index) · [Contents](#contents) · [A43 →](#a43)
 
 <a id="a43"></a>
 
@@ -3009,7 +3135,7 @@ The reply claims knowledge of both. No atomic measure is attached to either expr
 
 The answer to Gautama identifies the thread as vāyu. The passage concerns the cohesion of this world, the other world and beings.
 
-[A42–A46](#g42) · [Sanskrit index](#source-index) · [Contents](#contents) · [A44 →](#a44)
+[A42–A46](#g42) · [Source index](#source-index) · [Contents](#contents) · [A44 →](#a44)
 
 <a id="a44"></a>
 
@@ -3026,7 +3152,7 @@ The answer to Gautama identifies the thread as vāyu. The passage concerns the c
 
 The speaker compares everything strung on him to gems on a string. The wording about a thread in every atom appears in the English commentary cited in §4.1.
 
-[A42–A46](#g42) · [Sanskrit index](#source-index) · [Contents](#contents) · [A45 →](#a45)
+[A42–A46](#g42) · [Source index](#source-index) · [Contents](#contents) · [A45 →](#a45)
 
 <a id="a45"></a>
 
@@ -3052,7 +3178,7 @@ The image is cloth supported by a spread of threads. The latter half turns to th
 
 The text locates Govinda within universes and within aggregates of atoms. It contains no word for a material thread. Devanāgarī here is rendered from the cited Roman transcription.
 
-[A42–A46](#g42) · [Sanskrit index](#source-index) · [Contents](#contents) · [A46 →](#a46)
+[A42–A46](#g42) · [Source index](#source-index) · [Contents](#contents) · [A46 →](#a46)
 
 <a id="a46"></a>
 
@@ -3078,7 +3204,7 @@ The named astronomical factors introduce an explanation of planetary motions.
 
 Cords or reins of wind illustrate pulling in the model of planetary motion. The object discussed here is a planet. For a line of sight compare A23, and for a surveying cord compare A30.
 
-[Sanskrit index](#source-index) · [Chapter 4](#thread) · [Contents](#contents) · [Next group →](#g47)
+[Source index](#source-index) · [Chapter 4](#thread) · [Contents](#contents) · [Next group →](#g47)
 
 <a id="g47"></a>
 
@@ -3146,7 +3272,7 @@ He explains the first comparison with a hair and an unspecified thing. In 37 the
 
 **Attribution.** Tarak Nath Adhikari lists Book 10 among gaps in the commentary attributed to Sāyaṇa in [*Samīkṣikā* 11, printed p. 229, note 3](https://namami.gov.in/sites/default/files/book_pdf/Samiksika%20Series%2011.pdf#page=249). This limits what can be attributed to that commentary on these mantras. The witnesses used here are electronic texts and published notes.
 
-[A47–A56](#g47) · [Sanskrit index](#source-index) · [Contents](#contents) · [A48 →](#a48)
+[A47–A56](#g47) · [Source index](#source-index) · [Contents](#contents) · [A48 →](#a48)
 
 <a id="a48"></a>
 
@@ -3180,7 +3306,7 @@ The repeated words for stretching qualify the thread. The line asks for purifica
 
 The stanza brings together a thumb, a solar likeness and a point. The next verse switches to the hair tip. The shared *ārāgramātra* is a verbal correspondence. No equation relates the point, the thumb and the width of a thread.
 
-[A47–A56](#g47) · [Sanskrit index](#source-index) · [Contents](#contents) · [A49 →](#a49)
+[A47–A56](#g47) · [Source index](#source-index) · [Contents](#contents) · [A49 →](#a49)
 
 <a id="a49"></a>
 
@@ -3195,7 +3321,7 @@ The stanza brings together a thumb, a solar likeness and a point. The next verse
 
 The speaker asks about hidden divine stations. The seers stretch seven threads for weaving. The relevant verbal links are *tantūn*, *vi tatnire* and *otavā*. The verse supplies a number of threads and no unit of thickness.
 
-[A47–A56](#g47) · [Sanskrit index](#source-index) · [Contents](#contents) · [A50 →](#a50)
+[A47–A56](#g47) · [Source index](#source-index) · [Contents](#contents) · [A50 →](#a50)
 
 <a id="a50"></a>
 
@@ -3229,7 +3355,7 @@ On what is space woven in both directions? The imperishable is neither gross nor
 
 The four denials concern magnitude. In this interpretation it would be a mistake to replace the denied predicates with a very small positive length.
 
-[A47–A56](#g47) · [Sanskrit index](#source-index) · [Contents](#contents) · [A51 →](#a51)
+[A47–A56](#g47) · [Source index](#source-index) · [Contents](#contents) · [A51 →](#a51)
 
 <a id="a51"></a>
 
@@ -3263,7 +3389,7 @@ Know the one self on which heaven, earth, the intervening region, mind and the v
 
 Both glosses use a small grain as an example. The parallel concerns the scope of the comparison. It does not turn millet into an additional unit in the table of lengths.
 
-[A47–A56](#g47) · [Sanskrit index](#source-index) · [Contents](#contents) · [A52 →](#a52)
+[A47–A56](#g47) · [Source index](#source-index) · [Contents](#contents) · [A52 →](#a52)
 
 <a id="a52"></a>
 
@@ -3291,7 +3417,7 @@ Beings abide and enter in the Lord as jewels on a string. The universe rests lik
 
 The praise pairs the finest with the most massive and continues with weight and excellence. The words *sūtra*, *tantu* and *aṇīyāṃsam* occur across this short passage. The technical term *paramāṇu* is absent.
 
-[A47–A56](#g47) · [Sanskrit index](#source-index) · [Contents](#contents) · [A53 →](#a53)
+[A47–A56](#g47) · [Source index](#source-index) · [Contents](#contents) · [A53 →](#a53)
 
 <a id="a53"></a>
 
@@ -3317,7 +3443,7 @@ Recognize as *sūtra* that wondrous form by which worlds remain in place as gems
 
 The eightfold manifestation of Śambhu and the world resting in him are illustrated by the same string of gems. Compare [Gītā 7.7](#a44).
 
-[A47–A56](#g47) · [Sanskrit index](#source-index) · [Contents](#contents) · [A54 →](#a54)
+[A47–A56](#g47) · [Source index](#source-index) · [Contents](#contents) · [A54 →](#a54)
 
 <a id="a54"></a>
 
@@ -3359,7 +3485,7 @@ The focus includes the atoms of the elements. The stated attainment is lightness
 
 Here the meditation involves *mahat* and *sūtra*. Its fruit concerns the realization of desires. The English purport reports Vīrarāghava's analogy of supporting a series of jewels. This last detail is a secondary report of his interpretation.
 
-[A47–A56](#g47) · [Sanskrit index](#source-index) · [Contents](#contents) · [A55 →](#a55)
+[A47–A56](#g47) · [Source index](#source-index) · [Contents](#contents) · [A55 →](#a55)
 
 <a id="a55"></a>
 
@@ -3398,7 +3524,7 @@ Vāyu, who guides the worlds, is designated the thread-self. Even his thread is 
 
 The governing words are *tasya api*, “even of him,” and *dhāraṇāt*, an ablative giving the reason. Compare *sūtrasya* in [A42](#a42). The metadata and grouping here follow the linked transcription. The attribution to Madhva identifies the commentary transmitting this quotation. Its heading does not establish authorship of the quoted stanza.
 
-[A47–A56](#g47) · [Sanskrit index](#source-index) · [Contents](#contents) · [A56 →](#a56)
+[A47–A56](#g47) · [Source index](#source-index) · [Contents](#contents) · [A56 →](#a56)
 
 <a id="a56"></a>
 
@@ -3424,7 +3550,7 @@ That is beyond even the ultimate atom, finer indeed than the fine. The stanza co
 
 It is immensely extended because direction, time and the like do not circumscribe its nature. It has no beginning or end. The neighbouring verses discuss formless Brahman and how the world appears. This is a philosophical parallel outside the Vedic hymn and the Purāṇic measurement lists.
 
-[Sanskrit index](#source-index) · [Chapter 4](#thread) · [Chapter 5](#dyad) · [Contents](#contents) · [Next group →](#g57)
+[Source index](#source-index) · [Chapter 4](#thread) · [Chapter 5](#dyad) · [Contents](#contents) · [Next group →](#g57)
 
 <a id="g57"></a>
 
@@ -3474,7 +3600,7 @@ A substance can be the effect of conjunctions. The statement is elliptical. Read
 
 If a requisite cause is absent, the effect is absent. Inferring absence of the cause from absence of the effect reverses the stated direction.
 
-[A57–A66](#g57) · [Sanskrit index](#source-index) · [Contents](#contents) · [A58 →](#a58)
+[A57–A66](#g57) · [Source index](#source-index) · [Contents](#contents) · [A58 →](#a58)
 
 <a id="a58"></a>
 
@@ -3509,7 +3635,7 @@ In the case of a whole and its constitutive parts, separate establishment of the
 
 The contact that helps produce cloth inheres in the materials that produce it. The *Upaskāra* identifies its non-inherent causal role. The older English rendering uses “combination” for *samavāya* and “conjunction” for *saṃyoga*. The Sanskrit distinguishes them.
 
-[A57–A66](#g57) · [Sanskrit index](#source-index) · [Contents](#contents) · [A59 →](#a59)
+[A57–A66](#g57) · [Source index](#source-index) · [Contents](#contents) · [A59 →](#a59)
 
 <a id="a59"></a>
 
@@ -3533,7 +3659,7 @@ The upward flame, lateral movement of air and first activity of atoms and mind a
 
 After the Lord’s will to create, the unseen dispositions in selves become operative. The passage first explains movement in air atoms and then uses *teṣāṃ parasparasaṃyogebhyaḥ*, “from their mutual conjunctions,” to explain the production of gross air through dyads and later stages. Compare the dissolution account immediately before this passage.
 
-[A57–A66](#g57) · [Sanskrit index](#source-index) · [Contents](#contents) · [A60 →](#a60)
+[A57–A66](#g57) · [Source index](#source-index) · [Contents](#contents) · [A60 →](#a60)
 
 <a id="a60"></a>
 
@@ -3552,7 +3678,7 @@ Conjunction is the meeting of two things previously apart. With an earth and a w
 
 The *Nyāyakandalī* of the Vaiśeṣika commentator Śrīdhara treats the independence of conjunction in producing a substance through the example of threads brought together. It presupposes suitable materials and the relevant contact. Śrīdhara here and Śrīdhara Svāmin on the Bhāgavata are different commentators.
 
-[A57–A66](#g57) · [Sanskrit index](#source-index) · [Contents](#contents) · [A61 →](#a61)
+[A57–A66](#g57) · [Source index](#source-index) · [Contents](#contents) · [A61 →](#a61)
 
 <a id="a61"></a>
 
@@ -3576,7 +3702,7 @@ Disjunction destroys the conjunction productive of a substance. From the loss of
 
 Inherence is the relation grounding a judgment of location in a bearer when the dependent and bearer lack independent establishment in the relevant respect. The cloth in its threads is one example. The passage goes on to distinguish inherence from contact and to defend its eternity.
 
-[A57–A66](#g57) · [Sanskrit index](#source-index) · [Contents](#contents) · [A62 →](#a62)
+[A57–A66](#g57) · [Source index](#source-index) · [Contents](#contents) · [A62 →](#a62)
 
 <a id="a62"></a>
 
@@ -3605,7 +3731,7 @@ The dyad arises on conjunction of the two atoms. It perishes when action separat
 
 The two transcriptions contain irregular spellings of *dvyaṇuka* and the sentence about the three dyads. The standard form is used here. The transcription with the clear reading *tribhir eva* supports “by three.” The disputed inflection is not needed to identify the cause of the dyad.
 
-[A57–A66](#g57) · [Sanskrit index](#source-index) · [Contents](#contents) · [A63 →](#a63)
+[A57–A66](#g57) · [Source index](#source-index) · [Contents](#contents) · [A63 →](#a63)
 
 <a id="a63"></a>
 
@@ -3631,7 +3757,7 @@ The sūtra invokes the possibility of holding and pulling. In the objection, coh
 
 The first treats *sneha* as distinctive of water and causally relevant to cohesion. The second gives a visible example, powder forming a mass. The two spellings *saṅgraha* and *saṃgraha* reflect nasal spelling conventions.
 
-[A57–A66](#g57) · [Sanskrit index](#source-index) · [Contents](#contents) · [A64 →](#a64)
+[A57–A66](#g57) · [Source index](#source-index) · [Contents](#contents) · [A64 →](#a64)
 
 <a id="a64"></a>
 
@@ -3672,7 +3798,7 @@ The first lists moistening, collecting into a mass and satiating among the funct
 
 When eight *paramāṇus* aggregate, the result is named *trasareṇu*. The linked [Brahmāṇḍa 3.2.119](#a08) transcription prints *samāvāyo* in this line. A08 normalizes to the *samavāyo* found in the Vāyu parallel. The numeral and the resulting name agree.
 
-[A57–A66](#g57) · [Sanskrit index](#source-index) · [Contents](#contents) · [A65 →](#a65)
+[A57–A66](#g57) · [Source index](#source-index) · [Contents](#contents) · [A65 →](#a65)
 
 <a id="a65"></a>
 
@@ -3706,7 +3832,7 @@ The quotation names Kaṇāda and others in connection with calling the atom par
 
 The discussion examines what the word “earth” denotes. It extends the critique of conceptual construction to the very atoms whose aggregation accounts for differentiation. The last quarter is quoted in Śrīdhara’s note on 3.11.1. This cross-reference prevents reading the counting rule as an unqualified endorsement of Vaiśeṣika metaphysics.
 
-[A57–A66](#g57) · [Sanskrit index](#source-index) · [Contents](#contents) · [A66 →](#a66)
+[A57–A66](#g57) · [Source index](#source-index) · [Contents](#contents) · [A66 →](#a66)
 
 <a id="a66"></a>
 
@@ -3732,7 +3858,154 @@ The first questions the origin of motion. The second raises a regress concerning
 
 The argument grants that separated atoms need motion for contact. Śaṅkara then reports his opponent’s position that a dyad distinct from the two atoms inheres in them. His question is why a further relation would not be needed to relate inherence itself to the things related. The objections distinguish a successful reconstruction of a theory from an independent demonstration that nature works that way.
 
-[Sanskrit index](#source-index) · [Chapter 5](#dyad) · [Contents](#contents) · [Appendix B →](#calendar)
+[Source index](#source-index) · [Chapter 5](#dyad) · [Contents](#contents) · [A67 →](#a67)
+
+<a id="g67"></a>
+
+### A67–A75 · Circle rules and their interpretation
+
+- [A67 · Āryabhaṭa, Gaṇitapāda 10 · A near circumference](#a67)
+- [A68 · Brahmagupta, Brāhmasphuṭasiddhānta 12.40 · Two levels of precision](#a68)
+- [A69 · Śrīpati, Siddhāntaśekhara · Vyaktagaṇitādhyāya 35](#a69)
+- [A70 · Bhāskara II, Līlāvatī · Two rules for the rim](#a70)
+- [A71 · Tiloyapaṇṇattī IV.50 · The circumference of Jambūdvīpa](#a71)
+- [A72 · Mādhava tradition · A circumference in number words](#a72)
+- [A73 · Mādhava tradition · Alternating odd divisors](#a73)
+- [A74 · Nīlakaṇṭha, Āryabhaṭīyabhāṣya · What “near” means](#a74)
+- [A75 · Jyeṣṭhadeva, Yuktibhāṣā 6 · A polygon approaching a circle](#a75)
+
+<a id="a67"></a>
+
+#### A67. Āryabhaṭa, Gaṇitapāda 10 · A near circumference
+
+[Āryabhaṭīya, second pāda](https://sa.wikisource.org/wiki/आर्यभटीयम्/पादः_२)
+
+> चतुरधिकं शतमष्टगुणं द्वाषष्टिस्तथा सहस्राणाम् ।  
+> अयुतद्वयविष्कम्भस्य आसन्नो वृत्तपरिणाहः ॥
+
+*caturadhikaṃ śatam aṣṭaguṇaṃ dvāṣaṣṭis tathā sahasrāṇām | ayutadvayaviṣkambhasya āsanno vṛttapariṇāhaḥ ||*
+
+For a diameter of 20,000, take eight times 104 and add 62,000. The word *āsanna* qualifies the resulting circumference of 62,832 as approximate.
+
+[A67–A75](#g67) · [Source index](#source-index) · [Contents](#contents) · [A68 →](#a68)
+
+<a id="a68"></a>
+
+#### A68. Brahmagupta, Brāhmasphuṭasiddhānta 12.40 · Two levels of precision
+
+[Brāhmasphuṭasiddhānta, chapter 12](https://vishvasa.github.io/jyotiSham/observation/history/hindu/prakIrNam/brahmasphuTasiddhAntaH/)
+
+> व्यासव्यासार्धकृती परिधिफले व्यावहारिके त्रिगुणे ।  
+> तद्वर्गाभ्यां दशभिस्सङ्गुणिताभ्यां पदे सूक्ष्मे ॥ १२.४० ॥
+
+*vyāsavyāsārdhakṛtī paridhiphale vyāvahārike triguṇe । tadvargābhyāṃ daśabhissaṅguṇitābhyāṃ pade sūkṣme ॥*
+
+Take the diameter for circumference and the squared half-diameter for area. For practical work triple each. For the finer rule square each quantity, multiply by ten and take the root. The two multipliers are 3 and √10.
+
+[A67–A75](#g67) · [Source index](#source-index) · [Contents](#contents) · [A69 →](#a69)
+
+<a id="a69"></a>
+
+#### A69. Śrīpati, Siddhāntaśekhara · Vyaktagaṇitādhyāya 35
+
+[J. Dhammaloka, §2.3.3.9, pp. 90–91](https://www.academia.edu/76774122/%C5%9Ar%C4%ABpatis_arithmetic_in_the_Siddh%C4%81nta%C5%9Bekhara_and_Ga%E1%B9%87itatilakac_edition_translation_and_mathematical_and_historical_analysis) · Devanāgarī transcribed from the romanized edition
+
+> विष्कम्भवर्गे दशभिर्विनिघ्ने पदीकृते स्यात् परिधिः सुसूक्ष्मः ।  
+> विष्कम्भवर्गस्य चतुर्थभागवर्गाद्दशघ्नाच्च पदं फलं स्यात् ॥ ३५ ॥
+
+*viṣkambhavarge daśabhir vinighne padīkṛte syāt paridhiḥ susūkṣmaḥ । viṣkambhavargasya caturthabhāgavargād daśaghnāc ca padaṃ phalaṃ syāt ॥*
+
+The first half takes the square root of ten times the squared diameter. The second starts with a quarter of the squared diameter, or the squared radius, and performs the same operation to give the area.
+
+[A67–A75](#g67) · [Source index](#source-index) · [Contents](#contents) · [A70 →](#a70)
+
+<a id="a70"></a>
+
+#### A70. Bhāskara II, Līlāvatī · Two rules for the rim
+
+[Circle section, 199 in the Hyderabad text, with commentary](https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html) · Normalized reading
+
+> व्यासे भनन्दाग्निहते विभक्ते खबाणसूर्यैः परिधिः स सूक्ष्मः ।  
+> द्वाविंशतिघ्ने विहृतेऽथ शैलैः स्थूलोऽथवा स्याद्व्यवहारयोग्यः ॥
+
+*vyāse bhanandāgnihate vibhakte khabāṇasūryaiḥ paridhiḥ sa sūkṣmaḥ । dvāviṃśatighne vihṛte ’tha śailaiḥ sthūlo ’thavā syād vyavahārayogyaḥ ॥*
+
+The commentary decodes the first pair of number words as 3,927 and 1,250. Multiply the diameter by the first and divide by the second. The last line gives 22 divided by seven for ordinary work. On a diameter of seven the two results are 21.9912 and 22.
+
+[A67–A75](#g67) · [Source index](#source-index) · [Contents](#contents) · [A71 →](#a71)
+
+<a id="a71"></a>
+
+#### A71. Tiloyapaṇṇattī IV.50 · The circumference of Jambūdvīpa
+
+[Prakrit verse, printed p. 96](https://jainqq.org/explore/022405/99) · Normalized spacing
+
+> तस्सिं दीवे परिही लक्खाणिं तिगिण सोलससहस्सा ।  
+> जोयणसयाणि दोगिण य सत्तावीसादिरित्ताणि ॥ ५० ॥
+
+*tassiṃ dīve parihī lakkhāṇiṃ tigiṇa solasasahassā । joyaṇasayāṇi dogiṇa ya sattāvīsādirittāṇi ॥*
+
+The whole yojanas add up to 300,000 + 16,000 + 200 + 27 = 316,227. This stanza gives a count. The comparison with √10 also requires the diameter and the smaller units discussed in the following stanzas.
+
+[A67–A75](#g67) · [Source index](#source-index) · [Contents](#contents) · [A72 →](#a72)
+
+<a id="a72"></a>
+
+#### A72. Mādhava tradition · A circumference in number words
+
+[K. Ramasubramanian and M. D. Srinivas, §13, eq. 111](https://iks.iitgn.ac.in/wp-content/uploads/2016/02/Development-of-Calculus-in-India-K-Ramasubramanian-MD-Srinivas-2010.pdf#page=56) · Verse transmitted by later authors
+
+> विबुधनेत्रगजाहिहुताशनत्रिगुणवेदभवारणबाहवः ।  
+> नवनिखर्वमिते वृतिविस्तरे परिधिमानमिदं जगदुर्बुधाः ॥
+
+*vibudhanetragajāhihutāśanatriguṇavedabhavāraṇabāhavaḥ । navanikharvamite vṛtivistare paridhimānam idaṃ jagadur budhāḥ ॥*
+
+The number words record a pair of lengths. The diameter is 900,000,000,000 and the circumference is 2,827,433,388,233. Dividing them gives the finite approximation tabulated in §9.5.
+
+[A67–A75](#g67) · [Source index](#source-index) · [Contents](#contents) · [A73 →](#a73)
+
+<a id="a73"></a>
+
+#### A73. Mādhava tradition · Alternating odd divisors
+
+[Śaṅkara Vāriyar’s Kriyākramakarī, discussed in §13.1](https://iks.iitgn.ac.in/wp-content/uploads/2016/02/Development-of-Calculus-in-India-K-Ramasubramanian-MD-Srinivas-2010.pdf#page=56) · Opening stanza of the rule
+
+> व्यासे वारिधिनिहते रूपहृते व्याससागराभिहते ।  
+> त्रिशरादिविषमसंख्याभक्तमृणं स्वं पृथक् क्रमात् कुर्यात् ॥ १ ॥
+
+*vyāse vāridhinihate rūpahṛte vyāsasāgarābhihate । triśarādiviṣamasaṃkhyābhaktam ṛṇaṃ svaṃ pṛthak kramāt kuryāt ॥*
+
+Start with four diameters divided by one. Subtract four diameters divided by three, add four divided by five and alternate through the odd divisors. Dividing the circumference expression by four diameters yields the modern series in §9.5. The later correction rules are separate.
+
+[A67–A75](#g67) · [Source index](#source-index) · [Contents](#contents) · [A74 →](#a74)
+
+<a id="a74"></a>
+
+#### A74. Nīlakaṇṭha, Āryabhaṭīyabhāṣya · What “near” means
+
+[Commentary on Gaṇitapāda 10, discussed in §9](https://iks.iitgn.ac.in/wp-content/uploads/2016/02/Development-of-Calculus-in-India-K-Ramasubramanian-MD-Srinivas-2010.pdf#page=40) · Sanskrit prose extract
+
+> येन मानेन मीयमानो व्यासो निरवयवः स्यात्, तेनैव मीयमानः परिधिः पुनः सावयव एव स्यात् ।
+
+*yena mānena mīyamāno vyāso niravayavaḥ syāt, tenaiva mīyamānaḥ paridhiḥ punaḥ sāvayava eva syāt ।*
+
+Choose a unit that measures the diameter in whole units. According to the commentary, a fraction remains when one measures the circumference with that same unit. This explains the force of *āsanna* in [A67](#a67).
+
+[A67–A75](#g67) · [Source index](#source-index) · [Contents](#contents) · [A75 →](#a75)
+
+<a id="a75"></a>
+
+#### A75. Jyeṣṭhadeva, Yuktibhāṣā 6 · A polygon approaching a circle
+
+[Malayalam chapter 6](https://ganita.souravkulkarni.com/yuktibhasha/content/chapter_06.html) · Prose extract with normalized spacing and spelling
+
+> അപ്പോൾ ഒരു ബാഹുവിന്റെ മാനം കോൺസംഖ്യകൊണ്ടു ഗുണിച്ചാൽ പരിധി വരും.
+
+*appōḷ oru bāhuvinṟe mānaṃ kōṇsaṃkhyakoṇṭu guṇiccāl paridhi varuṃ.*
+
+Multiply the length of one side by the number of corners to get the perimeter. The surrounding discussion takes a regular polygon with many sides as an approximation to a circle.
+
+[A67–A75](#g67) · [Source index](#source-index) · [Contents](#contents) · [Appendix B →](#calendar)
 
 ---
 
@@ -3786,7 +4059,7 @@ All times are IST. The signed residual is 100(R − 1). The last two columns rep
 | 2026-01-30 | 12:40:10 | -17.63119 | 1.18511675 | +18.51168% | — | — |
 | 2026-01-31 | 12:40:19 | -17.35387 | 1.18201227 | +18.20123% | — | — |
 
-[← Sanskrit index](#source-index) · [Month index](#calendar) · [Contents](#contents) · [February →](#m02)
+[← Source index](#source-index) · [Month index](#calendar) · [Contents](#contents) · [February →](#m02)
 
 <a id="m02"></a>
 
@@ -4308,7 +4581,7 @@ The equinoctial, solstitial and overhead cases use the same digit, day and locat
 
 ### C2. Reference guide
 
-Primary passages are linked beside their Sanskrit readings in Appendix A. The additional sources below identify the interpretations, modern standards and observational inputs.
+Primary passages are linked beside their readings in Appendix A. The additional sources below identify the interpretations, modern standards and observational inputs.
 
 | Reference | Use in this file |
 |:--|:--|
@@ -4326,7 +4599,7 @@ Primary passages are linked beside their Sanskrit readings in Appendix A. The ad
 | [Ved Shala coordinate record](https://www.wikidata.org/wiki/Q24939895) and [historical survey, chapter IX](https://architexturez.net/system/files/2015.70372.Astronomical-Observatories-Of-Jai-Singh.pdf#page=111) | Site coordinates and independent latitude check |
 | [US Naval Observatory, Computing Approximate Solar Coordinates](https://aa.usno.navy.mil/faq/sun_approx) | Solar position, equation of time, solar semidiameter and accuracy of the modern test |
 
-[Sanskrit index](#source-index) · [Contents](#contents) · [C3. Declination code →](#c3)
+[Source index](#source-index) · [Contents](#contents) · [C3. Declination code →](#c3)
 
 <a id="c3"></a>
 
@@ -4378,6 +4651,6 @@ To reproduce §13.4 independently of the gnomon calculation, use only the solar-
 
 ### Scope and editorial notes
 
-A35–A41 cover the calendar and declination. A42–A46 trace the thread imagery. A47–A56 distinguish the Śaunaka reading, the Paippalāda parallel, later Sanskrit exegesis and the conditional size test. A57–A66 separate the sūtras from later explanations of atomic combination, cohesion and objections to a separate whole. Spellings such as द्वयणुक are normalized to द्व्यणुक in those extracts. The review samples the passages cited here and does not claim to exhaust all recensions or manuscripts. Vedic accents are omitted, sandhi is normalized, and passages labelled as extracts give only the relevant clauses. The seven-day test combines an ancient time rule with modern spherical inversion at a specified site. No source is credited with the combined formula. The *Gita Vimarsh* quotation is from the English commentary. The book's printed page is 344, with the PDF viewer numbering differing from the printed pagination.
+A35–A41 cover the calendar and declination. A42–A46 trace the thread imagery. A47–A56 distinguish the Śaunaka reading, the Paippalāda parallel, later Sanskrit exegesis and the conditional size test. A57–A66 separate the sūtras from later explanations of atomic combination, cohesion and objections to a separate whole. Spellings such as द्वयणुक are normalized to द्व्यणुक in those extracts. A67–A75 document the circumference rules, the Jaina comparison and the Kerala tradition. The review samples the passages cited here and does not claim to exhaust all recensions or manuscripts. Vedic accents are omitted, sandhi is normalized, and passages labelled as extracts give only the relevant clauses. The seven-day test combines an ancient time rule with modern spherical inversion at a specified site. No source is credited with the combined formula. The *Gita Vimarsh* quotation is from the English commentary. The book's printed page is 344, with the PDF viewer numbering differing from the printed pagination.
 
-[Contents](#contents) · [Conclusions](#conclusions) · [Sanskrit index](#source-index) · [Daily tables](#calendar) · [Methods](#methods)
+[Contents](#contents) · [Conclusions](#conclusions) · [Source index](#source-index) · [Daily tables](#calendar) · [Methods](#methods)
