@@ -1,5 +1,5 @@
 """Build a fully static, searchable edition. Run with Python 3, lxml and Pandoc."""
-import os, re, shutil, subprocess, runpy
+import hashlib, os, re, shutil, subprocess, runpy
 from pathlib import Path
 from html import escape
 from lxml import html,etree
@@ -94,6 +94,9 @@ for i,(k,(heading,els)) in enumerate(pages.items()):
         return f'<a href="#{dest}"><small>{sign}</small>{escape(name)}</a>'
     articles.append('<div class="steps">'+step(i-1,'Previous')+step(i+1,'Next')+'</div></article>')
 tpl=Path('template.html').read_text()
+# Refresh the stylesheet for returning readers whenever its contents change.
+css_version=hashlib.sha256((out/'style.css').read_bytes()).hexdigest()[:12]
+tpl=tpl.replace('href="style.css"',f'href="style.css?v={css_version}"')
 sha=os.environ.get('GITHUB_SHA','')
 if re.fullmatch('[0-9a-f]{40}',sha):
     tpl=tpl.replace('</title>',f'</title>\n<meta name="revision" content="{sha}">')
@@ -107,7 +110,7 @@ anchors={v[1:] for v in tree.xpath('//a[starts-with(@href,"#")]/@href')}
 assert anchors<=set(ids),anchors-set(ids)
 assert set(re.findall(r'<a id="([^"]+)"',source))<=set(ids)
 for x in tree.xpath('//a/@href|//img/@src|//script/@src|//link/@href'):
-    if not x.startswith(('https:','http:','#')):assert (out/x).is_file(),x
+    if not x.startswith(('https:','http:','#')):assert (out/x.split('?',1)[0]).is_file(),x
 assert len(tree.xpath('//article[@id="calendar"]//tbody/tr'))==365
 assert len(tree.xpath('//article[@id="calendar"]//a[@href="#m12"]'))==1
 assert len(tree.xpath('//article[@id="sanskrit"]/h4'))==66
