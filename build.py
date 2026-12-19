@@ -29,14 +29,55 @@ for e in doc.xpath('./p[a[@id]]'):
     assert h.tag in ('h2','h3','h4')
     h.set('id',e[0].get('id'))
     doc.remove(e)
+def align_transliteration(b, p):
+    # An English paragraph with an emphasized term is still ordinary prose.
+    if p is None or p.tag!='p' or len(p)!=1 or p[0].tag!='em' or txt(p)!=txt(p[0]):
+        return
+    p.set('class','iast')
+    if b.get('class')=='prose' or len(p[0]):
+        return
+    # Follow the manuscript's explicit breaks. A single line may contain
+    # several daṇḍas, or end in an ellipsis in an excerpt.
+    lines=txt(b).splitlines()
+    roman=p[0].text
+    marks=re.compile(r'[।॥…]|\|{1,2}')
+    tokens=list(marks.finditer(roman))
+    ends=[]
+    used=0
+    for line in lines[:-1]:
+        symbols=marks.findall(line)
+        if not symbols or not line.rstrip().endswith(symbols[-1]):
+            return
+        for symbol in symbols:
+            if used>=len(tokens) or tokens[used].group() not in (symbol,{'।':'|','॥':'||'}.get(symbol)):
+                return
+            used+=1
+        end=tokens[used-1].end()
+        if not roman[end:].startswith(' ') or not roman[end:].strip():
+            return
+        ends.append(end)
+    p.set('class','iast verse-lines')
+    if ends:
+        p[0].text=None
+        start=0
+        for end in ends+[len(roman)]:
+            span=etree.SubElement(p[0],'span')
+            span.text=roman[start:end]
+            if end<len(roman):span.tail=' '
+            start=end+1
+
 for b in doc.xpath('.//blockquote'):
     if re.search('[ऀ-ॿഀ-ൿ]',txt(b)):
         b.set('lang','sa')
         if b.xpath('preceding-sibling::h4[1][@id="a71"]'):b.set('lang','pra')
         if re.search('[ഀ-ൿ]',txt(b)):b.set('lang','ml')
         if b.find('.//br') is None and len(txt(b))>80:b.set('class','prose')
-        after=b.getnext()
-        if after is not None and after.tag=='p' and after.find('em') is not None:after.set('class','iast')
+        align_transliteration(b,b.getnext())
+# Exclude headings, references, equations and short labels from justification.
+for p in doc.xpath('./p[not(@class) and not(math) and not(br)]'):
+    prose=''.join(p.xpath('.//text()[not(ancestor::a) and not(ancestor::strong)]'))
+    if len(prose.strip())>=80:
+        p.set('class','reading-copy')
 for e in doc.xpath('.//a[starts-with(@href,"https://")]'):
     e.set('rel','noopener noreferrer');e.set('target','_blank')
 leaves=prepare_leaves(doc)

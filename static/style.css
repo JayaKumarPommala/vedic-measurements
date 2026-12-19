@@ -85,11 +85,19 @@ aside a{font-size:1.0625rem;display:block;padding:7px 12px;color:var(--muted);bo
 aside .selected{background:var(--soft);border-color:var(--accent);color:var(--accent)}
 .sidegroup{margin:16px 14px 3px;font-size:.875rem;font-weight:bold;text-transform:uppercase;letter-spacing:.1em}
 .pages{min-width:0}
-article{font:calc(1.5 * var(--base))/1.65 var(--serif);outline:none;color:var(--text);max-width:815px}
+article{font:calc(1.5 * var(--base))/1.65 var(--serif);outline:none;color:var(--text);max-width:min(815px,70ch);container:reading / inline-size}
 article h1{font-size:calc(3.45 * var(--base));line-height:1.06;margin:14px 0 28px;padding-bottom:24px;border-bottom:1px solid var(--line);text-wrap:balance}
 article h3{font-size:calc(2.25 * var(--base));margin:1.2em 0 .55em}
 article h4{font-size:1.2em;line-height:1.38;margin:1.5em 0 .7em}
-article p,article ul,article ol{margin:.92em 0;max-width:64ch}
+article p,article ul,article ol{margin:.92em 0}
+article ul,article ol{padding-inline-start:1.35em}
+article>p,.passage-body>p,article li{text-wrap:pretty;overflow-wrap:anywhere}
+article p.verse-lines{text-align:center;text-wrap:balance}
+.verse-lines em,.verse-lines span{display:block}
+/* Use the actual column width and active reader font size, including zoom. */
+@container reading (min-width:26em){
+  p.reading-copy{text-align:justify;text-align-last:start;hyphens:auto;hyphenate-limit-chars:8 4 3}
+}
 article li+li{margin-top:.44em}
 article a,.steps a:hover{color:var(--accent);text-decoration:underline;text-underline-offset:.19em;text-decoration-thickness:1px;text-decoration-color:color-mix(in srgb,currentColor 45%,transparent)}
 article a:hover{text-decoration-color:currentColor}
