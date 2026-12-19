@@ -329,7 +329,7 @@ article .leaf blockquote[lang] p{
 .leaf .source-line{display:block;text-wrap:balance}
 .leaf .prose .source-line{text-wrap:pretty}
 .leaf .with-mark{white-space:nowrap}
-.passage-body>.leaf{margin:.58em 0}
+.passage-body>.leaf{margin-block:.58em}
 .leaf figcaption{
   display:flex;
   flex-wrap:wrap;
