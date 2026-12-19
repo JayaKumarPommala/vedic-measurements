@@ -312,8 +312,23 @@ article .leaf blockquote[lang]{
   padding:0;
   margin:0;
   background:none;
+  overflow-x:auto;
+  scrollbar-width:thin;
 }
-article .leaf p{max-width:none}
+/* Allow only word boundaries inside the ruled area, including when the
+   chapter styles allow arbitrary breaks. Keep the source line divisions. */
+article .leaf blockquote[lang] p{
+  margin:0;
+  max-width:none;
+  min-width:min-content;
+  overflow-wrap:normal;
+  word-break:normal;
+  hyphens:none;
+  font-size:var(--source-size,1em);
+}
+.leaf .source-line{display:block;text-wrap:balance}
+.leaf .prose .source-line{text-wrap:pretty}
+.leaf .with-mark{white-space:nowrap}
 .passage-body>.leaf{margin:.58em 0}
 .leaf figcaption{
   display:flex;
@@ -341,7 +356,14 @@ article .leaf ::selection{color:#fff;background:#713012}
   .leaf figcaption{display:block;font-size:calc(1 * var(--base));padding-bottom:.62em;margin-bottom:.96em}
   .leaf figcaption strong,.leaf figcaption span{display:block;text-align:center}
   .leaf figcaption span{margin-top:.24em}
-  article .leaf{--margin-strip:1.58rem;padding:1.04em calc(var(--margin-strip) + .24em) .9em}
+  article .leaf{
+    --margin-strip:clamp(14px,4.5vw,25px);
+    margin-inline:-3.5vw;
+    padding:1.12em calc(var(--margin-strip) + 5px) 1em;
+    font-size:calc(1.32 * var(--base));
+    line-height:1.72;
+  }
+  .leaf .source-line + .source-line{margin-top:.36em}
 }
 @media print,(forced-colors:active){
   article .leaf, [data-theme=night] article .leaf{background:none;color:CanvasText;padding:1em 0}

@@ -5,6 +5,7 @@ each exception, in the order of the extracts in that reading.
 """
 import re
 from html import escape
+from lxml import html
 
 BH = 'Bhāgavata Purāṇa'
 SS = 'Sūrya Siddhānta'
@@ -127,6 +128,7 @@ def prepare_leaves(doc):
     seen = {}
     leaves = {}
     for quote in doc.xpath('./blockquote[@lang]'):
+        format_lines(quote)
         parent = quote.xpath('preceding-sibling::h2[1]/@id')[0]
         prev = quote.getprevious()
         links = []
@@ -165,3 +167,34 @@ def prepare_leaves(doc):
         assert seen[n] == len(refs), n
     return leaves
 
+
+# Keep closing marks, including a numbered colophon, on the preceding word.
+# Inline spans preserve the original spaces for copying and searching.
+end_mark = re.compile(r'\S+(?: +(?:[।॥…]|[०-९.]+)(?=\s|$))+')
+
+def format_lines(quote):
+    for p in quote.findall('p'):
+        if any(child.tag != 'br' for child in p):
+            continue
+        source = p.text_content()
+        lines = [p.text or ''] + [br.tail or '' for br in p]
+        del p[:]
+        p.text = None
+        for text in lines:
+            line = html.Element('span', {'class': 'source-line'})
+            p.append(line)
+            start = 0
+            for match in end_mark.finditer(text):
+                if len(line):
+                    line[-1].tail = text[start:match.start()]
+                else:
+                    line.text = text[:match.start()]
+                mark = html.Element('span', {'class': 'with-mark'})
+                mark.text = match.group()
+                line.append(mark)
+                start = match.end()
+            if len(line):
+                line[-1].tail = text[start:]
+            else:
+                line.text = text
+        assert source == p.text_content()

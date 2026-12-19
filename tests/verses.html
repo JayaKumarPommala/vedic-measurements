@@ -1,0 +1,65 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Manuscript layout regression</title>
+<iframe width="320" height="800"></iframe>
+<output>Pending</output>
+<script>
+const frame = document.querySelector('iframe');
+const result = document.querySelector('output');
+frame.onload = async () => {
+  const doc = frame.contentDocument;
+  const view = frame.contentWindow;
+  const quotes = [...doc.querySelectorAll('.leaf blockquote[lang=sa]')];
+  try {
+    doc.documentElement.classList.add('reading');
+    doc.querySelectorAll('article').forEach(a => a.classList.add('active'));
+    doc.querySelectorAll('details.passage').forEach(d => d.open = true);
+    const fonts = await doc.fonts.load('21px Mantra','अ');
+    if (!fonts.length) throw Error('Missing Devanagari font');
+    await doc.fonts.ready;
+    if (!quotes.length) throw Error('Missing quotations');
+    for (const width of [320,360,390,430,768]) {
+      frame.width = width;
+      frame.getBoundingClientRect();
+      for (const size of ['small','normal','large']) {
+        doc.documentElement.dataset.size = size;
+        // Headless virtual time may skip intermediate ResizeObserver frames.
+        if (view.innerWidth !== width) throw Error('Wrong frame width');
+        view.fitLeaves(doc.querySelectorAll('.leaf'));
+        for (const q of quotes) {
+          const style = view.getComputedStyle(q.querySelector('p'));
+          const box = q.getBoundingClientRect();
+          if (!q.clientWidth || q.scrollWidth > q.clientWidth ||
+              box.left < 0 || box.right > width || style.overflowWrap !== 'normal' ||
+              (!q.matches('.prose') && style.textAlign !== 'center')) {
+            throw Error(width+' '+size+' '+q.clientWidth+'/'+q.scrollWidth+' '+q.textContent.trim().slice(0,60));
+          }
+          const text = doc.createTreeWalker(q,NodeFilter.SHOW_TEXT);
+          const range = doc.createRange();
+          while (text.nextNode()) {
+            const node = text.currentNode;
+            for (const match of node.data.matchAll(/\S+/g)) {
+              range.setStart(node,match.index);
+              range.setEnd(node,match.index+match[0].length);
+              if (range.getBoundingClientRect().height > parseFloat(style.lineHeight)) {
+                throw Error('Split word '+match[0]);
+              }
+            }
+          }
+          for (const mark of q.querySelectorAll('.with-mark')) {
+            if (mark.getBoundingClientRect().height > parseFloat(style.lineHeight)) {
+              throw Error('Split verse ending '+mark.textContent);
+            }
+          }
+        }
+      }
+    }
+    result.textContent = 'Verified '+quotes.length+' Sanskrit passages at five widths and three type sizes';
+  } catch (e) {
+    result.textContent = String(e);
+  } finally {
+    frame.remove();
+  }
+};
+frame.srcdoc = /* EDITION */;
+</script>

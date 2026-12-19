@@ -267,3 +267,7 @@ for key,targets in locations.items():
     for target in targets:
         assert passages==[txt(node) for node in tree.get_element_by_id(target).xpath('.//blockquote')],target
 print('Verified',len(anchors),'internal targets, 15 chapters,',len(readings),'readings, 365 days and',source.count('$$')//2,'equations.')
+
+# The Pages runner includes Chrome. Keep local text-only builds dependency-free.
+if os.environ.get('GITHUB_ACTIONS') and shutil.which('google-chrome'):
+    runpy.run_path('tests/verses.py')['check']()
