@@ -32,6 +32,7 @@ function scrollState() {
 function route() {
   const target = byId(location.hash.slice(1)) || byId('home');
   active = target.closest('article');
+  if (target.matches('details.passage')) target.open=true;
   root.classList.toggle('reading',!!active);
   for (const page of all('article')) page.classList.toggle('active',page===active);
   document.title = active ? active.querySelector('h1').textContent + ' · Vedic Measurements' : homeTitle;
@@ -107,6 +108,20 @@ function refreshSettings() {
   }
 }
 refreshSettings();
+for (const button of all('.show-passages')) {
+  const passages=[...button.closest('article').querySelectorAll('.passage')];
+  const expanded=()=>passages.every(node=>node.open);
+  const update=()=>{
+    button.textContent=(expanded()?'Collapse':'Expand')+' all passages in this chapter';
+    scrollState();
+  };
+  button.onclick=()=>{
+    const show=!expanded();
+    for (const node of passages) node.open=show;
+    update();
+  };
+  for (const node of passages) node.addEventListener('toggle',update);
+}
 document.addEventListener('click',event=>{
   const el=event.target;
   if (el.closest('#menu')) panels(!nav.classList.contains('open'),false);
@@ -130,7 +145,7 @@ function buildIndex(){
       if (node.matches('h1,h3,h4')) {
         rec={id:node.id||page.id,title:node.textContent.trim(),body:'',reading:page.id==='sanskrit' && node.tagName==='H4'};
         records.push(rec);
-      } else if(rec && !node.matches('.back,.steps,.months,button')) {
+      } else if(rec && !node.matches('.back,.steps,.months,button,.passage')) {
         rec.body+=' '+node.textContent.replace(/\s+/g,' ').trim();
       }
     }
@@ -150,7 +165,7 @@ function search(){
   const results=byId('results');
   results.replaceChildren();
   results.scrollTop=0;
-  byId('count').textContent=hits.length ? (term ? hits.length+' matching '+(hits.length===1?'section':'sections') : readingsOnly?'All 66 readings':'Browse all sections') : 'No matches. Try a shorter word or a verse number.';
+  byId('count').textContent=hits.length ? (term ? hits.length+' matching '+(hits.length===1?'section':'sections') : readingsOnly?'All '+hits.length+' readings':'Browse all sections') : 'No matches. Try a shorter word or a verse number.';
   for (const hit of hits) {
     const link=document.createElement('a'),title=document.createElement('b'),snippet=document.createElement('span');
     link.href='#'+hit.id;
@@ -164,7 +179,7 @@ function search(){
 function openSearch(scope) {
   readingsOnly=scope==='sanskrit';
   query.value='';
-  query.placeholder=readingsOnly?'Search Sanskrit, IAST or verse number':'Search chapters, verses and calendar';
+  query.placeholder=readingsOnly?'Search original text, IAST or number':'Search chapters, verses and calendar';
   search();
   dialog.showModal();
   query.focus();
